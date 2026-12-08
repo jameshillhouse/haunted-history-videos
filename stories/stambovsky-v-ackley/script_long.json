@@ -1,0 +1,1409 @@
+{
+ "voices": {
+  "N": 16,
+  "helen": 3,
+  "jeff": 13,
+  "cyn": 10,
+  "kid": 9,
+  "rubin": 17,
+  "smith": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "o01",
+   "kind": "vo",
+   "note": "Night. Pull-out reveal of the blue Victorian at the end of the road, river behind, one lit window.",
+   "vo": [
+    {
+     "text": "This is 1 LaVeta Place.",
+     "say": "This is One LaVeta Place."
+    }
+   ]
+  },
+  {
+   "id": "o02",
+   "kind": "vo",
+   "note": "Pan along the street to the house. Post sign: NYACK.",
+   "vo": [
+    {
+     "text": "An old Victorian at the end of a dead-end street in Nyack, New York."
+    }
+   ]
+  },
+  {
+   "id": "o03",
+   "kind": "vo",
+   "note": "Courthouse exterior, then a gavel close-up punch.",
+   "vo": [
+    {
+     "text": "In 1991, a New York court looked at this house and wrote one of the strangest sentences in American law."
+    }
+   ]
+  },
+  {
+   "id": "o04",
+   "kind": "card",
+   "note": "Black card, types on with the voice.",
+   "vo": [
+    {
+     "text": "As a matter of law, the house is haunted."
+    }
+   ]
+  },
+  {
+   "id": "o05",
+   "kind": "vo",
+   "note": "Grey crowd shrugging.",
+   "vo": [
+    {
+     "text": "Nobody proved a ghost was real."
+    }
+   ]
+  },
+  {
+   "id": "o06",
+   "kind": "vo",
+   "note": "Judge silhouette at the bench, smug.",
+   "vo": [
+    {
+     "text": "The court didn't need to."
+    }
+   ]
+  },
+  {
+   "id": "o07",
+   "kind": "vo",
+   "note": "Strobe montage: magazine, newspaper, tour group, the house.",
+   "vo": [
+    {
+     "text": "The owner had already spent years telling the whole country it was."
+    }
+   ]
+  },
+  {
+   "id": "o08",
+   "kind": "vo",
+   "note": "Push-in on the lit window.",
+   "vo": [
+    {
+     "text": "So how does a house end up haunted by court order?"
+    }
+   ]
+  },
+  {
+   "id": "o09",
+   "kind": "vo",
+   "note": "Daytime. The house looks shabby, a FOR SALE sign leaning.",
+   "vo": [
+    {
+     "text": "Well. It starts with a family who moved into a house nobody else wanted."
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "kind": "title",
+   "note": "Chapter 1: The House at the End of the Road",
+   "min": 2.0
+  },
+  {
+   "id": "c1_01",
+   "kind": "vo",
+   "note": "Establishing pull-out on the village street. Place caption types: Nyack, 1960s.",
+   "vo": [
+    {
+     "text": "Nyack. The 1960s."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "c1_01b",
+   "kind": "vo",
+   "note": "Pan across the Hudson to a spooky far bank, a tiny horseman silhouette.",
+   "vo": [
+    {
+     "text": "Just across the river sits Sleepy Hollow. Yes, the headless horseman one."
+    }
+   ]
+  },
+  {
+   "id": "c1_02",
+   "kind": "vo",
+   "note": "Helen and George on the front path with boxes. Name labels with arrows.",
+   "vo": [
+    {
+     "text": "Helen and George Ackley buy an old Victorian right on the Hudson."
+    }
+   ]
+  },
+  {
+   "id": "c1_03",
+   "kind": "vo",
+   "note": "Old sign BOARDING HOUSE swings off its hook.",
+   "vo": [
+    {
+     "text": "It was built around 1900, and at one point it had been a boarding house."
+    }
+   ]
+  },
+  {
+   "id": "c1_04",
+   "kind": "vo",
+   "note": "Kids pour out of the station wagon.",
+   "vo": [
+    {
+     "text": "It needed work. It had room for a big family, and the Ackleys had one."
+    }
+   ]
+  },
+  {
+   "id": "c1_05",
+   "kind": "vo",
+   "note": "Two grey-faced kids at the fence.",
+   "vo": [
+    {
+     "text": "Then the neighbourhood kids came over to say hello."
+    }
+   ]
+  },
+  {
+   "id": "c1_06",
+   "kind": "voiced",
+   "note": "Close-up of the neighbour kid, white handwriting line.",
+   "vo": [
+    {
+     "text": "You know your house is haunted, right?",
+     "who": "kid"
+    }
+   ]
+  },
+  {
+   "id": "c1_07",
+   "kind": "vo",
+   "note": "Helen and George, blank faces, holding a lamp.",
+   "vo": [
+    {
+     "text": "The Ackleys did not know that."
+    }
+   ]
+  },
+  {
+   "id": "c1_08",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "They found out anyway."
+    }
+   ]
+  },
+  {
+   "id": "c1_09",
+   "kind": "vo",
+   "note": "Night interior. Ceiling, footstep marks pop across it.",
+   "vo": [
+    {
+     "text": "Helen said there were footsteps upstairs when nobody was up there."
+    }
+   ]
+  },
+  {
+   "id": "c1_10",
+   "kind": "vo",
+   "note": "Door close-up, it swings shut. Thud.",
+   "vo": [
+    {
+     "text": "Doors closed on their own."
+    }
+   ]
+  },
+  {
+   "id": "c1_11",
+   "kind": "vo",
+   "note": "Faint white outline of a figure in the hallway.",
+   "vo": [
+    {
+     "text": "And one ghost seemed to have a very specific job."
+    }
+   ]
+  },
+  {
+   "id": "c1_12",
+   "kind": "vo",
+   "note": "Cynthia asleep, bed rattling (shake keyframes). Name label.",
+   "vo": [
+    {
+     "text": "Every school morning, something shook her daughter Cynthia's bed to wake her up."
+    }
+   ]
+  },
+  {
+   "id": "c1_13",
+   "kind": "vo",
+   "note": "Alarm clock with tiny ghost sheet on it. Silent bubble from clock: BRRRING.",
+   "vo": [
+    {
+     "text": "Like an alarm clock, except dead."
+    }
+   ]
+  },
+  {
+   "id": "c1_14",
+   "kind": "vo",
+   "note": "Calendar, a week circled in red.",
+   "vo": [
+    {
+     "text": "Then spring break came around."
+    }
+   ]
+  },
+  {
+   "id": "c1_15",
+   "kind": "vo",
+   "note": "Cynthia standing on her bed, addressing the ceiling.",
+   "vo": [
+    {
+     "text": "So before bed, Cynthia made an announcement to the empty room."
+    }
+   ]
+  },
+  {
+   "id": "c1_16",
+   "kind": "voiced",
+   "note": "Close-up Cynthia, line in white handwriting.",
+   "vo": [
+    {
+     "text": "No school tomorrow. I'm sleeping in.",
+     "who": "cyn"
+    }
+   ]
+  },
+  {
+   "id": "c1_17",
+   "kind": "vo",
+   "note": "Morning light, Cynthia asleep, bed still. Clock reads 10:42.",
+   "vo": [
+    {
+     "text": "The next morning, the bed didn't move."
+    }
+   ]
+  },
+  {
+   "id": "c1_18",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "A ghost that respects the school calendar."
+    }
+   ]
+  },
+  {
+   "id": "c1_19",
+   "kind": "vo",
+   "note": "Wrapped box appears on the kitchen table with a pop.",
+   "vo": [
+    {
+     "text": "According to Helen, the ghosts also left presents."
+    }
+   ]
+  },
+  {
+   "id": "c1_20",
+   "kind": "vo",
+   "note": "Detail punch on the tongs.",
+   "vo": [
+    {
+     "text": "A pair of tiny silver sugar tongs."
+    }
+   ]
+  },
+  {
+   "id": "c1_21",
+   "kind": "vo",
+   "note": "Rings and coins pop in a row.",
+   "vo": [
+    {
+     "text": "Baby rings for the grandkids. Coins."
+    }
+   ]
+  },
+  {
+   "id": "c1_22",
+   "kind": "vo",
+   "note": "The tongs blink out.",
+   "vo": [
+    {
+     "text": "Some of those gifts later disappeared the same way they showed up."
+    }
+   ]
+  },
+  {
+   "id": "c1_23",
+   "kind": "vo",
+   "note": "Helen on a ladder with a roller. Pale figure in a tricorn hat behind her.",
+   "vo": [
+    {
+     "text": "Once, while Helen was painting, she said a man dressed like a Revolutionary War soldier stood and watched her."
+    }
+   ]
+  },
+  {
+   "id": "c1_24",
+   "kind": "vo",
+   "note": "The figure nods, then fades out.",
+   "vo": [
+    {
+     "text": "He smiled. He nodded. Then he was gone."
+    }
+   ]
+  },
+  {
+   "id": "c1_25",
+   "kind": "vo",
+   "note": "Helen smiling, paint roller in hand.",
+   "vo": [
+    {
+     "text": "Helen wasn't scared. She thought it was sort of lovely."
+    }
+   ]
+  },
+  {
+   "id": "c1_26",
+   "kind": "vo",
+   "note": "Family dinner, one empty chair pulled out slightly.",
+   "vo": [
+    {
+     "text": "As far as the Ackleys were concerned, the ghosts were friendly."
+    }
+   ]
+  },
+  {
+   "id": "c1_27",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Friendly ghosts are still ghosts."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch2",
+   "kind": "title",
+   "note": "Chapter 2: Ghost, Published",
+   "min": 2.0
+  },
+  {
+   "id": "c2_01",
+   "kind": "vo",
+   "note": "Neighbour drawing curtains on a creepy house.",
+   "vo": [
+    {
+     "text": "Most people with a haunted house keep it quiet."
+    }
+   ]
+  },
+  {
+   "id": "c2_02",
+   "kind": "vo",
+   "note": "Helen at a typewriter, then dropping an envelope in a mailbox.",
+   "vo": [
+    {
+     "text": "Helen mailed hers to Reader's Digest."
+    }
+   ]
+  },
+  {
+   "id": "c2_03",
+   "kind": "vo",
+   "note": "Magazine close-up on a newsstand (generic masthead, no real logo).",
+   "vo": [
+    {
+     "text": "In May 1977 the magazine printed her story."
+    }
+   ]
+  },
+  {
+   "id": "c2_04",
+   "kind": "vo",
+   "note": "Newspaper-style headline shot with the title.",
+   "vo": [
+    {
+     "text": "The title was Our Haunted House on the Hudson."
+    }
+   ]
+  },
+  {
+   "id": "c2_05",
+   "kind": "vo",
+   "note": "Globe, little magazines popping onto the US.",
+   "vo": [
+    {
+     "text": "Back then that magazine landed in millions of homes."
+    }
+   ]
+  },
+  {
+   "id": "c2_05b",
+   "kind": "vo",
+   "note": "Magazine pages flip, little drawings of each story.",
+   "vo": [
+    {
+     "text": "It had the shaking bed. It had the gifts. It had the man who watched her paint."
+    }
+   ]
+  },
+  {
+   "id": "c2_06",
+   "kind": "vo",
+   "note": "The ghost in the hallway, holding the magazine, pleased.",
+   "vo": [
+    {
+     "text": "So now the ghosts were national news. Sort of."
+    }
+   ]
+  },
+  {
+   "id": "c2_07",
+   "kind": "vo",
+   "note": "Local newspaper on a porch step.",
+   "vo": [
+    {
+     "text": "In 1982 she wrote about them again, this time for a local paper."
+    }
+   ]
+  },
+  {
+   "id": "c2_08",
+   "kind": "vo",
+   "note": "Tour group (grey crowd) at the gate, guide with a flag.",
+   "vo": [
+    {
+     "text": "Later the house made it onto a walking tour of Nyack."
+    }
+   ]
+  },
+  {
+   "id": "c2_09",
+   "kind": "vo",
+   "note": "Newspaper close-up. Marker swipe on: a riverfront Victorian (with ghost).",
+   "vo": [
+    {
+     "text": "One newspaper described it as a riverfront Victorian, with ghost."
+    }
+   ]
+  },
+  {
+   "id": "c2_10",
+   "kind": "vo",
+   "note": "Listing card: 5 BR, river view, (with ghost).",
+   "vo": [
+    {
+     "text": "With ghost. In brackets. Like it was a parking space."
+    }
+   ]
+  },
+  {
+   "id": "c2_11",
+   "kind": "vo",
+   "note": "Street of neighbours all turning to look at the house.",
+   "vo": [
+    {
+     "text": "In Nyack, people knew about this house."
+    }
+   ]
+  },
+  {
+   "id": "c2_12",
+   "kind": "mascot",
+   "note": "Hard cut: host mascot huge in frame on a plain wall.",
+   "vo": [
+    {
+     "text": "Okay, quick pause."
+    }
+   ]
+  },
+  {
+   "id": "c2_13",
+   "kind": "mascot",
+   "note": "Mascot counting on stick fingers.",
+   "vo": [
+    {
+     "text": "Helen told the town. She told a national magazine."
+    }
+   ]
+  },
+  {
+   "id": "c2_14",
+   "kind": "mascot",
+   "note": "Mascot leans in, tired eyes.",
+   "vo": [
+    {
+     "text": "There's one person she didn't tell."
+    }
+   ]
+  },
+  {
+   "id": "c2_15",
+   "kind": "mascot",
+   "note": "Mascot points off-frame. Hard cut back.",
+   "vo": [
+    {
+     "text": "And he's about to sign a contract."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch3",
+   "kind": "title",
+   "note": "Chapter 3: The Buyer from the City",
+   "min": 2.0
+  },
+  {
+   "id": "c3_01",
+   "kind": "vo",
+   "note": "FOR SALE sign hammered into the lawn.",
+   "vo": [
+    {
+     "text": "1989. Helen decides to sell."
+    }
+   ]
+  },
+  {
+   "id": "c3_02",
+   "kind": "vo",
+   "note": "Spotlight intro, name label types: Jeffrey Stambovsky.",
+   "vo": [
+    {
+     "text": "Meet Jeffrey Stambovsky.",
+     "say": "Meet Jeffrey Stambovsky."
+    }
+   ]
+  },
+  {
+   "id": "c3_03",
+   "kind": "vo",
+   "note": "Jeffrey on a city street, skyline behind, holding listings.",
+   "vo": [
+    {
+     "text": "He lives in New York City, and he's shopping for a house up the river."
+    }
+   ]
+  },
+  {
+   "id": "c3_04",
+   "kind": "vo",
+   "note": "Thought cloud over Jeffrey: a sunny house, a dog. No ghosts.",
+   "vo": [
+    {
+     "text": "He has never heard a single Nyack ghost story."
+    }
+   ]
+  },
+  {
+   "id": "c3_05",
+   "kind": "vo",
+   "note": "Jeffrey and Patrice walk up the path. Labels.",
+   "vo": [
+    {
+     "text": "He and his wife Patrice go see 1 LaVeta Place.",
+     "say": "He and his wife Patrice go see One LaVeta Place."
+    }
+   ]
+  },
+  {
+   "id": "c3_06",
+   "kind": "bubble",
+   "note": "Seller's agent (generic, plaque SELLER'S AGENT) in the hall. Silent bubble: Great light! Very quiet!",
+   "vo": [
+    {
+     "text": "The tour goes great."
+    }
+   ]
+  },
+  {
+   "id": "c3_07",
+   "kind": "vo",
+   "note": "Ghost peeking from behind a doorframe, finger to lips.",
+   "vo": [
+    {
+     "text": "Nobody brings up the ghosts."
+    }
+   ]
+  },
+  {
+   "id": "c3_08",
+   "kind": "vo",
+   "note": "Price box pops: $650,000.",
+   "vo": [
+    {
+     "text": "He agrees to pay $650,000."
+    }
+   ]
+  },
+  {
+   "id": "c3_09",
+   "kind": "vo",
+   "note": "Cash stack slides across a desk. Price box: $32,500.",
+   "vo": [
+    {
+     "text": "He puts down $32,500."
+    }
+   ]
+  },
+  {
+   "id": "c3_10",
+   "kind": "vo",
+   "note": "Desk calendar, Oct 2 circled red.",
+   "vo": [
+    {
+     "text": "Closing is set for October 2, 1989.",
+     "say": "Closing is set for October second, nineteen eighty nine."
+    }
+   ]
+  },
+  {
+   "id": "c3_11",
+   "kind": "vo",
+   "note": "Inspector with a clipboard and flashlight.",
+   "vo": [
+    {
+     "text": "He does this properly. He gets an inspection."
+    }
+   ]
+  },
+  {
+   "id": "c3_12",
+   "kind": "bubble",
+   "note": "Inspector's bubble: Roof OK! Pipes OK! Ghost waving behind him.",
+   "vo": [
+    {
+     "text": "The roof is fine. The pipes are fine."
+    }
+   ]
+  },
+  {
+   "id": "c3_13",
+   "kind": "vo",
+   "note": "Document close-up stamped CLEAR.",
+   "vo": [
+    {
+     "text": "He has the title checked too."
+    }
+   ]
+  },
+  {
+   "id": "c3_14",
+   "kind": "vo",
+   "note": "Two reports side by side, green checks.",
+   "vo": [
+    {
+     "text": "Neither report says anything about ghosts."
+    }
+   ]
+  },
+  {
+   "id": "c3_15",
+   "kind": "vo",
+   "note": "Checklist close-up: ROOF, PLUMBING, WIRING... no GHOSTS line.",
+   "vo": [
+    {
+     "text": "Because there isn't a box for that."
+    }
+   ]
+  },
+  {
+   "id": "c3_16",
+   "kind": "vo",
+   "note": "Jeffrey at a cafe counter, locals whispering.",
+   "vo": [
+    {
+     "text": "Then he hears what half of Nyack already knew."
+    }
+   ]
+  },
+  {
+   "id": "c3_17",
+   "kind": "vo",
+   "note": "Man in glasses and bow tie leaning in. Plaque: LOCAL ARCHITECT.",
+   "vo": [
+    {
+     "text": "One version of the story says a local architect broke the news."
+    }
+   ]
+  },
+  {
+   "id": "c3_18",
+   "kind": "voiced",
+   "note": "Close-up Jeffrey, shocked.",
+   "vo": [
+    {
+     "text": "I'm sorry. The house is what?",
+     "who": "jeff"
+    }
+   ]
+  },
+  {
+   "id": "c3_19",
+   "kind": "vo",
+   "note": "Contract close-up, a little ghost doodle appears in the margin.",
+   "vo": [
+    {
+     "text": "Now the paperwork had a ghost in it."
+    }
+   ]
+  },
+  {
+   "id": "c3_20",
+   "kind": "vo",
+   "note": "Jeffrey reaching for the cash stack, it slides away.",
+   "vo": [
+    {
+     "text": "Jeffrey wanted out of the deal, and he wanted his deposit back."
+    }
+   ]
+  },
+  {
+   "id": "c3_20b",
+   "kind": "vo",
+   "note": "Jeffrey imagining himself old, holding a FOR SALE sign, ghost on his shoulder.",
+   "vo": [
+    {
+     "text": "A reputation like that doesn't wash off. Whoever owns the house next has to sell it to somebody too."
+    }
+   ]
+  },
+  {
+   "id": "c3_21",
+   "kind": "bubble",
+   "note": "Helen with arms crossed. Bubble: basically: A deal's a deal!",
+   "vo": [
+    {
+     "text": "Helen's side saw it differently. Basically, a deal is a deal."
+    }
+   ]
+  },
+  {
+   "id": "c3_22",
+   "kind": "vo",
+   "note": "Split screen with jagged divider: agent on phone / Jeffrey.",
+   "vo": [
+    {
+     "text": "She also said her broker had warned him about the ghosts before closing."
+    }
+   ]
+  },
+  {
+   "id": "c3_23",
+   "kind": "vo",
+   "note": "Jeffrey alone, shaking his head.",
+   "vo": [
+    {
+     "text": "Jeffrey said nobody told him until it was too late."
+    }
+   ]
+  },
+  {
+   "id": "c3_24",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "So he sued."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch4",
+   "kind": "title",
+   "note": "Chapter 4: Buyer Beware",
+   "min": 2.0
+  },
+  {
+   "id": "c4_01",
+   "kind": "vo",
+   "note": "Info backdrop. Big law book.",
+   "vo": [
+    {
+     "text": "Here's the problem. New York already had a rule for this."
+    }
+   ]
+  },
+  {
+   "id": "c4_02",
+   "kind": "vo",
+   "note": "Sign pops: CAVEAT EMPTOR, subtitle: buyer beware.",
+   "vo": [
+    {
+     "text": "Caveat emptor. Latin for buyer beware."
+    }
+   ]
+  },
+  {
+   "id": "c4_03",
+   "kind": "vo",
+   "note": "Infographic: magnifying glass on BUYER, seller shrugging.",
+   "vo": [
+    {
+     "text": "In simple terms, when you buy a house, finding its problems is your job."
+    }
+   ]
+  },
+  {
+   "id": "c4_04",
+   "kind": "vo",
+   "note": "Seller whistling, hands behind back.",
+   "vo": [
+    {
+     "text": "The seller doesn't have to point them out."
+    }
+   ]
+  },
+  {
+   "id": "c4_05",
+   "kind": "vo",
+   "note": "Crack zips across a basement wall.",
+   "vo": [
+    {
+     "text": "Cracked foundation? You should have looked."
+    }
+   ]
+  },
+  {
+   "id": "c4_06",
+   "kind": "vo",
+   "note": "Ghost pops up, waves.",
+   "vo": [
+    {
+     "text": "A ghost?"
+    }
+   ]
+  },
+  {
+   "id": "c4_07",
+   "kind": "vo",
+   "note": "Callback: the neighbour kids at the fence, nodding.",
+   "vo": [
+    {
+     "text": "Well. You should have asked the neighbourhood kids, apparently."
+    }
+   ]
+  },
+  {
+   "id": "c4_08",
+   "kind": "vo",
+   "note": "Courtroom. Gavel slam. Document stamped DISMISSED.",
+   "vo": [
+    {
+     "text": "In April 1990, the trial court threw out his case."
+    }
+   ]
+  },
+  {
+   "id": "c4_08b",
+   "kind": "vo",
+   "note": "Judge peering over glasses at a complaint with a ghost doodle.",
+   "vo": [
+    {
+     "text": "His complaint was basically asking a judge to take ghosts seriously."
+    }
+   ]
+  },
+  {
+   "id": "c4_09",
+   "kind": "vo",
+   "note": "Judge at the bench, sad face. Name plaque: JUSTICE LEHNER.",
+   "vo": [
+    {
+     "text": "Justice Edward Lehner said the buyer had no remedy, and he sounded reluctant about it."
+    }
+   ]
+  },
+  {
+   "id": "c4_10",
+   "kind": "vo",
+   "note": "Helen pushing the contract and a pen toward Jeffrey.",
+   "vo": [
+    {
+     "text": "Meanwhile Helen's side wanted Jeffrey to go ahead and buy the house anyway."
+    }
+   ]
+  },
+  {
+   "id": "c4_11",
+   "kind": "vo",
+   "note": "Jeffrey marching up courthouse steps.",
+   "vo": [
+    {
+     "text": "So he appealed."
+    }
+   ]
+  },
+  {
+   "id": "c4_12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Five judges were about to rule on a ghost."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch5",
+   "kind": "title",
+   "note": "Chapter 5: Legally Haunted",
+   "min": 2.0
+  },
+  {
+   "id": "c5_01",
+   "kind": "vo",
+   "note": "Pull-out reveal of the courthouse. Place caption: Manhattan, 1991.",
+   "vo": [
+    {
+     "text": "The Appellate Division, First Department. Manhattan, 1991."
+    }
+   ]
+  },
+  {
+   "id": "c5_02",
+   "kind": "vo",
+   "note": "Spotlight intro on Rubin in robes. Label types.",
+   "vo": [
+    {
+     "text": "Justice Israel Rubin wrote for the majority."
+    }
+   ]
+  },
+  {
+   "id": "c5_03",
+   "kind": "vo",
+   "note": "Rubin at his desk, grin, quill pen.",
+   "vo": [
+    {
+     "text": "And you can tell he had fun with it."
+    }
+   ]
+  },
+  {
+   "id": "c5_04",
+   "kind": "vo",
+   "note": "Info backdrop.",
+   "vo": [
+    {
+     "text": "His logic went like this."
+    }
+   ]
+  },
+  {
+   "id": "c5_05",
+   "kind": "vo",
+   "note": "Box 1 pops: MAGAZINE.",
+   "vo": [
+    {
+     "text": "Helen told Reader's Digest the house was haunted."
+    }
+   ]
+  },
+  {
+   "id": "c5_06",
+   "kind": "vo",
+   "note": "Boxes 2 and 3 pop: NEWSPAPER, WALKING TOUR.",
+   "vo": [
+    {
+     "text": "She told the local paper. She put it on a walking tour."
+    }
+   ]
+  },
+  {
+   "id": "c5_07",
+   "kind": "vo",
+   "note": "Arrow wipes to a red box: CAN'T TAKE IT BACK.",
+   "vo": [
+    {
+     "text": "So she couldn't turn around in court and say it wasn't."
+    }
+   ]
+  },
+  {
+   "id": "c5_07b",
+   "kind": "vo",
+   "note": "Jeffrey with a city map, Nyack a blank spot labelled ???.",
+   "vo": [
+    {
+     "text": "He added that a buyer from New York City couldn't be expected to know Nyack folklore."
+    }
+   ]
+  },
+  {
+   "id": "c5_08",
+   "kind": "voiced",
+   "note": "Close-up Rubin reading from the opinion. Big set piece.",
+   "vo": [
+    {
+     "text": "As a matter of law, the house is haunted.",
+     "who": "rubin"
+    }
+   ]
+  },
+  {
+   "id": "c5_09",
+   "kind": "silent",
+   "note": "Detail punch: rubber stamp slams HAUNTED onto the deed. Thud.",
+   "min": 1.8
+  },
+  {
+   "id": "c5_10",
+   "kind": "vo",
+   "note": "Contract close-up.",
+   "vo": [
+    {
+     "text": "Then he pointed at the contract."
+    }
+   ]
+  },
+  {
+   "id": "c5_11",
+   "kind": "vo",
+   "note": "Marker swipe on the word VACANT.",
+   "vo": [
+    {
+     "text": "Helen had promised to hand over the house vacant."
+    }
+   ]
+  },
+  {
+   "id": "c5_12",
+   "kind": "vo",
+   "note": "Pull out: three ghosts waving from the windows.",
+   "vo": [
+    {
+     "text": "By her own published account, it was not."
+    }
+   ]
+  },
+  {
+   "id": "c5_13",
+   "kind": "vo",
+   "note": "CAVEAT EMPTOR sign from chapter 4.",
+   "vo": [
+    {
+     "text": "He also took on the buyer beware rule."
+    }
+   ]
+  },
+  {
+   "id": "c5_14",
+   "kind": "vo",
+   "note": "Inspector on the roof, thumbs up.",
+   "vo": [
+    {
+     "text": "A careful buyer can find a leaky roof."
+    }
+   ]
+  },
+  {
+   "id": "c5_15",
+   "kind": "vo",
+   "note": "Inspector checks under a bed. Silent bubble: All clear! Ghost on the bed behind him.",
+   "vo": [
+    {
+     "text": "But no inspection on earth finds a ghost."
+    }
+   ]
+  },
+  {
+   "id": "c5_16",
+   "kind": "vo",
+   "note": "Rubin writing.",
+   "vo": [
+    {
+     "text": "Expecting the buyer to catch one was, in his words,"
+    }
+   ]
+  },
+  {
+   "id": "c5_17",
+   "kind": "voiced",
+   "note": "Close-up Rubin, smug.",
+   "vo": [
+    {
+     "text": "a hobgoblin which should be exorcised.",
+     "who": "rubin"
+    }
+   ]
+  },
+  {
+   "id": "c5_18",
+   "kind": "vo",
+   "note": "CAVEAT EMPTOR sign cracks in half.",
+   "vo": [
+    {
+     "text": "In plain English, the old rule didn't fit this case, so it didn't apply."
+    }
+   ]
+  },
+  {
+   "id": "c5_18b",
+   "kind": "vo",
+   "note": "Agent exhaling, wiping sweat.",
+   "vo": [
+    {
+     "text": "The broker got off the hook, though. The court said the seller's agent had no duty to bring it up."
+    }
+   ]
+  },
+  {
+   "id": "c5_18c",
+   "kind": "vo",
+   "note": "Spotlight swings onto Helen holding her magazine.",
+   "vo": [
+    {
+     "text": "That duty landed on Helen, the person who had been doing all the talking."
+    }
+   ]
+  },
+  {
+   "id": "c5_19",
+   "kind": "vo",
+   "note": "Five judges in a row; two frowning.",
+   "vo": [
+    {
+     "text": "Not everybody on the bench agreed."
+    }
+   ]
+  },
+  {
+   "id": "c5_20",
+   "kind": "vo",
+   "note": "Spotlight on Smith. Label types.",
+   "vo": [
+    {
+     "text": "Justice Smith wrote the dissent."
+    }
+   ]
+  },
+  {
+   "id": "c5_21",
+   "kind": "vo",
+   "note": "Smith tapping the contract.",
+   "vo": [
+    {
+     "text": "Two adults with lawyers signed a contract. If a court is going to undo it, he wrote,"
+    }
+   ]
+  },
+  {
+   "id": "c5_22",
+   "kind": "voiced",
+   "note": "Close-up Smith, unimpressed.",
+   "vo": [
+    {
+     "text": "it should be for a reason more substantive than a poltergeist.",
+     "who": "smith"
+    }
+   ]
+  },
+  {
+   "id": "c5_23",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Fair point. Also very funny."
+    }
+   ]
+  },
+  {
+   "id": "c5_24",
+   "kind": "vo",
+   "note": "Stat card: 3 TO 2.",
+   "vo": [
+    {
+     "text": "The vote was three to two."
+    }
+   ]
+  },
+  {
+   "id": "c5_25",
+   "kind": "vo",
+   "note": "Jeffrey on the courthouse steps, fist pump. Calendar flips to July 18.",
+   "vo": [
+    {
+     "text": "On July 18, 1991, Jeffrey got the right to fight to undo the sale.",
+     "say": "On July eighteenth, nineteen ninety one, Jeffrey got the right to fight to undo the sale."
+    }
+   ]
+  },
+  {
+   "id": "c5_26",
+   "kind": "vo",
+   "note": "Law students in a lecture hall laughing. Board: STAMBOVSKY v. ACKLEY.",
+   "vo": [
+    {
+     "text": "Lawyers still call it the Ghostbusters ruling, because the opinion actually references the movie."
+    }
+   ]
+  },
+  {
+   "id": "c5_27",
+   "kind": "vo",
+   "note": "The cash stack floats, question marks pop.",
+   "vo": [
+    {
+     "text": "And the $32,500? Honestly, the accounts don't agree on what happened to it."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch6",
+   "kind": "title",
+   "note": "Epilogue: Who Keeps the Ghosts?",
+   "min": 2.0
+  },
+  {
+   "id": "e01",
+   "kind": "vo",
+   "note": "SOLD sticker slaps on the sign.",
+   "vo": [
+    {
+     "text": "Helen sold the house to somebody else."
+    }
+   ]
+  },
+  {
+   "id": "e02",
+   "kind": "vo",
+   "note": "Kreskin (generic cast, plaque MENTALIST) at the gate, hand to temple.",
+   "vo": [
+    {
+     "text": "At one point the Amazing Kreskin, the famous mentalist, had been interested in buying it."
+    }
+   ]
+  },
+  {
+   "id": "e02b",
+   "kind": "vo",
+   "note": "Crystal ball, tarot cards and a ouija-free spirit board pop onto shelves.",
+   "vo": [
+    {
+     "text": "He reportedly wanted a place to keep his collection of paranormal memorabilia."
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "kind": "vo",
+   "note": "Helen with suitcases under a palm tree. Place caption: Florida, 1991.",
+   "vo": [
+    {
+     "text": "In 1991 Helen moved to Florida."
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "kind": "vo",
+   "note": "Close-up of her suitcase. It wiggles.",
+   "vo": [
+    {
+     "text": "She was reportedly heard saying she was taking the ghosts with her."
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "kind": "vo",
+   "note": "Suitcase lid lifts a crack, two glowing eyes.",
+   "vo": [
+    {
+     "text": "Maybe she did."
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "kind": "vo",
+   "note": "New family in the living room, calm.",
+   "vo": [
+    {
+     "text": "Later owners say they've never seen a thing."
+    }
+   ]
+  },
+  {
+   "id": "e06b",
+   "kind": "vo",
+   "note": "Still bed. Empty kitchen table.",
+   "vo": [
+    {
+     "text": "No shaking beds. No sugar tongs."
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "kind": "silent",
+   "note": "Flashback montage, 0.8 s each: shaking bed, sugar tongs, magazine, Rubin's stamp, Smith's frown.",
+   "min": 4.0
+  },
+  {
+   "id": "e08",
+   "kind": "vo",
+   "note": "Empty hallway, daylight.",
+   "vo": [
+    {
+     "text": "Which makes sense, if you think about it."
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "kind": "vo",
+   "note": "Callback: Cynthia's still bed, spring-break calendar.",
+   "vo": [
+    {
+     "text": "These ghosts always did know when to take a break."
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "kind": "vo",
+   "note": "The house at dusk, tour group back at the gate.",
+   "vo": [
+    {
+     "text": "Legally, that ruling only counted against Helen. The nickname stuck anyway."
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "kind": "mascot",
+   "note": "Host mascot, then cut to the neighbour kids at the fence waving.",
+   "vo": [
+    {
+     "text": "So if you ever buy an old house, ask the neighbours first. Especially the kids."
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "end",
+   "kind": "silent",
+   "note": "End card: Subscribe (brush script on black), outro music.",
+   "min": 12.0
+  }
+ ]
+}

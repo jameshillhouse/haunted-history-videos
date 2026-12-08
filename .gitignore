@@ -1,0 +1,8 @@
+*.mp4
+*.wav
+*.png
+*.jpg
+page_*.html
+sb_*/
+parts/
+__pycache__/

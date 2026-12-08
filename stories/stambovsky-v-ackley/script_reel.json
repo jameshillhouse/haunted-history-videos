@@ -1,0 +1,202 @@
+{
+ "voices": {
+  "N": 16,
+  "helen": 3,
+  "jeff": 13,
+  "cyn": 10,
+  "kid": 9,
+  "rubin": 17,
+  "smith": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "r01",
+   "kind": "vo",
+   "note": "HOOK. House at night, text on screen: LEGALLY HAUNTED.",
+   "vo": [
+    {
+     "text": "A New York court once ruled this house is haunted."
+    }
+   ]
+  },
+  {
+   "id": "r02",
+   "kind": "vo",
+   "note": "Gavel slam over the house.",
+   "vo": [
+    {
+     "text": "Not a rumour. A ruling."
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "kind": "vo",
+   "note": "Place caption reveal.",
+   "vo": [
+    {
+     "text": "Nyack, New York. 1989."
+    }
+   ],
+   "min": 1.6
+  },
+  {
+   "id": "r04",
+   "kind": "vo",
+   "note": "Jeffrey + price box $32,500.",
+   "vo": [
+    {
+     "text": "Jeffrey Stambovsky puts $32,500 down on an old Victorian.",
+     "say": "Jeffrey Stambovsky puts thirty two thousand five hundred dollars down on an old Victorian."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "kind": "vo",
+   "note": "Locals whispering, Jeffrey shocked.",
+   "vo": [
+    {
+     "text": "Then he learns the whole town thinks it's haunted."
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "kind": "vo",
+   "note": "Helen with magazine, label.",
+   "vo": [
+    {
+     "text": "Because the owner, Helen Ackley, told them. She also told Reader's Digest."
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "kind": "vo",
+   "note": "Jeffrey on courthouse steps.",
+   "vo": [
+    {
+     "text": "He sues to get out of the deal."
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "kind": "card",
+   "note": "Black card, under 1 s.",
+   "vo": [
+    {
+     "text": "He loses."
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "kind": "vo",
+   "note": "Jeffrey marching back up the steps.",
+   "vo": [
+    {
+     "text": "So he appeals."
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "vo",
+   "note": "Rubin spotlight, label.",
+   "vo": [
+    {
+     "text": "1991. Justice Israel Rubin writes the opinion."
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "vo",
+   "note": "Three boxes stack vertically with a downward arrow.",
+   "vo": [
+    {
+     "text": "She told the world the house was haunted, so she can't deny it now."
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "voiced",
+   "note": "Rubin close-up, then HAUNTED stamp.",
+   "vo": [
+    {
+     "text": "As a matter of law, the house is haunted.",
+     "who": "rubin"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "vo",
+   "note": "Smith frowning.",
+   "vo": [
+    {
+     "text": "One judge wasn't having it."
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "voiced",
+   "note": "Smith close-up.",
+   "vo": [
+    {
+     "text": "It should be for a reason more substantive than a poltergeist.",
+     "who": "smith"
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "vo",
+   "note": "Stat card 3 TO 2.",
+   "vo": [
+    {
+     "text": "Three to two. The buyer gets his shot at undoing the sale."
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "vo",
+   "note": "Suitcase wiggles under a palm tree.",
+   "vo": [
+    {
+     "text": "Helen moved to Florida and reportedly said she was taking the ghosts with her."
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "kind": "vo",
+   "note": "Calm new family, ghost-free.",
+   "vo": [
+    {
+     "text": "The next owners? Never saw a thing."
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "kind": "mascot",
+   "note": "CTA: host mascot points up at the follow button area.",
+   "vo": [
+    {
+     "text": "Follow for more horror stories that ended up in court."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}
