@@ -9,7 +9,7 @@ asking James to approve the drafted posts. Nothing is published without his "yes
 - vidIQ platformAccountId: YouTube `UCog_p9UmQRxZLRU7yqVo1GA`, TikTok `_000bqJUnQAYV8m1Xch30P9_miDdfa_vBfzt`.
   Confirm both with `vidiq_social_account_list` (canPublish true) before drafting.
 - Story tracker (Notion data source): `collection://4300b091-cbe6-8182-98ed-000b6565ae9c` ("Haunted History Story Tracker").
-- Video hosting: GitHub releases on `jameshillhouse/haunted-history-videos` (this repo, public).
+- Video hosting: the `media` branch of `jameshillhouse/haunted-history-videos` (this repo, public); raw links feed vidIQ.
 - Timezone: America/New_York.
 
 ## Schedule
@@ -116,13 +116,20 @@ A 60 s Short renders in about 5 to 8 minutes; render Shorts in parallel (2 at a 
 
 ## Step 7: host the MP4s and import to vidIQ
 
+Releases can't be created from these sessions, so videos go on the orphan `media` branch and vidIQ imports the raw file link.
+GitHub refuses files over 100 MB: if the long video is over 95 MB, re-encode it with `-crf 23` first.
 ```bash
-gh release create <yyyy-mm-dd> "<Title 1>.mp4" "<Title 2>.mp4" ... -R jameshillhouse/haunted-history-videos -t "<yyyy-mm-dd> uploads" -n "auto"
-gh release view <yyyy-mm-dd> -R jameshillhouse/haunted-history-videos --json assets --jq '.assets[].url'
+cd ~ && find . -maxdepth 1 -name '*:*'   # must print nothing before cloning
+git clone --depth 1 -b media https://github.com/jameshillhouse/haunted-history-videos.git ~/media && cd ~/media
+mkdir -p <yyyy-mm-dd> && cp "<path>/<Title>.mp4" <yyyy-mm-dd>/<title-with-hyphens>.mp4     # no spaces in names
+git add -A && git commit -m "Media: <yyyy-mm-dd>" && git -c push.negotiate=true push origin media
 ```
-(If the release exists, use `gh release upload <tag> files --clobber`.) Then `vidiq_video_upload` with `url` = each asset's
-browser download URL, and check `vidiq_video_upload {uploadId}` until ready. Commit the story folder sources
-(script, shots module, vo json; no mp4/wav/png) and push, so later runs can cut Chapter Shorts.
+Link for each file: `https://raw.githubusercontent.com/jameshillhouse/haunted-history-videos/media/<yyyy-mm-dd>/<file>.mp4`.
+Call `vidiq_video_upload` with that `url`; it returns `status: ready` and an `uploadId` (tested 2026-12-08).
+Then commit the story folder sources to `main` (script, shots module, vo json; no mp4/wav/png) and push, so later runs can cut Chapter Shorts.
+
+Cleanup (Sunday run, after its posts are published): reset `media` to only its README with an orphan commit and `git push -f origin media`.
+Videos already imported into vidIQ don't need the GitHub copy.
 
 ## Step 8: drafts, approval, publish
 
@@ -141,5 +148,5 @@ If James never replies, nothing posts. Leave the rows as Drafted; the next run d
 ## Failure handling
 
 - A step fails twice: skip that story (Status Skipped, note why), make the others, and say what happened in the approval message.
-- vidIQ cannot import the URL: tell James and give him the release link to upload by hand in the vidIQ upload card.
+- vidIQ cannot import the URL: tell James and give him the raw link to download and upload by hand in the vidIQ upload card.
 - Never publish anything James has not approved in this run's chat.
