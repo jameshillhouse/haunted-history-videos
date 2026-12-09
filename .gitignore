@@ -6,3 +6,4 @@ page_*.html
 sb_*/
 parts/
 __pycache__/
+*.log

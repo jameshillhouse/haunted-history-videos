@@ -1,0 +1,195 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "d01",
+   "kind": "vo",
+   "note": "Hook: brown paper parcel, glowing.",
+   "vo": [
+    {
+     "text": "The world's most famous cursed diamond was mailed to a museum."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "d02",
+   "kind": "vo",
+   "note": "Price box $145.29.",
+   "vo": [
+    {
+     "text": "Shipping and insurance: $145.29.",
+     "say": "Shipping and insurance: a hundred forty five dollars and twenty nine cents."
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "kind": "vo",
+   "note": "Place caption reveal.",
+   "vo": [
+    {
+     "text": "It started in India, in the 1600s."
+    }
+   ],
+   "min": 1.8
+  },
+  {
+   "id": "d04",
+   "kind": "vo",
+   "note": "Spotlight Tavernier with the gem, label.",
+   "vo": [
+    {
+     "text": "A French gem dealer named Tavernier buys a huge blue diamond."
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "kind": "vo",
+   "note": "King with the gem, 1668 box.",
+   "vo": [
+    {
+     "text": "In 1668, he sells it to King Louis the 14th.",
+     "say": "In sixteen sixty eight, he sells it to King Louis the fourteenth."
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "kind": "vo",
+   "note": "Statue with one empty eye, ghostly.",
+   "vo": [
+    {
+     "text": "Legend says Tavernier stole it from a statue's eye, and the curse got him."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "d07",
+   "kind": "vo",
+   "note": "Tavernier happy in snow. Stamp MYTH.",
+   "vo": [
+    {
+     "text": "Really, he died peacefully in Russia."
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "kind": "vo",
+   "note": "Masked thieves run off, 1792.",
+   "vo": [
+    {
+     "text": "In 1792, thieves loot the French crown jewels. The diamond vanishes.",
+     "say": "In seventeen ninety two, thieves loot the French crown jewels. The diamond vanishes."
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "kind": "vo",
+   "note": "Hope with a catalogue, label, 1839.",
+   "vo": [
+    {
+     "text": "By 1839, a smaller cut of it belongs to Henry Philip Hope. Hence the name.",
+     "say": "By eighteen thirty nine, a smaller cut of it belongs to Henry Philip Hope. Hence the name."
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "kind": "bubble",
+   "note": "Cartier presents, McLean frowns, bubble: basically: Ugly setting.",
+   "vo": [
+    {
+     "text": "In 1910, Pierre Cartier shows it to Evalyn Walsh McLean.",
+     "say": "In nineteen ten, Pierre Cartier shows it to Evalyn Walsh McLean."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "d12",
+   "kind": "vo",
+   "note": "Calendar weekend, diamond on a pillow.",
+   "vo": [
+    {
+     "text": "So Cartier resets it and leaves it with her for a weekend."
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "kind": "vo",
+   "note": "Price box $180,000.",
+   "vo": [
+    {
+     "text": "She buys it in 1911 for $180,000.",
+     "say": "She buys it in nineteen eleven for a hundred eighty thousand dollars."
+    }
+   ]
+  },
+  {
+   "id": "d14",
+   "kind": "vo",
+   "note": "Cartier winking, CURSE sign.",
+   "vo": [
+    {
+     "text": "And the curse? Some historians think the sellers helped spread it."
+    }
+   ]
+  },
+  {
+   "id": "d15",
+   "kind": "vo",
+   "note": "McLean wearing it, grinning.",
+   "vo": [
+    {
+     "text": "She believed in it. She wore it anyway."
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "kind": "vo",
+   "note": "Winston hands parcel to postman, 1958.",
+   "vo": [
+    {
+     "text": "In 1958, Harry Winston donates it to the Smithsonian.",
+     "say": "In nineteen fifty eight, Harry Winston donates it to the Smithsonian."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "d17",
+   "kind": "vo",
+   "note": "Callback: parcel arrives at museum, price box.",
+   "vo": [
+    {
+     "text": "By registered mail. $145.29, mostly insurance.",
+     "say": "By registered mail. A hundred forty five dollars and twenty nine cents, mostly insurance."
+    }
+   ]
+  },
+  {
+   "id": "d18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more cursed history."
+    }
+   ],
+   "tail": 0.5
+  }
+ ]
+}

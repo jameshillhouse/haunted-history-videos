@@ -1,0 +1,199 @@
+{
+ "voices": {
+  "N": 16,
+  "dev": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "m01",
+   "kind": "vo",
+   "note": "Hook: ship at sea, night-ish blue.",
+   "vo": [
+    {
+     "text": "Ten people sailed out of New York on this ship."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "m02",
+   "kind": "vo",
+   "note": "Empty deck, wheel turning by itself.",
+   "vo": [
+    {
+     "text": "The ship turned up. The people never did."
+    }
+   ]
+  },
+  {
+   "id": "m03",
+   "kind": "vo",
+   "note": "Harbour, place caption.",
+   "vo": [
+    {
+     "text": "It started in New York, November 7, 1872."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "m04",
+   "kind": "vo",
+   "note": "Ship sails out, name sign.",
+   "vo": [
+    {
+     "text": "The Mary Celeste sets off for Genoa, Italy."
+    }
+   ]
+  },
+  {
+   "id": "m05",
+   "kind": "vo",
+   "note": "Barrels stack, number card 1,700.",
+   "vo": [
+    {
+     "text": "In the hold, about 1,700 barrels of alcohol.",
+     "say": "In the hold, about seventeen hundred barrels of alcohol."
+    }
+   ]
+  },
+  {
+   "id": "m06",
+   "kind": "vo",
+   "note": "Spotlight on the Briggs family, label.",
+   "vo": [
+    {
+     "text": "On board: Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter, and seven crew."
+    }
+   ]
+  },
+  {
+   "id": "m07",
+   "kind": "vo",
+   "note": "Dei Gratia sailor with telescope, caption.",
+   "vo": [
+    {
+     "text": "December 4. Near the Azores, a ship called the Dei Gratia spots her drifting."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "m08",
+   "kind": "bubble",
+   "note": "Rowboat, bubble: Ahoy?",
+   "vo": [
+    {
+     "text": "A few sailors row over and climb aboard."
+    }
+   ]
+  },
+  {
+   "id": "m09",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Nobody."
+    }
+   ]
+  },
+  {
+   "id": "m10",
+   "kind": "vo",
+   "note": "Empty spot on deck where boat sat.",
+   "vo": [
+    {
+     "text": "The lifeboat is gone."
+    }
+   ]
+  },
+  {
+   "id": "m11",
+   "kind": "vo",
+   "note": "Cabin: belongings, 6 MONTHS stat.",
+   "vo": [
+    {
+     "text": "But the crew's things are still there, and six months of food and water."
+    }
+   ]
+  },
+  {
+   "id": "m12",
+   "kind": "vo",
+   "note": "Log slate close-up NOV 25.",
+   "vo": [
+    {
+     "text": "The last log entry is November 25."
+    }
+   ]
+  },
+  {
+   "id": "m13",
+   "kind": "vo",
+   "note": "Official at desk, label, GIBRALTAR.",
+   "vo": [
+    {
+     "text": "In Gibraltar, the attorney general was convinced it was foul play."
+    }
+   ]
+  },
+  {
+   "id": "m14",
+   "kind": "vo",
+   "note": "Question marks.",
+   "vo": [
+    {
+     "text": "No one ever proved it."
+    }
+   ]
+  },
+  {
+   "id": "m15",
+   "kind": "vo",
+   "note": "Doyle at desk, MARIE CELESTE struck through.",
+   "vo": [
+    {
+     "text": "In 1884, a writer named Arthur Conan Doyle wrote a story about it, and got the name wrong."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "m16",
+   "kind": "vo",
+   "note": "Fumes from barrels, pump.",
+   "vo": [
+    {
+     "text": "Maybe alcohol fumes scared them into the lifeboat. Maybe it was a clogged pump and rough seas."
+    }
+   ]
+  },
+  {
+   "id": "m17",
+   "kind": "vo",
+   "note": "Ship sailing at dusk, empty boat on horizon.",
+   "vo": [
+    {
+     "text": "The ship sailed on for years. The ten people were never seen again."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "m18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

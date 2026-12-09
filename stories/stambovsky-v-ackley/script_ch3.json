@@ -1,0 +1,201 @@
+{
+ "voices": {
+  "N": 16,
+  "jeff": 13
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "p01",
+   "kind": "vo",
+   "note": "Hook: inspection checklist all green.",
+   "vo": [
+    {
+     "text": "He checked the roof, the pipes and the title."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p02",
+   "kind": "vo",
+   "note": "GHOSTS? line pops on the checklist.",
+   "vo": [
+    {
+     "text": "Nobody checked for ghosts."
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Place caption reveal of the house.",
+   "vo": [
+    {
+     "text": "Nyack, New York. 1989."
+    }
+   ],
+   "min": 1.8
+  },
+  {
+   "id": "p04",
+   "kind": "vo",
+   "note": "Spotlight intro, name label.",
+   "vo": [
+    {
+     "text": "Jeffrey Stambovsky lives in New York City."
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "kind": "vo",
+   "note": "Thought cloud: sunny house.",
+   "vo": [
+    {
+     "text": "He's never heard a single Nyack ghost story."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "kind": "vo",
+   "note": "Price box $650,000.",
+   "vo": [
+    {
+     "text": "He agrees to pay $650,000 for an old Victorian on the Hudson.",
+     "say": "He agrees to pay six hundred fifty thousand dollars for an old Victorian on the Hudson."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "kind": "vo",
+   "note": "Cash slides across the desk, $32,500 DOWN.",
+   "vo": [
+    {
+     "text": "And he puts $32,500 down.",
+     "say": "And he puts thirty two thousand five hundred dollars down."
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "kind": "bubble",
+   "note": "Inspector bubble: Roof OK! Pipes OK! Ghost waves behind.",
+   "vo": [
+    {
+     "text": "The inspection comes back fine."
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "kind": "vo",
+   "note": "Title report stamped CLEAR.",
+   "vo": [
+    {
+     "text": "The title comes back clear."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "kind": "vo",
+   "note": "Cafe counter, locals whisper.",
+   "vo": [
+    {
+     "text": "Then he learns the seller had been telling people for years that the house is haunted."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p11",
+   "kind": "vo",
+   "note": "Three boxes pop on each word.",
+   "vo": [
+    {
+     "text": "Reader's Digest. The local paper. A walking tour."
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "kind": "voiced",
+   "note": "Jeffrey close-up, shocked.",
+   "vo": [
+    {
+     "text": "I'm sorry. The house is what?",
+     "who": "jeff"
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "kind": "vo",
+   "note": "Split screen phone call: agent / Jeffrey.",
+   "vo": [
+    {
+     "text": "Her side said the broker had warned him, and he joked about calling the Ghostbusters."
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "kind": "vo",
+   "note": "Jeffrey close-up, shrugging.",
+   "vo": [
+    {
+     "text": "Jeffrey said nobody told him."
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "kind": "vo",
+   "note": "Cash stack slides away.",
+   "vo": [
+    {
+     "text": "He wanted out, and he wanted his $32,500 back.",
+     "say": "He wanted out, and he wanted his thirty two thousand five hundred dollars back."
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "kind": "card",
+   "note": "Black card, under 1 s.",
+   "vo": [
+    {
+     "text": "So he sued."
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "kind": "vo",
+   "note": "Courtroom, DISMISSED stamp, caption April 1990.",
+   "vo": [
+    {
+     "text": "In April 1990, the trial court threw out his case."
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Part 3: a court has to rule on a ghost. Follow so you don't miss it."
+    }
+   ],
+   "tail": 0.8,
+   "mood": "warm"
+  }
+ ]
+}
