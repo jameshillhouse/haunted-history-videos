@@ -1,0 +1,205 @@
+{
+ "voices": {
+  "N": 16,
+  "tour": 9,
+  "carp": 11
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "w01",
+   "kind": "vo",
+   "note": "Hook: house growing, 36 YEARS.",
+   "vo": [
+    {
+     "text": "One woman kept building the same house for 36 years."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w02",
+   "kind": "vo",
+   "note": "Pale ghosts around the house.",
+   "vo": [
+    {
+     "text": "Legend says the ghosts made her do it."
+    }
+   ]
+  },
+  {
+   "id": "w03",
+   "kind": "vo",
+   "note": "Orchard farmhouse reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in San Jose, California, in 1886."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "w04",
+   "kind": "vo",
+   "note": "Sarah spotlight, 8 ROOMS, label.",
+   "vo": [
+    {
+     "text": "Sarah Winchester buys an eight-room farmhouse."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "w05",
+   "kind": "vo",
+   "note": "Sarah sad, portraits on wall.",
+   "vo": [
+    {
+     "text": "She had lost her baby daughter. Then her husband, of the Winchester rifle family."
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "kind": "vo",
+   "note": "Stat card $20 MILLION.",
+   "vo": [
+    {
+     "text": "She inherited about $20 million."
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "kind": "vo",
+   "note": "Carpenters, house adding wings.",
+   "vo": [
+    {
+     "text": "So she started building. And she didn't stop."
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "kind": "vo",
+   "note": "Staircase into ceiling.",
+   "vo": [
+    {
+     "text": "Stairs that end at the ceiling."
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "kind": "voiced",
+   "note": "Tourist and carpenter skit.",
+   "vo": [
+    {
+     "text": "Where does this staircase go?",
+     "who": "tour"
+    },
+    {
+     "text": "Up. Then nowhere.",
+     "who": "carp"
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "kind": "vo",
+   "note": "Door onto bricks, interior window.",
+   "vo": [
+    {
+     "text": "Doors that open onto walls. Windows inside the house."
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "kind": "bubble",
+   "note": "Medium with crystal ball, bubble: basically: never stop building.",
+   "vo": [
+    {
+     "text": "The story goes, a medium told her the ghosts of people killed by Winchester rifles would haunt her, unless she kept building."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "w12",
+   "kind": "vo",
+   "note": "Historian shrugs, LEGEND stamp.",
+   "vo": [
+    {
+     "text": "Historians call that part a legend."
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "kind": "vo",
+   "note": "Numbers pop one by one.",
+   "vo": [
+    {
+     "text": "What's real is the house. 160 rooms. 10,000 windows. 2,000 doors."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "w14",
+   "kind": "vo",
+   "note": "Calendar date, hammer set down.",
+   "vo": [
+    {
+     "text": "She built until she died on September 5, 1922."
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Then the hammering stopped."
+    }
+   ]
+  },
+  {
+   "id": "w16",
+   "kind": "vo",
+   "note": "Tour group at gate, sign.",
+   "vo": [
+    {
+     "text": "The next year, it opened to tourists as the Winchester Mystery House."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w17",
+   "kind": "vo",
+   "note": "Callback: staircase to ceiling, ghost sitting on top step.",
+   "vo": [
+    {
+     "text": "And the stairs still go nowhere."
+    }
+   ]
+  },
+  {
+   "id": "w18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

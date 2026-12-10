@@ -1,0 +1,190 @@
+{
+ "voices": {
+  "N": 16,
+  "hist": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "f01",
+   "kind": "vo",
+   "note": "Hook: stone castle at night, lightning.",
+   "vo": [
+    {
+     "text": "They call it the most haunted house in Ohio."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "f02",
+   "kind": "vo",
+   "note": "Medium with crystal ball.",
+   "vo": [
+    {
+     "text": "Its scariest story came from a psychic."
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "kind": "vo",
+   "note": "Street reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Cleveland, Ohio, in 1881."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "f04",
+   "kind": "vo",
+   "note": "Tiedemann spotlight, label.",
+   "vo": [
+    {
+     "text": "Hannes Tiedemann, a German grocer turned banker, builds a stone mansion."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "f05",
+   "kind": "vo",
+   "note": "Castle with 4 FLOORS, 20+ ROOMS.",
+   "vo": [
+    {
+     "text": "Four stories. More than 20 rooms."
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "kind": "vo",
+   "note": "Tiedemann sad by a portrait, candle.",
+   "vo": [
+    {
+     "text": "But the family had real grief. His daughter Emma died of diabetes at 15."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "f07",
+   "kind": "vo",
+   "note": "House at night, window glows.",
+   "vo": [
+    {
+     "text": "Decades later, the ghost stories began."
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "kind": "vo",
+   "note": "Family in hallway, bubble: basically: it's evil. Move out.",
+   "vo": [
+    {
+     "text": "Around 1968, the family living there said someone warned them the house was evil."
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "kind": "vo",
+   "note": "Woman in black silhouette in tower window.",
+   "vo": [
+    {
+     "text": "Locals tell of a woman in black at a window. A baby crying when no baby was there."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "f10",
+   "kind": "vo",
+   "note": "Closet door, bones (cartoon, non-graphic), 1975.",
+   "vo": [
+    {
+     "text": "In 1975, old human bones turned up in a closet."
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "kind": "vo",
+   "note": "Owner with TOURS sign, smug.",
+   "vo": [
+    {
+     "text": "The owner was selling ghost tours. Many believe he planted them."
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "kind": "bubble",
+   "note": "Medium, bubble: basically: he confessed!",
+   "vo": [
+    {
+     "text": "Then in 1980, a medium said Tiedemann's ghost had confessed to killing a niece and a servant."
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "kind": "voiced",
+   "note": "Historian close-up, label William Krejci.",
+   "vo": [
+    {
+     "text": "The servant girl and niece never existed.",
+     "who": "hist"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "kind": "vo",
+   "note": "Cutaway: tiny staircase.",
+   "vo": [
+    {
+     "text": "And the secret passages? A small servants' staircase."
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The murders were made up. The grief was real."
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "kind": "vo",
+   "note": "Tour group at castle door, moon.",
+   "vo": [
+    {
+     "text": "Today the castle hosts tours, and people pay to spend the night."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "f17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "voices": {
+  "N": 16,
+  "helen": 3
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "n01",
+   "kind": "vo",
+   "note": "Hook: Cynthia asleep, bed shaking.",
+   "vo": [
+    {
+     "text": "This ghost woke a girl up for school every morning."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "n02",
+   "kind": "vo",
+   "note": "Calendar, spring break circled.",
+   "vo": [
+    {
+     "text": "Then it took spring break off."
+    }
+   ]
+  },
+  {
+   "id": "n03",
+   "kind": "vo",
+   "note": "House reveal, place caption.",
+   "vo": [
+    {
+     "text": "It started in Nyack, New York, in the 1960s."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "n04",
+   "kind": "vo",
+   "note": "Helen and George, name label.",
+   "vo": [
+    {
+     "text": "Helen Ackley's family moves into an old Victorian on the Hudson."
+    }
+   ]
+  },
+  {
+   "id": "n05",
+   "kind": "bubble",
+   "note": "Kid close-up, bubble: basically: it's haunted.",
+   "vo": [
+    {
+     "text": "The neighbor kids had a warning for them."
+    }
+   ]
+  },
+  {
+   "id": "n06",
+   "kind": "vo",
+   "note": "Ceiling footsteps.",
+   "vo": [
+    {
+     "text": "Helen said there were footsteps upstairs when nobody was up there."
+    }
+   ]
+  },
+  {
+   "id": "n08",
+   "kind": "vo",
+   "note": "Cynthia bed shaking, label.",
+   "vo": [
+    {
+     "text": "On school mornings, the story goes, something shook her daughter Cynthia's bed."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "n09",
+   "kind": "vo",
+   "note": "Alarm clock with sheet ghost.",
+   "vo": [
+    {
+     "text": "Like an alarm clock, except dead."
+    }
+   ]
+  },
+  {
+   "id": "n10",
+   "kind": "bubble",
+   "note": "Cynthia on bed, bubble: basically: no school, let me sleep!",
+   "vo": [
+    {
+     "text": "Over spring break, Cynthia told the empty room she wanted to sleep in."
+    }
+   ]
+  },
+  {
+   "id": "n11",
+   "kind": "vo",
+   "note": "Morning, bed still.",
+   "vo": [
+    {
+     "text": "The next morning, her bed did not shake."
+    }
+   ]
+  },
+  {
+   "id": "n12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Polite ghost."
+    }
+   ]
+  },
+  {
+   "id": "n13",
+   "kind": "vo",
+   "note": "Three ghosts pop in, 3 GHOSTS.",
+   "vo": [
+    {
+     "text": "Helen said the house had 3 ghosts, all from the Revolutionary War era."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "n14",
+   "kind": "vo",
+   "note": "Helen on ladder, ghost rocking in midair.",
+   "vo": [
+    {
+     "text": "One watched her paint the ceiling, rocking in a chair that wasn't there."
+    }
+   ]
+  },
+  {
+   "id": "n15",
+   "kind": "vo",
+   "note": "Tongs and rings pop.",
+   "vo": [
+    {
+     "text": "They left gifts, she said. Silver sugar tongs. Baby rings."
+    }
+   ]
+  },
+  {
+   "id": "n16",
+   "kind": "voiced",
+   "note": "Helen close-up, real quote.",
+   "vo": [
+    {
+     "text": "I feel comforted by their presence. I feel protected.",
+     "who": "helen"
+    }
+   ]
+  },
+  {
+   "id": "n17",
+   "kind": "vo",
+   "note": "Magazine MAY 1977.",
+   "vo": [
+    {
+     "text": "In 1977 she told the whole story to Reader's Digest."
+    }
+   ]
+  },
+  {
+   "id": "n18",
+   "kind": "vo",
+   "note": "Courtroom, gavel.",
+   "vo": [
+    {
+     "text": "Years later, that story came back to haunt her in court."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "n19",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. The court case is on the channel."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}
