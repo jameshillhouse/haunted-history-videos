@@ -134,6 +134,11 @@ Videos already imported into vidIQ don't need the GitHub copy.
 ## Step 8: drafts, approval, publish
 
 1. `vidiq_social_post_draft_create` per video with the settings above and publishAt at today's slot times (ET, ISO with offset).
+   **Check the YouTube time before asking James.** vidIQ clears the YouTube destination's publishAt whenever a draft is
+   edited with `vidiq_social_post_draft_update` (seen 2026-12-09 and 2026-12-10). Call `vidiq_social_post_draft_get` on every
+   draft and confirm the YouTube destination's `scheduledFor` is its slot time. If it is null, run draft_update on that
+   YouTube destination with publishAt, privacyStatus public and categoryId 24 together, then get it again. Do the same
+   check again after any later edit, and publish only the revision returned by that last check.
 2. Update each Notion row: Status Drafted, Post date.
 3. Send James one message (SendUserMessage) listing each post: title/caption, platform, time, and a link to the release asset so
    he can watch it on his phone. Ask: "Reply yes to post them all, or tell me what to change." Then stop and wait.
