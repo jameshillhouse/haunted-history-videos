@@ -1,0 +1,189 @@
+{
+ "voices": {
+  "N": 16,
+  "guest": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "v01",
+   "kind": "vo",
+   "note": "Small white house at night, push.",
+   "vo": [
+    {
+     "text": "For more than a century, no one has solved what happened in this house."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "v02",
+   "kind": "vo",
+   "note": "Calendar / booking, sleeping bag.",
+   "vo": [
+    {
+     "text": "And you can book a night inside it."
+    }
+   ]
+  },
+  {
+   "id": "v03",
+   "kind": "vo",
+   "note": "Small town street, caption.",
+   "vo": [
+    {
+     "text": "It started in Villisca, Iowa, on June 9, 1912."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "v04",
+   "kind": "vo",
+   "note": "Church with CHILDREN'S DAY sign.",
+   "vo": [
+    {
+     "text": "The Moore family spent the evening at their church's Children's Day program."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "v05",
+   "kind": "vo",
+   "note": "House at dusk, lamps in windows.",
+   "vo": [
+    {
+     "text": "Two young family friends, Lena and Ina Stillinger, came home with them to stay the night."
+    }
+   ]
+  },
+  {
+   "id": "v06",
+   "kind": "vo",
+   "note": "Lamps go out one by one, 8 box.",
+   "vo": [
+    {
+     "text": "By morning, eight people in the house had been killed."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "v07",
+   "kind": "vo",
+   "note": "Detective with magnifier, suspect boards.",
+   "vo": [
+    {
+     "text": "Investigators chased suspects for years."
+    }
+   ]
+  },
+  {
+   "id": "v08",
+   "kind": "vo",
+   "note": "Courtroom, confession torn.",
+   "vo": [
+    {
+     "text": "In 1917, a man named Kelly confessed, then took it back at trial."
+    }
+   ]
+  },
+  {
+   "id": "v09",
+   "kind": "vo",
+   "note": "Two jury boxes, HUNG / NOT GUILTY.",
+   "vo": [
+    {
+     "text": "One jury couldn't agree. A second found him not guilty."
+    }
+   ]
+  },
+  {
+   "id": "v10",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "No one was ever convicted."
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "kind": "vo",
+   "note": "Couple with paint and tools, 1994.",
+   "vo": [
+    {
+     "text": "In 1994, Darwin and Martha Linn bought the house and restored it to how it looked in 1912."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "v12",
+   "kind": "vo",
+   "note": "Interior, crossed-out tap and outlet.",
+   "vo": [
+    {
+     "text": "No running water. No electric outlets."
+    }
+   ]
+  },
+  {
+   "id": "v13",
+   "kind": "vo",
+   "note": "Guests with sleeping bags on the floor.",
+   "vo": [
+    {
+     "text": "Today, visitors tour it by day, and some stay the night in sleeping bags."
+    }
+   ]
+  },
+  {
+   "id": "v14",
+   "kind": "voiced",
+   "note": "Nervous guest, flashlight.",
+   "vo": [
+    {
+     "text": "So. Who's taking first watch?",
+     "who": "guest"
+    }
+   ]
+  },
+  {
+   "id": "v15",
+   "kind": "vo",
+   "note": "Ghost hunters with gadgets.",
+   "vo": [
+    {
+     "text": "Many come looking for ghosts."
+    }
+   ]
+  },
+  {
+   "id": "v16",
+   "kind": "vo",
+   "note": "Callback: house at night, question mark.",
+   "vo": [
+    {
+     "text": "The house looks like 1912 again. The answer still hasn't been found."
+    }
+   ]
+  },
+  {
+   "id": "v17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more true haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

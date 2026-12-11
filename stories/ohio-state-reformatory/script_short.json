@@ -1,0 +1,190 @@
+{
+ "voices": {
+  "N": 16,
+  "ramey": 9
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "r01",
+   "kind": "vo",
+   "note": "Castle prison at dusk, pull.",
+   "vo": [
+    {
+     "text": "This prison was built to look like a castle."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "r02",
+   "kind": "vo",
+   "note": "Ghost hunters with flashlights at the gate.",
+   "vo": [
+    {
+     "text": "Now people spend the night inside, hunting ghosts."
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "kind": "vo",
+   "note": "Construction site, caption.",
+   "vo": [
+    {
+     "text": "It started in Mansfield, Ohio, in 1886."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "r04",
+   "kind": "vo",
+   "note": "Architect with blueprint, label.",
+   "vo": [
+    {
+     "text": "Architect Levi Scofield designed it to help inmates turn their lives around."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "kind": "vo",
+   "note": "Line of inmates, 1896 / 150.",
+   "vo": [
+    {
+     "text": "In 1896, the first 150 inmates arrived, all first-time offenders."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "r06",
+   "kind": "vo",
+   "note": "Cell block tiers, 6 TIERS.",
+   "vo": [
+    {
+     "text": "Inside: the world's largest free-standing steel cell block."
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "kind": "vo",
+   "note": "1,900 box.",
+   "vo": [
+    {
+     "text": "It was meant for 1,900 men."
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "kind": "voiced",
+   "note": "Ramey quote, 3,500 box.",
+   "vo": [
+    {
+     "text": "At our worst, we were closer to 3,500, which is a crazy number.",
+     "who": "ramey"
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "r09",
+   "kind": "vo",
+   "note": "Gavel, CLOSED stamp, 1990.",
+   "vo": [
+    {
+     "text": "In 1990, a federal court order shut it down."
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "vo",
+   "note": "Film crew, clapboard.",
+   "vo": [
+    {
+     "text": "Then Hollywood filmed The Shawshank Redemption here."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "r12",
+   "kind": "vo",
+   "note": "Helen spotlight, label.",
+   "vo": [
+    {
+     "text": "The best known is about Helen, the warden's wife."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "r13",
+   "kind": "vo",
+   "note": "Closet shelf, calendar 1950, gentle.",
+   "vo": [
+    {
+     "text": "In 1950, a gun fell from a closet shelf and went off. She died days later."
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "bubble",
+   "note": "Hallway, rose scent swirl, bubble: roses?",
+   "vo": [
+    {
+     "text": "Staff say they still smell roses near her old rooms."
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "vo",
+   "note": "Office, pipe smoke curl, 1959.",
+   "vo": [
+    {
+     "text": "Her husband Arthur died in his office in 1959. Some say his pipe smoke lingers."
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Built to change the men inside."
+    }
+   ]
+  },
+  {
+   "id": "r17",
+   "kind": "vo",
+   "note": "Callback: castle at night, ghost in a window.",
+   "vo": [
+    {
+     "text": "The legend says some of them never left."
+    }
+   ]
+  },
+  {
+   "id": "r18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

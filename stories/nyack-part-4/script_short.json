@@ -1,0 +1,189 @@
+{
+ "voices": {
+  "N": 16,
+  "ghost": 13
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "p01",
+   "kind": "vo",
+   "note": "Neighbour drawing curtains on a creepy house.",
+   "vo": [
+    {
+     "text": "Most people keep a haunted house quiet."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p02",
+   "kind": "vo",
+   "note": "Helen with megaphone in front of the Victorian.",
+   "vo": [
+    {
+     "text": "Helen Ackley told the whole country about hers."
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Victorian on the Hudson reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Nyack, New York."
+    }
+   ],
+   "min": 2.2
+  },
+  {
+   "id": "p04",
+   "kind": "vo",
+   "note": "Helen spotlight, label, ghosts behind.",
+   "vo": [
+    {
+     "text": "Helen believed her old Victorian came with ghosts."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "p05",
+   "kind": "vo",
+   "note": "Helen at typewriter, magazine MAY 1977 pops.",
+   "vo": [
+    {
+     "text": "In 1977, she wrote about them for Reader's Digest."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "kind": "vo",
+   "note": "Local paper on porch, 1982 box.",
+   "vo": [
+    {
+     "text": "In 1982, she wrote about them again, in the local paper."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "kind": "voiced",
+   "note": "Ghost reading the paper, pleased.",
+   "vo": [
+    {
+     "text": "Finally. Some good press.",
+     "who": "ghost"
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "kind": "vo",
+   "note": "Tour group at the gate, 1989 / 5 HOMES.",
+   "vo": [
+    {
+     "text": "In 1989, the house joined a five-home walking tour of Nyack."
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "kind": "vo",
+   "note": "Newspaper close-up, marker swipe.",
+   "vo": [
+    {
+     "text": "A newspaper called it a riverfront Victorian, with ghost."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "kind": "vo",
+   "note": "Listing card: 5 BR, river view, (with ghost).",
+   "vo": [
+    {
+     "text": "With ghost. In brackets. Like a parking space."
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "kind": "vo",
+   "note": "Grey crowd all turning to look at the house.",
+   "vo": [
+    {
+     "text": "In Nyack, people knew about this house."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p12",
+   "kind": "vo",
+   "note": "Jeff spotlight, label.",
+   "vo": [
+    {
+     "text": "The buyer from New York City did not."
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "kind": "vo",
+   "note": "Contract, two price boxes.",
+   "vo": [
+    {
+     "text": "He agreed to pay $650,000 and put down $32,500."
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Then he heard the stories."
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "kind": "vo",
+   "note": "Judges, HAUNTED stamp.",
+   "vo": [
+    {
+     "text": "In 1991, a New York appeals court ruled that, as a matter of law, the house is haunted."
+    }
+   ],
+   "mood": "triumph"
+  },
+  {
+   "id": "p16",
+   "kind": "vo",
+   "note": "Callback: Helen and the magazine, ghost waves.",
+   "vo": [
+    {
+     "text": "Because Helen had already told everyone."
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more from the Nyack files."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}
