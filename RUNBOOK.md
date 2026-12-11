@@ -139,6 +139,11 @@ Videos already imported into vidIQ don't need the GitHub copy.
    draft and confirm the YouTube destination's `scheduledFor` is its slot time. If it is null, run draft_update on that
    YouTube destination with publishAt, privacyStatus public and categoryId 24 together, then get it again. Do the same
    check again after any later edit, and publish only the revision returned by that last check.
+   **If the YouTube time still reads back null** (seen 2026-12-11: update returns it, get shows null), do not publish
+   YouTube early. Tell James in the approval message. On his "yes": publish only the TikTok destinations (publicationIds),
+   then set one `send_later` reminder in this run's session per slot (6:00, 7:30, 9:00 p.m. ET). At each reminder, set that
+   YouTube destination's publishAt to null (privacy public, category 24), get it, publish that revision with only the
+   YouTube publicationId so it goes live at the slot, check status, and fill in Notion. Approved by James 2026-12-11.
 2. Update each Notion row: Status Drafted, Post date.
 3. Send James one message (SendUserMessage) listing each post: title/caption, platform, time, and a link to the release asset so
    he can watch it on his phone. Ask: "Reply yes to post them all, or tell me what to change." Then stop and wait.
