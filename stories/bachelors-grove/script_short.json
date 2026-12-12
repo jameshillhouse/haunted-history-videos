@@ -1,0 +1,199 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "g01",
+   "kind": "vo",
+   "note": "Camera on tripod aimed at an empty checkered stone.",
+   "vo": [
+    {
+     "text": "In 1991, ghost hunters photographed an empty headstone."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "g02",
+   "kind": "vo",
+   "note": "Same stone, a pale woman fades in.",
+   "vo": [
+    {
+     "text": "When it came back, a woman was sitting on it."
+    }
+   ]
+  },
+  {
+   "id": "g03",
+   "kind": "vo",
+   "note": "Woods, small cemetery reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Bachelor's Grove, a tiny cemetery near Chicago."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "g04",
+   "kind": "vo",
+   "note": "Pioneer family at a grave, sepia.",
+   "vo": [
+    {
+     "text": "Settlers buried their families here in the 1800s."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "g05",
+   "kind": "vo",
+   "note": "Old road with chain and DEAD END sign.",
+   "vo": [
+    {
+     "text": "Then the old road was chained off, and the place was left alone."
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "kind": "vo",
+   "note": "Beer cans and spray paint appear.",
+   "vo": [
+    {
+     "text": "Mostly."
+    }
+   ],
+   "min": 1.2
+  },
+  {
+   "id": "g07",
+   "kind": "vo",
+   "note": "Toppled stones, 1960s-70s box.",
+   "vo": [
+    {
+     "text": "In the 1960s and 70s, vandals toppled headstones and dug up graves."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "g08",
+   "kind": "vo",
+   "note": "Phantom house fades in and out.",
+   "vo": [
+    {
+     "text": "Then came the stories. Locals tell of a farmhouse that appears, then vanishes."
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "kind": "vo",
+   "note": "Moonlit lady with infant.",
+   "vo": [
+    {
+     "text": "And a woman in white, holding a baby, on moonlit nights."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "g10",
+   "kind": "vo",
+   "note": "Team arrives, AUG 10 1991 box, label.",
+   "vo": [
+    {
+     "text": "On August 10, 1991, the Ghost Research Society came to investigate."
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "kind": "vo",
+   "note": "Camera close-up, INFRARED label.",
+   "vo": [
+    {
+     "text": "One member was shooting black and white infrared film."
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "kind": "vo",
+   "note": "Team shrugging at the empty stone.",
+   "vo": [
+    {
+     "text": "The group says nobody was on that stone."
+    }
+   ]
+  },
+  {
+   "id": "g13",
+   "kind": "vo",
+   "note": "Photo print in hand: pale lady on stone, trees through her.",
+   "vo": [
+    {
+     "text": "The print showed a woman in an old-fashioned white dress. Parts of her looked see-through."
+    }
+   ]
+  },
+  {
+   "id": "g14",
+   "kind": "bubble",
+   "note": "Two members staring at the print. Bubble: basically: Who invited her?",
+   "vo": [
+    {
+     "text": "You can imagine the conversation."
+    }
+   ]
+  },
+  {
+   "id": "g15",
+   "kind": "vo",
+   "note": "Newspaper close-up.",
+   "vo": [
+    {
+     "text": "The Chicago Sun-Times printed it."
+    }
+   ]
+  },
+  {
+   "id": "g16",
+   "kind": "vo",
+   "note": "Split: skeptic shrugging / team shaking heads.",
+   "vo": [
+    {
+     "text": "Skeptics say it's a real person. The group says nobody there dressed like that."
+    }
+   ]
+  },
+  {
+   "id": "g17",
+   "kind": "vo",
+   "note": "Visitors with flashlights at the gate.",
+   "vo": [
+    {
+     "text": "Either way, people still come looking for her."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "g18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. And don't sit on the headstones."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

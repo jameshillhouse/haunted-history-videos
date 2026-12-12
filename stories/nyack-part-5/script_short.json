@@ -1,0 +1,200 @@
+{
+ "voices": {
+  "N": 16,
+  "ghost": 13
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "q01",
+   "kind": "vo",
+   "note": "Lehner at the bench, sad, holding the complaint.",
+   "vo": [
+    {
+     "text": "The first judge didn't want to throw this case out."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "q02",
+   "kind": "vo",
+   "note": "DISMISSED stamp slams.",
+   "vo": [
+    {
+     "text": "He threw it out anyway."
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "kind": "vo",
+   "note": "Victorian reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Nyack, New York."
+    }
+   ],
+   "min": 2.2
+  },
+  {
+   "id": "q04",
+   "kind": "vo",
+   "note": "Jeff and Helen, contract, price box.",
+   "vo": [
+    {
+     "text": "Jeffrey Stambovsky agreed to buy Helen Ackley's house for $650,000."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "q05",
+   "kind": "vo",
+   "note": "Grey crowd turns to the house, ghosts in windows.",
+   "vo": [
+    {
+     "text": "Then he learned the whole town knew it as haunted. Helen had been telling people for years."
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "kind": "vo",
+   "note": "Jeff marching with papers.",
+   "vo": [
+    {
+     "text": "So he sued to undo the deal."
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "kind": "vo",
+   "note": "Law book pops.",
+   "vo": [
+    {
+     "text": "Here's the problem. New York had a rule for this."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "q08",
+   "kind": "vo",
+   "note": "CAVEAT EMPTOR sign.",
+   "vo": [
+    {
+     "text": "Caveat emptor. Latin for buyer beware."
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "kind": "vo",
+   "note": "Helen whistling.",
+   "vo": [
+    {
+     "text": "The seller doesn't have to tell you anything about the house."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "kind": "vo",
+   "note": "Crack zips across a wall.",
+   "vo": [
+    {
+     "text": "Cracked foundation? You should have looked."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "kind": "vo",
+   "note": "Ghost slams in, waves.",
+   "vo": [
+    {
+     "text": "A ghost?"
+    }
+   ],
+   "min": 1.2
+  },
+  {
+   "id": "q12",
+   "kind": "voiced",
+   "note": "Ghost close, smug.",
+   "vo": [
+    {
+     "text": "Also your problem.",
+     "who": "ghost"
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "kind": "vo",
+   "note": "Courtroom, DISMISSED, caption April 1990.",
+   "vo": [
+    {
+     "text": "In April 1990, the trial court dismissed his complaint."
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "kind": "vo",
+   "note": "Lehner, sad, label types.",
+   "vo": [
+    {
+     "text": "Justice Edward Lehner did it reluctantly. The law, he found, gave the buyer no remedy."
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "kind": "vo",
+   "note": "Helen sliding the contract to Jeff.",
+   "vo": [
+    {
+     "text": "Helen, meanwhile, wanted him to finish buying the house."
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "So he appealed."
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "kind": "vo",
+   "note": "HAUNTED stamp, 1991 and 3 TO 2 boxes.",
+   "vo": [
+    {
+     "text": "And in 1991, the appeals court ruled three to two that the house was haunted."
+    }
+   ],
+   "mood": "triumph"
+  },
+  {
+   "id": "q18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for the last chapter of the Nyack files."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}

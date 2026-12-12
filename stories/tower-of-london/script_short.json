@@ -1,0 +1,199 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "a01",
+   "kind": "vo",
+   "note": "Anne crowned, spotlight, 3 YEARS box.",
+   "vo": [
+    {
+     "text": "Anne Boleyn was queen for less than three years."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "a02",
+   "kind": "vo",
+   "note": "Tower at night, pale figure on the wall, 500 YEARS box.",
+   "vo": [
+    {
+     "text": "The story goes, she's haunted the Tower of London for almost five hundred."
+    }
+   ]
+  },
+  {
+   "id": "a03",
+   "kind": "vo",
+   "note": "Tower reveal by day, caption.",
+   "vo": [
+    {
+     "text": "It started in London, 1536."
+    }
+   ],
+   "min": 2.2
+  },
+  {
+   "id": "a04",
+   "kind": "vo",
+   "note": "Henry and Anne two-shot, labels.",
+   "vo": [
+    {
+     "text": "Anne was King Henry the Eighth's second wife."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "a05",
+   "kind": "vo",
+   "note": "Anne with baby; Henry's thought cloud of a boy.",
+   "vo": [
+    {
+     "text": "She gave him a daughter, Elizabeth. He wanted a son."
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "kind": "vo",
+   "note": "Charge sheet, MAY 1536.",
+   "vo": [
+    {
+     "text": "In May 1536, she was charged with adultery, incest and plotting against the king."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "a07",
+   "kind": "vo",
+   "note": "Historians with magnifying glass, stamp MADE UP.",
+   "vo": [
+    {
+     "text": "Most historians think the charges were made up."
+    }
+   ]
+  },
+  {
+   "id": "a08",
+   "kind": "vo",
+   "note": "Tower Green, empty scaffold at dawn, MAY 19 box, crowd from behind.",
+   "vo": [
+    {
+     "text": "On May 19, she was executed on Tower Green."
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "kind": "vo",
+   "note": "Axe crossed out, plaque SWORDSMAN FROM CALAIS.",
+   "vo": [
+    {
+     "text": "Not with an axe. Henry had a swordsman brought over from Calais."
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "kind": "vo",
+   "note": "Chapel at dusk, label.",
+   "vo": [
+    {
+     "text": "She was buried in the Tower's chapel."
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "kind": "vo",
+   "note": "Ghost procession, Anne in front.",
+   "vo": [
+    {
+     "text": "Some say she still leads a silent procession to that chapel."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "a12",
+   "kind": "vo",
+   "note": "1864 box over the Tower at night.",
+   "vo": [
+    {
+     "text": "The strangest is from 1864."
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "kind": "vo",
+   "note": "Soldier on the ground, lamp, label.",
+   "vo": [
+    {
+     "text": "A soldier was found collapsed outside the King's House."
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "kind": "vo",
+   "note": "Soldier facing glowing figure, bubble, 3X.",
+   "vo": [
+    {
+     "text": "He said a white figure approached. He challenged it three times."
+    }
+   ]
+  },
+  {
+   "id": "a15",
+   "kind": "vo",
+   "note": "Soldier charges through the figure.",
+   "vo": [
+    {
+     "text": "He charged with his bayonet, and went straight through it."
+    }
+   ]
+  },
+  {
+   "id": "a16",
+   "kind": "vo",
+   "note": "Court martial, officers frowning.",
+   "vo": [
+    {
+     "text": "He was court-martialled for neglecting his duty."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "a17",
+   "kind": "vo",
+   "note": "Two faces at a window, 2 WITNESSES, ACQUITTED stamp.",
+   "vo": [
+    {
+     "text": "But two witnesses in the Bloody Tower backed him up. He was acquitted."
+    }
+   ],
+   "mood": "triumph"
+  },
+  {
+   "id": "a18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Mind the Tower after dark."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}
