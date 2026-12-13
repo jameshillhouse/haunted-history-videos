@@ -1,0 +1,1134 @@
+{
+ "voices": {
+  "N": 16,
+  "mary": 9,
+  "zona": 10
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "o01",
+   "kind": "vo",
+   "note": "Pull-out: grey marker on a post by a mountain road.",
+   "vo": [
+    {
+     "text": "This is a roadside sign on Route 60 in West Virginia."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "o02",
+   "kind": "vo",
+   "note": "Quick gag: marker with a cannon, marker with a bridge.",
+   "vo": [
+    {
+     "text": "Most historical markers tell you about a battle. Or a bridge."
+    }
+   ]
+  },
+  {
+   "id": "o03",
+   "kind": "vo",
+   "note": "Push in on the marker.",
+   "vo": [
+    {
+     "text": "This one says something else."
+    }
+   ]
+  },
+  {
+   "id": "o04",
+   "kind": "card",
+   "note": "Black card, typed with the voice.",
+   "vo": [
+    {
+     "text": "Only known case in which testimony from ghost helped convict a murderer."
+    }
+   ]
+  },
+  {
+   "id": "o05",
+   "kind": "vo",
+   "note": "Night bedroom, pale figure at the bedside, 4 NIGHTS box.",
+   "vo": [
+    {
+     "text": "In 1897, a mother swore her dead daughter came back, four nights, to tell her who killed her."
+    }
+   ]
+  },
+  {
+   "id": "o05b",
+   "kind": "vo",
+   "note": "Witness chair, hand on a Bible.",
+   "vo": [
+    {
+     "text": "She didn't say it to a fortune teller. She said it under oath."
+    }
+   ]
+  },
+  {
+   "id": "o06",
+   "kind": "vo",
+   "note": "Jury box, GUILTY slam.",
+   "vo": [
+    {
+     "text": "And a jury found that man guilty."
+    }
+   ]
+  },
+  {
+   "id": "o07",
+   "kind": "vo",
+   "note": "Host mascot pops in.",
+   "vo": [
+    {
+     "text": "But here's the strange part."
+    }
+   ]
+  },
+  {
+   "id": "o08",
+   "kind": "vo",
+   "note": "Empty witness chair, CIRCUMSTANTIAL stamp.",
+   "vo": [
+    {
+     "text": "At the trial, there was no witness to the crime. The case was built on circumstances."
+    }
+   ]
+  },
+  {
+   "id": "o09",
+   "kind": "vo",
+   "note": "Back to the marker at dusk.",
+   "vo": [
+    {
+     "text": "So how did a ghost end up on a state sign?"
+    }
+   ]
+  },
+  {
+   "id": "o10",
+   "kind": "vo",
+   "note": "Anvil, sparks, a silhouette at the forge.",
+   "vo": [
+    {
+     "text": "Well. It starts with a blacksmith who was new in town."
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "kind": "title",
+   "note": "Chapter 1: The Blacksmith",
+   "min": 2.0
+  },
+  {
+   "id": "c1_01",
+   "kind": "vo",
+   "note": "Pull-out: mountains, farms, caption.",
+   "vo": [
+    {
+     "text": "Greenbrier County, West Virginia. 1896."
+    }
+   ],
+   "min": 2.4,
+   "mood": "warm"
+  },
+  {
+   "id": "c1_02",
+   "kind": "vo",
+   "note": "Spotlight intro on Zona, label.",
+   "vo": [
+    {
+     "text": "This is Zona. Her full name was Elva Zona Heaster."
+    }
+   ]
+  },
+  {
+   "id": "c1_03",
+   "kind": "vo",
+   "note": "Mary Jane at her cabin door, label, sign BIG SEWELL MTN.",
+   "vo": [
+    {
+     "text": "Her mother, Mary Jane, lived up on Big Sewell Mountain."
+    }
+   ]
+  },
+  {
+   "id": "c1_03b",
+   "kind": "vo",
+   "note": "Zona walking a fence line with a basket.",
+   "vo": [
+    {
+     "text": "Zona lived nearby, in the farm country around Greenbrier."
+    }
+   ]
+  },
+  {
+   "id": "c1_04",
+   "kind": "vo",
+   "note": "Shue at the forge, label types his full name.",
+   "vo": [
+    {
+     "text": "In October 1896, Zona met a newcomer. A blacksmith named Erasmus Stribbling Trout Shue."
+    }
+   ]
+  },
+  {
+   "id": "c1_05",
+   "kind": "vo",
+   "note": "Three name tags pop around his head: ERASMUS, EDWARD, TROUT.",
+   "vo": [
+    {
+     "text": "Most people called him Edward. The local paper called him Trout."
+    }
+   ]
+  },
+  {
+   "id": "c1_06",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "That's a lot of names for one blacksmith."
+    }
+   ]
+  },
+  {
+   "id": "c1_07",
+   "kind": "vo",
+   "note": "Wedding: Zona and Shue, little chapel, calendar OCT 21 1896.",
+   "vo": [
+    {
+     "text": "They married fast. October 21, 1896."
+    }
+   ]
+  },
+  {
+   "id": "c1_08",
+   "kind": "vo",
+   "note": "Small farmhouse, smoke from the shop chimney.",
+   "vo": [
+    {
+     "text": "They set up house near his blacksmith shop."
+    }
+   ]
+  },
+  {
+   "id": "c1_09",
+   "kind": "vo",
+   "note": "Locals at the shop, thought clouds with question marks.",
+   "vo": [
+    {
+     "text": "Nobody in town knew much about his past."
+    }
+   ]
+  },
+  {
+   "id": "c1_10",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "That would come up in court."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch2",
+   "kind": "title",
+   "note": "Chapter 2: The Everlasting Faint",
+   "min": 2.0
+  },
+  {
+   "id": "c2_01",
+   "kind": "vo",
+   "note": "Snowy farmhouse, calendar JANUARY 1897.",
+   "vo": [
+    {
+     "text": "January 1897. Barely three months after the wedding."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c2_02",
+   "kind": "vo",
+   "note": "Shue at a neighbour's door, a woman and a boy.",
+   "vo": [
+    {
+     "text": "One morning, Shue stopped at a neighbour's house and asked if their boy could run some errands for Zona."
+    }
+   ]
+  },
+  {
+   "id": "c2_03",
+   "kind": "vo",
+   "note": "Andy close, label.",
+   "vo": [
+    {
+     "text": "The boy was Anderson Jones. Everyone called him Andy."
+    }
+   ]
+  },
+  {
+   "id": "c2_04",
+   "kind": "vo",
+   "note": "Andy at the open door, shocked. We never see inside.",
+   "vo": [
+    {
+     "text": "Andy went to the house. He found Zona dead."
+    }
+   ]
+  },
+  {
+   "id": "c2_05",
+   "kind": "vo",
+   "note": "Andy running across the snow.",
+   "vo": [
+    {
+     "text": "He ran for his mother, and for Shue at the shop."
+    }
+   ]
+  },
+  {
+   "id": "c2_06",
+   "kind": "vo",
+   "note": "Doctor with a black bag, label.",
+   "vo": [
+    {
+     "text": "The local doctor, Dr. Knapp, came to look."
+    }
+   ]
+  },
+  {
+   "id": "c2_07",
+   "kind": "vo",
+   "note": "Doctor's notebook: EVERLASTING FAINT.",
+   "vo": [
+    {
+     "text": "He called it an everlasting faint."
+    }
+   ]
+  },
+  {
+   "id": "c2_08",
+   "kind": "vo",
+   "note": "Info backdrop: FAINT -> ??? arrow.",
+   "vo": [
+    {
+     "text": "In plain English, she fainted and never woke up."
+    }
+   ]
+  },
+  {
+   "id": "c2_09",
+   "kind": "vo",
+   "note": "Death record document, CHILDBIRTH.",
+   "vo": [
+    {
+     "text": "Her official death record said something else again. Childbirth."
+    }
+   ]
+  },
+  {
+   "id": "c2_09b",
+   "kind": "vo",
+   "note": "Close on a candle, whispers between two neighbours.",
+   "vo": [
+    {
+     "text": "A few people did notice faint marks on the right side of her neck and cheek. Nobody did anything about them."
+    }
+   ]
+  },
+  {
+   "id": "c2_10",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Nobody seems to have looked very hard."
+    }
+   ]
+  },
+  {
+   "id": "c2_11",
+   "kind": "vo",
+   "note": "Candlelit room, Shue hunched by a pillow, worried glances.",
+   "vo": [
+    {
+     "text": "One account says Shue stayed right by the body, always handling her head."
+    }
+   ]
+  },
+  {
+   "id": "c2_12",
+   "kind": "vo",
+   "note": "Close-up: folded sheet and a rolled shirt by the pillow.",
+   "vo": [
+    {
+     "text": "He tucked a folded sheet on one side of it, and some clothing on the other."
+    }
+   ]
+  },
+  {
+   "id": "c2_13",
+   "kind": "bubble",
+   "note": "Shue with a bubble: basically: She'll rest easier.",
+   "vo": [
+    {
+     "text": "He told people it would help her rest easier."
+    }
+   ]
+  },
+  {
+   "id": "c2_14",
+   "kind": "vo",
+   "note": "Hilltop graveyard in snow, small crowd.",
+   "vo": [
+    {
+     "text": "Zona was buried in a little cemetery on a hilltop, near her mother's home."
+    }
+   ]
+  },
+  {
+   "id": "c2_15",
+   "kind": "bubble",
+   "note": "Shue handing over the folded sheet. Bubble: Mother, you keep it.",
+   "vo": [
+    {
+     "text": "And then, the story goes, Shue gave Mary Jane that sheet."
+    }
+   ]
+  },
+  {
+   "id": "c2_16",
+   "kind": "vo",
+   "note": "Wash tub, Mary Jane scrubbing.",
+   "vo": [
+    {
+     "text": "She took it home and washed it."
+    }
+   ]
+  },
+  {
+   "id": "c2_17",
+   "kind": "vo",
+   "note": "Water in the tub turns pink-red. Sting.",
+   "vo": [
+    {
+     "text": "The water turned red."
+    }
+   ],
+   "min": 2.0
+  },
+  {
+   "id": "c2_18",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Mary Jane decided her daughter had not just fainted."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch3",
+   "kind": "title",
+   "note": "Chapter 3: Four Nights",
+   "min": 2.0
+  },
+  {
+   "id": "c3_01",
+   "kind": "vo",
+   "note": "Mary Jane kneeling by her bed, candle.",
+   "vo": [
+    {
+     "text": "So Mary Jane started praying."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "c3_02",
+   "kind": "vo",
+   "note": "Thought cloud with Zona's face.",
+   "vo": [
+    {
+     "text": "She prayed that Zona would come back and tell her what happened."
+    }
+   ]
+  },
+  {
+   "id": "c3_03",
+   "kind": "vo",
+   "note": "Pale Zona fades in at the bedside.",
+   "vo": [
+    {
+     "text": "According to Mary Jane, she did."
+    }
+   ]
+  },
+  {
+   "id": "c3_04",
+   "kind": "vo",
+   "note": "Close: ghostly Zona, the room cold blue.",
+   "vo": [
+    {
+     "text": "Zona appeared at her bedside, in the dress she died in."
+    }
+   ]
+  },
+  {
+   "id": "c3_05",
+   "kind": "vo",
+   "note": "Calendar strip, four nights tick off.",
+   "vo": [
+    {
+     "text": "She came four times. Four nights."
+    }
+   ]
+  },
+  {
+   "id": "c3_06",
+   "kind": "vo",
+   "note": "Ghost Zona pointing; Mary Jane's eyes wide.",
+   "vo": [
+    {
+     "text": "And she said Shue had killed her."
+    }
+   ]
+  },
+  {
+   "id": "c3_07",
+   "kind": "vo",
+   "note": "Supper table pops in item by item, empty meat plate.",
+   "vo": [
+    {
+     "text": "The story goes that it started with supper. Bread, butter, jelly, preserves. No meat."
+    }
+   ]
+  },
+  {
+   "id": "c3_08",
+   "kind": "vo",
+   "note": "Shadow of Shue on a wall, plate falls. No violence shown.",
+   "vo": [
+    {
+     "text": "Shue was angry. And then, she said, he broke her neck."
+    }
+   ]
+  },
+  {
+   "id": "c3_08b",
+   "kind": "vo",
+   "note": "Mary Jane in the doorway of the empty house, a ghostly outline matching the room.",
+   "vo": [
+    {
+     "text": "Mary Jane said she had never seen inside their house. And yet, she said, she found things just as Zona described."
+    }
+   ]
+  },
+  {
+   "id": "c3_09",
+   "kind": "vo",
+   "note": "Three boxes, Mary Jane shaking her head.",
+   "vo": [
+    {
+     "text": "A ghost? A dream? Grief? Mary Jane always said it was no dream."
+    }
+   ]
+  },
+  {
+   "id": "c3_10",
+   "kind": "vo",
+   "note": "Courthouse town, Preston at a desk, label.",
+   "vo": [
+    {
+     "text": "She went to Lewisburg, to the county prosecutor, John Alfred Preston."
+    }
+   ]
+  },
+  {
+   "id": "c3_11",
+   "kind": "vo",
+   "note": "Mary Jane across the desk, pleading.",
+   "vo": [
+    {
+     "text": "She asked him to open the case."
+    }
+   ]
+  },
+  {
+   "id": "c3_12",
+   "kind": "vo",
+   "note": "Locals whispering behind hands.",
+   "vo": [
+    {
+     "text": "Whatever Preston thought about ghosts, people were already talking about how strangely Shue had behaved."
+    }
+   ]
+  },
+  {
+   "id": "c3_13",
+   "kind": "vo",
+   "note": "Doctor's notebook, a big question mark.",
+   "vo": [
+    {
+     "text": "And no one had ever properly examined Zona's body."
+    }
+   ]
+  },
+  {
+   "id": "c3_14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "So the prosecutor ordered her exhumed."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch4",
+   "kind": "title",
+   "note": "Chapter 4: The Schoolhouse",
+   "min": 2.0
+  },
+  {
+   "id": "c4_01",
+   "kind": "vo",
+   "note": "Hilltop cemetery, men with shovels, grey sky.",
+   "vo": [
+    {
+     "text": "A few weeks later, Zona's body was brought back up."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c4_02",
+   "kind": "vo",
+   "note": "Little white schoolhouse, bell tower, label.",
+   "vo": [
+    {
+     "text": "The examination was done in a one-room schoolhouse."
+    }
+   ]
+  },
+  {
+   "id": "c4_03",
+   "kind": "vo",
+   "note": "Three doctors pop in a row with name tags.",
+   "vo": [
+    {
+     "text": "Three doctors. Knapp, Rupert, and McClung."
+    }
+   ]
+  },
+  {
+   "id": "c4_04",
+   "kind": "vo",
+   "note": "Window glow, silhouettes inside.",
+   "vo": [
+    {
+     "text": "This time, they looked properly."
+    }
+   ]
+  },
+  {
+   "id": "c4_05",
+   "kind": "vo",
+   "note": "Document close: findings, red underline.",
+   "vo": [
+    {
+     "text": "Her neck had been broken."
+    }
+   ],
+   "min": 2.0
+  },
+  {
+   "id": "c4_06",
+   "kind": "vo",
+   "note": "EVERLASTING FAINT and CHILDBIRTH get struck out.",
+   "vo": [
+    {
+     "text": "Not a faint. Not childbirth."
+    }
+   ]
+  },
+  {
+   "id": "c4_07",
+   "kind": "vo",
+   "note": "Sheriff walks Shue to the jail.",
+   "vo": [
+    {
+     "text": "Shue was arrested and charged with murder."
+    }
+   ]
+  },
+  {
+   "id": "c4_08",
+   "kind": "vo",
+   "note": "Old papers slide in.",
+   "vo": [
+    {
+     "text": "And then, his past started coming out."
+    }
+   ]
+  },
+  {
+   "id": "c4_09",
+   "kind": "vo",
+   "note": "Three wedding frames, 1, 2, 3.",
+   "vo": [
+    {
+     "text": "Zona wasn't his first wife. She was his third."
+    }
+   ]
+  },
+  {
+   "id": "c4_10",
+   "kind": "vo",
+   "note": "Frame 1: DIVORCED stamp.",
+   "vo": [
+    {
+     "text": "His first marriage ended in divorce. She accused him of great cruelty."
+    }
+   ]
+  },
+  {
+   "id": "c4_11",
+   "kind": "vo",
+   "note": "Frame 2: a question mark.",
+   "vo": [
+    {
+     "text": "His second wife died suddenly, less than a year after the wedding. Nothing was ever proved."
+    }
+   ]
+  },
+  {
+   "id": "c4_12",
+   "kind": "vo",
+   "note": "Prison bars sign: SERVED TIME.",
+   "vo": [
+    {
+     "text": "He'd also admitted to serving time in the penitentiary before."
+    }
+   ]
+  },
+  {
+   "id": "c4_13",
+   "kind": "vo",
+   "note": "Shue in his cell counting on fingers, 7 box.",
+   "vo": [
+    {
+     "text": "And he reportedly talked about wanting to marry seven women."
+    }
+   ]
+  },
+  {
+   "id": "c4_14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Zona was number three."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch5",
+   "kind": "title",
+   "note": "Chapter 5: The Witness",
+   "min": 2.0
+  },
+  {
+   "id": "c5_01",
+   "kind": "vo",
+   "note": "Pull-out: brick courthouse, caption.",
+   "vo": [
+    {
+     "text": "June 1897. The courthouse in Lewisburg."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c5_01b",
+   "kind": "vo",
+   "note": "Judge at the bench, label; jury box of twelve.",
+   "vo": [
+    {
+     "text": "Judge J. M. McWhorter presided. Twelve local men sat on the jury."
+    }
+   ]
+  },
+  {
+   "id": "c5_02",
+   "kind": "vo",
+   "note": "Courtroom, both tables, labels.",
+   "vo": [
+    {
+     "text": "Preston led the prosecution. Shue's lawyers were Dr. Rucker and James P. D. Gardner.",
+     "say": "Preston led the prosecution. Shue's lawyers were Doctor Rucker and James pee dee Gardner."
+    }
+   ]
+  },
+  {
+   "id": "c5_03",
+   "kind": "vo",
+   "note": "Empty witness chair, then boxes.",
+   "vo": [
+    {
+     "text": "Nobody saw the crime. So the state built its case on circumstances."
+    }
+   ]
+  },
+  {
+   "id": "c5_04",
+   "kind": "vo",
+   "note": "Three boxes pop one by one.",
+   "vo": [
+    {
+     "text": "The autopsy. Shue's strange behaviour. His past."
+    }
+   ]
+  },
+  {
+   "id": "c5_05",
+   "kind": "vo",
+   "note": "Mary Jane walks to the witness chair.",
+   "vo": [
+    {
+     "text": "And then, Mary Jane took the stand."
+    }
+   ]
+  },
+  {
+   "id": "c5_05b",
+   "kind": "vo",
+   "note": "Newspaper headline close-up.",
+   "vo": [
+    {
+     "text": "Her testimony made the paper under the headline: Mrs. Mary J. Heaster sees her daughter in visions."
+    }
+   ]
+  },
+  {
+   "id": "c5_06",
+   "kind": "vo",
+   "note": "Newspaper: TESTIMONY BROUGHT OUT BY COUNSEL FOR THE ACCUSED.",
+   "vo": [
+    {
+     "text": "Here's the twist. According to the local paper, it was Shue's own lawyers who brought out her story about the ghost."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "c5_07",
+   "kind": "vo",
+   "note": "Defense lawyer smirking at the jury.",
+   "vo": [
+    {
+     "text": "The idea, it seems, was to make her look foolish in front of the jury."
+    }
+   ]
+  },
+  {
+   "id": "c5_07b",
+   "kind": "mascot",
+   "note": "Host mascot aside, ghost peeking behind him.",
+   "vo": [
+    {
+     "text": "Think about that. The prosecutor didn't lead with the ghost. The defense did."
+    }
+   ]
+  },
+  {
+   "id": "c5_08",
+   "kind": "vo",
+   "note": "Lawyer leaning on the rail.",
+   "vo": [
+    {
+     "text": "They pressed her. Wasn't it just a dream?"
+    }
+   ]
+  },
+  {
+   "id": "c5_09",
+   "kind": "voiced",
+   "note": "Close-up Mary Jane, white handwriting.",
+   "vo": [
+    {
+     "text": "It was no dream, for I was as wide awake as I ever was.",
+     "who": "mary"
+    }
+   ]
+  },
+  {
+   "id": "c5_10",
+   "kind": "vo",
+   "note": "Lawyer holds up four fingers.",
+   "vo": [
+    {
+     "text": "Wouldn't she call them four dreams?"
+    }
+   ]
+  },
+  {
+   "id": "c5_11",
+   "kind": "voiced",
+   "note": "Close-up Mary Jane, determined.",
+   "vo": [
+    {
+     "text": "I am not going to say that, for I am not going to lie.",
+     "who": "mary"
+    }
+   ]
+  },
+  {
+   "id": "c5_12",
+   "kind": "vo",
+   "note": "Lawyer raises an eyebrow.",
+   "vo": [
+    {
+     "text": "Was she superstitious?"
+    }
+   ]
+  },
+  {
+   "id": "c5_13",
+   "kind": "voiced",
+   "note": "Mary Jane, arms crossed.",
+   "vo": [
+    {
+     "text": "No, sir, I'm not. I was never that way before, and am not now.",
+     "who": "mary"
+    }
+   ]
+  },
+  {
+   "id": "c5_14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "She did not budge."
+    }
+   ]
+  },
+  {
+   "id": "c5_15",
+   "kind": "vo",
+   "note": "Clock: 1 HR 10 MIN, jury room door.",
+   "vo": [
+    {
+     "text": "The jury was out for one hour and ten minutes."
+    }
+   ]
+  },
+  {
+   "id": "c5_16",
+   "kind": "vo",
+   "note": "Foreman stands, GUILTY slam.",
+   "vo": [
+    {
+     "text": "Guilty. Murder in the first degree."
+    }
+   ]
+  },
+  {
+   "id": "c5_17",
+   "kind": "vo",
+   "note": "LIFE IMPRISONMENT document.",
+   "vo": [
+    {
+     "text": "The jury recommended life in prison, and that's what he got."
+    }
+   ]
+  },
+  {
+   "id": "c5_17b",
+   "kind": "vo",
+   "note": "Townsfolk nodding over a newspaper.",
+   "vo": [
+    {
+     "text": "The local paper said the verdict met general approval."
+    }
+   ]
+  },
+  {
+   "id": "c5_18",
+   "kind": "vo",
+   "note": "Torches outside a small jail at night.",
+   "vo": [
+    {
+     "text": "Some people wanted more. In July, a mob gathered to take him from the jail."
+    }
+   ]
+  },
+  {
+   "id": "c5_19",
+   "kind": "vo",
+   "note": "Deputy with arms out, crowd backing off.",
+   "vo": [
+    {
+     "text": "The deputy sheriff broke it up before anyone got hurt."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch6",
+   "kind": "title",
+   "note": "Epilogue: Who Testified?",
+   "min": 2.0
+  },
+  {
+   "id": "e01",
+   "kind": "vo",
+   "note": "Gothic stone prison, caption Moundsville.",
+   "vo": [
+    {
+     "text": "Shue was sent to the state penitentiary at Moundsville."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "e02",
+   "kind": "vo",
+   "note": "Rain on the prison wall, 1900 box.",
+   "vo": [
+    {
+     "text": "He died there in the spring of 1900, reportedly in a tuberculosis outbreak. He was buried in an unmarked grave."
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "kind": "vo",
+   "note": "Mary Jane on her porch, old, quiet.",
+   "vo": [
+    {
+     "text": "Mary Jane lived until 1916."
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "kind": "vo",
+   "note": "Gravestone close-up: ZONA HEASTER SHUE / GREENBRIER GHOST.",
+   "vo": [
+    {
+     "text": "Zona's gravestone today says: Greenbrier Ghost."
+    }
+   ]
+  },
+  {
+   "id": "e04b",
+   "kind": "vo",
+   "note": "Little stage with curtains, a singer in a white dress.",
+   "vo": [
+    {
+     "text": "Her story has even become an opera, called Everlasting Faint."
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "kind": "vo",
+   "note": "Back to the roadside marker, 1991 box.",
+   "vo": [
+    {
+     "text": "And in 1991, the state put up that sign."
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "kind": "vo",
+   "note": "Newspaper close-up, marker swipe on 'entirely circumstantial'.",
+   "vo": [
+    {
+     "text": "But the newspaper that covered the trial called the evidence entirely circumstantial."
+    }
+   ]
+  },
+  {
+   "id": "e06b",
+   "kind": "vo",
+   "note": "Split: law book with a ghost bookmark / skeptic shrugging.",
+   "vo": [
+    {
+     "text": "Some writers call it the first time a ghost's word was used in a trial. Others say the ghost barely made it into the courtroom."
+    }
+   ]
+  },
+  {
+   "id": "e06c",
+   "kind": "vo",
+   "note": "Marker; ghost Zona sitting on top of it, shrugging.",
+   "vo": [
+    {
+     "text": "In other words, the sign may be giving the ghost a little too much credit."
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "kind": "vo",
+   "note": "Ghost Zona fades out at the bedside.",
+   "vo": [
+    {
+     "text": "So maybe the ghost didn't solve this case."
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "kind": "silent",
+   "note": "Flashback montage: the sheet, the red water, the bedside, the schoolhouse, the witness chair.",
+   "min": 4.0
+  },
+  {
+   "id": "e09",
+   "kind": "vo",
+   "note": "Mary Jane at the witness chair, light on her.",
+   "vo": [
+    {
+     "text": "Maybe a mother did. She noticed the sheet. She kept asking questions. And on the stand, she would not lie."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "e10",
+   "kind": "mascot",
+   "note": "Host mascot CTA, little house thumbnail.",
+   "vo": [
+    {
+     "text": "If you like your ghosts with a court date, watch our Nyack video next. And subscribe."
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "end",
+   "kind": "silent",
+   "note": "End card: Subscribe.",
+   "min": 12.0
+  }
+ ],
+ "speed": 0.93
+}

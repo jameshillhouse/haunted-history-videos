@@ -1,0 +1,190 @@
+{
+ "voices": {
+  "N": 16,
+  "kate": 3
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "w01",
+   "kind": "vo",
+   "note": "Dusty book slams open, ghostly wisp rises.",
+   "vo": [
+    {
+     "text": "America's most famous ghost story wasn't written down until decades after it happened."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w02",
+   "kind": "vo",
+   "note": "Log farmhouse reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Adams, Tennessee, in 1817."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "w03",
+   "kind": "vo",
+   "note": "John Bell with rifle, dog shape fades.",
+   "vo": [
+    {
+     "text": "John Bell saw a strange, dog-like creature in his fields. He fired. It vanished."
+    }
+   ]
+  },
+  {
+   "id": "w04",
+   "kind": "vo",
+   "note": "Cabin at night, KNOCK KNOCK pops.",
+   "vo": [
+    {
+     "text": "Then the knocking started. On the doors. On the walls."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "w05",
+   "kind": "vo",
+   "note": "Family in bed, eyes wide.",
+   "vo": [
+    {
+     "text": "Then, the legend says, a voice."
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "kind": "voiced",
+   "note": "Pale glow in the rafters, white handwriting.",
+   "vo": [
+    {
+     "text": "I am a spirit. I was once very happy, but have been disturbed.",
+     "who": "kate"
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "kind": "vo",
+   "note": "Betsy in bed, startled, label.",
+   "vo": [
+    {
+     "text": "His daughter Betsy got the worst of it. The story says she was slapped and pinched."
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "kind": "vo",
+   "note": "Neighbour woman shrugging, NOT GUILTY box.",
+   "vo": [
+    {
+     "text": "The spirit was tied to a neighbour, Kate Batts. Tennessee's state archives say she likely had nothing to do with it."
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "kind": "vo",
+   "note": "Officer on horseback with a wagon, label.",
+   "vo": [
+    {
+     "text": "Legend has it even Andrew Jackson came to investigate."
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "kind": "bubble",
+   "note": "Soldiers running. Bubble: basically: Nope!",
+   "vo": [
+    {
+     "text": "Some versions say his men got scared off."
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "kind": "vo",
+   "note": "Rocking chair empty, date box.",
+   "vo": [
+    {
+     "text": "December 20, 1820. John Bell died. The legend blames the witch."
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "kind": "vo",
+   "note": "Glow drifts out of the window, 7 YEARS box.",
+   "vo": [
+    {
+     "text": "In 1821, the spirit left, promising to return in seven years."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w13",
+   "kind": "vo",
+   "note": "Empty archive shelf.",
+   "vo": [
+    {
+     "text": "Here's the twist. There are no records of any of it from the time."
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "kind": "vo",
+   "note": "Book: 1894, a newspaper editor at a desk.",
+   "vo": [
+    {
+     "text": "Most versions trace back to one book from 1894."
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "kind": "vo",
+   "note": "Book closes, dust.",
+   "vo": [
+    {
+     "text": "Skeptics point out that by then, everyone who'd been there was dead."
+    }
+   ]
+  },
+  {
+   "id": "w16",
+   "kind": "vo",
+   "note": "Cave mouth with flashlights.",
+   "vo": [
+    {
+     "text": "People still visit the Bell Witch Cave. Just in case."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "w17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

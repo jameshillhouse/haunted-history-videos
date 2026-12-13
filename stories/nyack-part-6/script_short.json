@@ -1,0 +1,193 @@
+{
+ "voices": {
+  "N": 16,
+  "rubin": 17,
+  "smith": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "p01",
+   "kind": "vo",
+   "note": "Night house, LEGALLY HAUNTED sign slams.",
+   "vo": [
+    {
+     "text": "In 1991, a New York appeals court wrote that a house was haunted."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p02",
+   "kind": "vo",
+   "note": "HAUNTED stamp on the deed.",
+   "vo": [
+    {
+     "text": "As a matter of law."
+    }
+   ],
+   "min": 1.4
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Victorian reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Nyack, New York."
+    }
+   ],
+   "min": 2.2
+  },
+  {
+   "id": "p04",
+   "kind": "vo",
+   "note": "Helen with magazine and newspaper.",
+   "vo": [
+    {
+     "text": "Helen Ackley had told Reader's Digest and the local paper that her house had ghosts."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "p05",
+   "kind": "vo",
+   "note": "Jeff and Helen, $650,000 box.",
+   "vo": [
+    {
+     "text": "Then she agreed to sell it to Jeffrey Stambovsky for $650,000."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "kind": "vo",
+   "note": "Jeff with city map, NYACK ???.",
+   "vo": [
+    {
+     "text": "He was from New York City. He had never heard the local ghost stories."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "kind": "vo",
+   "note": "DISMISSED stamp.",
+   "vo": [
+    {
+     "text": "When he found out, he sued to get out of the deal. The first judge said no."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p08",
+   "kind": "vo",
+   "note": "Rubin spotlight, label.",
+   "vo": [
+    {
+     "text": "So he appealed. Justice Rubin wrote for the majority."
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "kind": "vo",
+   "note": "Boxes: MAGAZINE, NEWSPAPER -> CAN'T TAKE IT BACK.",
+   "vo": [
+    {
+     "text": "Helen had reported the ghosts in print. So she couldn't deny them now."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "kind": "voiced",
+   "note": "Rubin close-up.",
+   "vo": [
+    {
+     "text": "As a matter of law, the house is haunted.",
+     "who": "rubin"
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "kind": "vo",
+   "note": "VACANT highlighted.",
+   "vo": [
+    {
+     "text": "The contract also promised the house would be handed over vacant."
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "kind": "vo",
+   "note": "CAVEAT EMPTOR sign.",
+   "vo": [
+    {
+     "text": "And the old buyer beware rule? He called it"
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "kind": "voiced",
+   "note": "Rubin close-up, smug.",
+   "vo": [
+    {
+     "text": "a hobgoblin which should be exorcised.",
+     "who": "rubin"
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "kind": "vo",
+   "note": "Smith spotlight, label.",
+   "vo": [
+    {
+     "text": "Justice Smith dissented."
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "kind": "voiced",
+   "note": "Smith close-up.",
+   "vo": [
+    {
+     "text": "It should be for a reason more substantive than a poltergeist.",
+     "who": "smith"
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "kind": "vo",
+   "note": "3 TO 2 stat card.",
+   "vo": [
+    {
+     "text": "The vote was three to two. Jeffrey could try to undo the sale."
+    }
+   ],
+   "mood": "triumph"
+  },
+  {
+   "id": "p17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "And that closes the Nyack files. Follow for the next haunted case."
+    }
+   ],
+   "tail": 0.8
+  }
+ ]
+}
