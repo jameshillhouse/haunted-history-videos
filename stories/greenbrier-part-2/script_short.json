@@ -1,0 +1,177 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "g01",
+   "kind": "vo",
+   "note": "Notebook EVERLASTING FAINT vs folded sheet turning red.",
+   "vo": [
+    {
+     "text": "The doctor said she fainted and never woke up. Her mother says a bed sheet told her otherwise."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "g02",
+   "kind": "vo",
+   "note": "Snowy farmhouse reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Greenbrier County, West Virginia. January 1897."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "g03",
+   "kind": "vo",
+   "note": "Zona and Shue at the forge, labels.",
+   "vo": [
+    {
+     "text": "Zona Shue had been married only a few months, to a blacksmith named Erasmus Shue."
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "kind": "vo",
+   "note": "Shue pointing, Andy nodding, label.",
+   "vo": [
+    {
+     "text": "One day, Shue sent a neighbour's boy, Andy Jones, to the house on an errand."
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "kind": "vo",
+   "note": "Andy at the dark doorway, shocked. Nothing shown inside.",
+   "vo": [
+    {
+     "text": "Andy found Zona dead."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "g06",
+   "kind": "vo",
+   "note": "Knapp with bag, 1 HOUR LATER box, label.",
+   "vo": [
+    {
+     "text": "By the time Dr. Knapp arrived, about an hour later, she had already been dressed. A high, stiff collar. A veil."
+    }
+   ]
+  },
+  {
+   "id": "g07",
+   "kind": "vo",
+   "note": "Notebook: Everlasting faint.",
+   "vo": [
+    {
+     "text": "His verdict? An everlasting faint."
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "kind": "vo",
+   "note": "Candlelit room, Shue hovering by the pillow.",
+   "vo": [
+    {
+     "text": "At the wake, Shue never left her head."
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "kind": "vo",
+   "note": "Close: sheet and rolled shirt by the pillow.",
+   "vo": [
+    {
+     "text": "He propped a folded sheet on one side of it, and some clothing on the other."
+    }
+   ]
+  },
+  {
+   "id": "g10",
+   "kind": "bubble",
+   "note": "Shue, bubble basically: She'll rest easier.",
+   "vo": [
+    {
+     "text": "He said it would help her rest easier."
+    }
+   ]
+  },
+  {
+   "id": "g11",
+   "kind": "bubble",
+   "note": "Hilltop graves, Shue hands sheet to Mary Jane. Bubble: Mother, you keep it.",
+   "vo": [
+    {
+     "text": "After the burial, the story goes, he handed her mother that sheet."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "g12",
+   "kind": "vo",
+   "note": "Tub, water turns red. Sting.",
+   "vo": [
+    {
+     "text": "Weeks later, Mary Jane washed it. The water turned red."
+    }
+   ]
+  },
+  {
+   "id": "g13",
+   "kind": "vo",
+   "note": "Sheet: pot, line, frost; still pink-red.",
+   "vo": [
+    {
+     "text": "She boiled it. She hung it out. She froze it. It stayed reddish."
+    }
+   ]
+  },
+  {
+   "id": "g14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Mary Jane decided her daughter had not just fainted."
+    }
+   ]
+  },
+  {
+   "id": "g15",
+   "kind": "vo",
+   "note": "Mary Jane kneeling, candle, ghost glow begins.",
+   "vo": [
+    {
+     "text": "So she started praying for Zona to come back and tell her what happened."
+    }
+   ]
+  },
+  {
+   "id": "g16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "What she said came next ended up in a courtroom. Follow for part 3."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

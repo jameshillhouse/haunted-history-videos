@@ -1,0 +1,157 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "a01",
+   "kind": "vo",
+   "note": "Island prison at night, CLOSED 1963 box, a cell door swings.",
+   "vo": [
+    {
+     "text": "The last prisoners left Alcatraz in 1963. So who keeps making all that noise?"
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "a02",
+   "kind": "vo",
+   "note": "Island reveal, caption.",
+   "vo": [
+    {
+     "text": "It started on a rock in San Francisco Bay, in 1934."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "a03",
+   "kind": "vo",
+   "note": "Cell block rows, 336 CELLS box.",
+   "vo": [
+    {
+     "text": "That year, Alcatraz became a federal penitentiary. 336 cells."
+    }
+   ]
+  },
+  {
+   "id": "a04",
+   "kind": "vo",
+   "note": "Counter 1,600, Capone in stripes, label.",
+   "vo": [
+    {
+     "text": "Over 29 years, fewer than 1,600 men did time here. Al Capone was one of them."
+    }
+   ]
+  },
+  {
+   "id": "a05",
+   "kind": "bubble",
+   "note": "Capone with banjo, bubble: basically: Request a song?",
+   "vo": [
+    {
+     "text": "Capone played the banjo, in the shower room."
+    }
+   ]
+  },
+  {
+   "id": "a06",
+   "kind": "vo",
+   "note": "Dark cell door 14-D, push in.",
+   "vo": [
+    {
+     "text": "The cell people talk about most is 14-D, one of the isolation cells."
+    }
+   ]
+  },
+  {
+   "id": "a07",
+   "kind": "vo",
+   "note": "Visitor shivering, thermometer, 20 DEGREES box.",
+   "vo": [
+    {
+     "text": "Visitors say it's colder than the rest. Some say almost 20 degrees colder."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "a08",
+   "kind": "vo",
+   "note": "Warden by a wall, sound waves, label.",
+   "vo": [
+    {
+     "text": "Legend has it even Warden Johnston, who didn't believe in ghosts, once heard a woman sobbing inside the walls."
+    }
+   ]
+  },
+  {
+   "id": "a09",
+   "kind": "vo",
+   "note": "Ranger with flashlight, CRASH, doors sliding, 1992 box.",
+   "vo": [
+    {
+     "text": "In 1992, park staff told a TV show about running footsteps, crashing, and cell doors closing on their own."
+    }
+   ]
+  },
+  {
+   "id": "a10",
+   "kind": "vo",
+   "note": "Empty shower room, floating music notes.",
+   "vo": [
+    {
+     "text": "And some say banjo music still drifts out of the empty shower room."
+    }
+   ]
+  },
+  {
+   "id": "a11",
+   "kind": "vo",
+   "note": "Cell window, wind lines, bridge outside.",
+   "vo": [
+    {
+     "text": "Here's the twist. D Block faced the Golden Gate, and the cold wind off the bay."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "a12",
+   "kind": "bubble",
+   "note": "Two skeptics in the cell, bubble: basically: Just drafty.",
+   "vo": [
+    {
+     "text": "When a skeptic podcast checked 14-D, nobody sensed a thing."
+    }
+   ]
+  },
+  {
+   "id": "a13",
+   "kind": "vo",
+   "note": "Island at dusk, fog rolls in.",
+   "vo": [
+    {
+     "text": "Still, long before the prison, some called it an evil island."
+    }
+   ]
+  },
+  {
+   "id": "a14",
+   "kind": "mascot",
+   "note": "Host CTA in a scarf.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Bring a jacket."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}
