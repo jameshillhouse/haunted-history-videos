@@ -1,0 +1,179 @@
+{
+ "voices": {
+  "N": 16,
+  "mary": 9
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Mary Jane in bed, ghost Zona glows in.",
+   "vo": [
+    {
+     "text": "A mother said her murdered daughter came back four nights in a row, and named her killer."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Snowy farmhouse reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Greenbrier County, West Virginia. Early 1897."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Mary Jane kneeling by bed, label.",
+   "vo": [
+    {
+     "text": "After Zona was buried, her mother, Mary Jane Heaster, started praying."
+    }
+   ]
+  },
+  {
+   "id": "c3_02",
+   "kind": "vo",
+   "note": "Thought cloud with Zona.",
+   "vo": [
+    {
+     "text": "She prayed Zona would come back and tell her what happened."
+    }
+   ]
+  },
+  {
+   "id": "c3_05",
+   "kind": "vo",
+   "note": "Four moons, NIGHT 1-4.",
+   "vo": [
+    {
+     "text": "According to Mary Jane, she did. Four times. Four nights."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "voiced",
+   "note": "Close on Mary Jane, her 1897 testimony.",
+   "vo": [
+    {
+     "text": "It was no dream, for I was as wide awake as I ever was.",
+     "who": "mary"
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Supper table items pop, NO MEAT.",
+   "vo": [
+    {
+     "text": "The ghost talked about supper. Butter, apple butter, jellies. No meat."
+    }
+   ]
+  },
+  {
+   "id": "c3_08",
+   "kind": "vo",
+   "note": "Shadow on wall, plate falls. No violence shown.",
+   "vo": [
+    {
+     "text": "Shue was angry, the ghost said. And he broke her neck."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c3_08b",
+   "kind": "vo",
+   "note": "Mary Jane in the house, faint ghost outline.",
+   "vo": [
+    {
+     "text": "Mary Jane had never seen their house, she said. Yet she found it just as Zona described."
+    }
+   ]
+  },
+  {
+   "id": "c3_10",
+   "kind": "vo",
+   "note": "Town, Preston label.",
+   "vo": [
+    {
+     "text": "She took her story to the county prosecutor, John Alfred Preston."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "Preston at desk, chin, big question mark.",
+   "vo": [
+    {
+     "text": "Did he believe in ghosts? Nobody knows."
+    }
+   ]
+  },
+  {
+   "id": "c3_12",
+   "kind": "vo",
+   "note": "Town crowd whispering bubble.",
+   "vo": [
+    {
+     "text": "But people were already talking about how strangely Shue had acted at the wake."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Schoolhouse with lit windows, label.",
+   "vo": [
+    {
+     "text": "Weeks later, Zona was dug up and examined in a one-room schoolhouse."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "vo",
+   "note": "Newspaper MONROE WATCHMAN, highlight.",
+   "vo": [
+    {
+     "text": "One 1897 paper said the exam was ordered over Shue's own suspicious talk."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "No ghost in that version."
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW FOR PART 4.",
+   "vo": [
+    {
+     "text": "What the doctors found is part 4. Follow so you don't miss it."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

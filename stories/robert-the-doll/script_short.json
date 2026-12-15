@@ -1,0 +1,180 @@
+{
+ "voices": {
+  "N": 16,
+  "tourist": 3
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "r01",
+   "kind": "vo",
+   "note": "Doll in glass case, letters pinned around.",
+   "vo": [
+    {
+     "text": "In a museum in Key West, there's a doll in a glass case. People write him letters, mostly apologies."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "r02",
+   "kind": "vo",
+   "note": "Key West street, palms, caption.",
+   "vo": [
+    {
+     "text": "It started in Key West, in the early 1900s."
+    }
+   ],
+   "min": 2.4,
+   "mood": "warm"
+  },
+  {
+   "id": "r03",
+   "kind": "vo",
+   "note": "Gene and the doll, labels.",
+   "vo": [
+    {
+     "text": "A boy named Robert Eugene Otto, called Gene, got a doll in a sailor suit, named Robert."
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "kind": "vo",
+   "note": "Thought cloud: grandfather with a parcel.",
+   "vo": [
+    {
+     "text": "Where it came from depends who you ask. Maybe a grandfather's trip to Germany."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "kind": "vo",
+   "note": "Shadowy figure handing a box, LEGEND tag.",
+   "vo": [
+    {
+     "text": "Or, the legend goes, a servant with a grudge gave it to him."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "r06",
+   "kind": "vo",
+   "note": "Workshop, STEIFF sign.",
+   "vo": [
+    {
+     "text": "The museum later traced him to a German toy maker, Steiff."
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "kind": "vo",
+   "note": "Grown Gene at an easel, doll on a chair.",
+   "vo": [
+    {
+     "text": "Gene grew up to be an artist. Robert stayed with him for life."
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "kind": "vo",
+   "note": "House with turret, doll in one window then the next.",
+   "vo": [
+    {
+     "text": "Neighbors claimed they saw the doll move from window to window."
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "kind": "vo",
+   "note": "Myrtle at the attic, doll, 1974.",
+   "vo": [
+    {
+     "text": "Gene died in 1974. A woman named Myrtle Reuter bought the house, and Robert came with it."
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "vo",
+   "note": "Myrtle hands box to museum, 1994.",
+   "vo": [
+    {
+     "text": "In 1994, she gave him to a museum. She said he moved around her house on his own."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "r11",
+   "kind": "vo",
+   "note": "Brick fort, glass case.",
+   "vo": [
+    {
+     "text": "Today he sits at Fort East Martello in Key West. And there is one rule."
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "voiced",
+   "note": "Tourist with camera, polite.",
+   "vo": [
+    {
+     "text": "Robert, may I take your picture?",
+     "who": "tourist"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "vo",
+   "note": "Camera sparks, ruined photo.",
+   "vo": [
+    {
+     "text": "Some who didn't ask say their cameras broke, or their photos were ruined."
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "vo",
+   "note": "Pile of letters 'SORRY ROBERT'.",
+   "vo": [
+    {
+     "text": "So the letters keep coming. Sorry, Robert."
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "vo",
+   "note": "Doll in case, mail pile, grin.",
+   "vo": [
+    {
+     "text": "He's over a hundred years old, and he gets more mail than you."
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. And maybe ask first."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

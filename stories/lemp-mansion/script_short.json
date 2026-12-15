@@ -1,0 +1,182 @@
+{
+ "voices": {
+  "N": 16,
+  "worker": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "l01",
+   "kind": "vo",
+   "note": "Mansion at night, lit dining window, guests.",
+   "vo": [
+    {
+     "text": "This family brewed one of America's biggest beers. Now people book dinner in their house, hoping to meet them."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "l02",
+   "kind": "vo",
+   "note": "Riverfront town reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in St. Louis, in the 1840s.",
+     "say": "It started in Saint Louis, in the eighteen forties."
+    }
+   ],
+   "min": 2.4,
+   "mood": "warm"
+  },
+  {
+   "id": "l03",
+   "kind": "vo",
+   "note": "Adam at a grocery counter, barrel, label.",
+   "vo": [
+    {
+     "text": "A German grocer named Adam Lemp started making beer."
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "kind": "vo",
+   "note": "Cave with barrels, William with lantern, label.",
+   "vo": [
+    {
+     "text": "His son William kept it cold in caves under the city."
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "kind": "voiced",
+   "note": "Worker squeezed between barrels.",
+   "vo": [
+    {
+     "text": "Boss, the cave is full again.",
+     "who": "worker"
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "kind": "vo",
+   "note": "Brick brewery, BIGGEST IN ST. LOUIS, FALSTAFF sign.",
+   "vo": [
+    {
+     "text": "It became the biggest brewery in St. Louis. Its best-known beer? Falstaff.",
+     "say": "It became the biggest brewery in Saint Louis. Its best-known beer? Falstaff."
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "kind": "vo",
+   "note": "Mansion pull-out, 1876 box.",
+   "vo": [
+    {
+     "text": "In 1876, William moved his family into this mansion."
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Then the luck ran out."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "l09",
+   "kind": "vo",
+   "note": "Portrait with black ribbon, 1901.",
+   "vo": [
+    {
+     "text": "In 1901, his son Frederick died of heart failure."
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "kind": "vo",
+   "note": "Three portraits on a wall, candles dim. Nothing shown.",
+   "vo": [
+    {
+     "text": "Over the next decades, three members of the family took their own lives in this house."
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "kind": "vo",
+   "note": "Auction, SOLD $588,000, shoe sign.",
+   "vo": [
+    {
+     "text": "Prohibition finished the brewery. In 1922 it sold at auction for $588,000. To a shoe company."
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "kind": "vo",
+   "note": "Mansion with OPEN sign, 1975.",
+   "vo": [
+    {
+     "text": "The mansion became a boarding house. Then, in 1975, a restaurant and inn."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "l13",
+   "kind": "vo",
+   "note": "Piano, keys moving, notes, waiter staring.",
+   "vo": [
+    {
+     "text": "Staff and guests say the piano plays with nobody near it."
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "kind": "vo",
+   "note": "Portrait of a lady in lavender, scent swirl.",
+   "vo": [
+    {
+     "text": "Some smell lavender, for Lillian Lemp. The Lavender Lady, as the story goes."
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "kind": "vo",
+   "note": "Dining room, diners, plaque OFFICE -> DINING ROOM.",
+   "vo": [
+    {
+     "text": "And the room that was once Billy Lemp's office? It's the dining room now."
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Would you stay for dessert? Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}
