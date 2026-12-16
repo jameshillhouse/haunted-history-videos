@@ -1,0 +1,187 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Grave on a grey hill, three doctor silhouettes, JAIL sign.",
+   "vo": [
+    {
+     "text": "A mother's ghost story got a grave opened. What three doctors found put her son-in-law in jail."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Snowy farmhouse reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Greenbrier County, West Virginia. Early 1897."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "c4_01",
+   "kind": "vo",
+   "note": "Hilltop cemetery, men with shovels.",
+   "vo": [
+    {
+     "text": "Over her husband's objections, Zona Shue's body was brought back up."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Shue smug, bubble basically: They can't prove a thing.",
+   "vo": [
+    {
+     "text": "He kept telling people they could never prove he did it."
+    }
+   ]
+  },
+  {
+   "id": "c4_02",
+   "kind": "vo",
+   "note": "Schoolhouse, label.",
+   "vo": [
+    {
+     "text": "The examination was done in a one-room schoolhouse."
+    }
+   ]
+  },
+  {
+   "id": "c4_03",
+   "kind": "vo",
+   "note": "Three doctors with plaques.",
+   "vo": [
+    {
+     "text": "Three doctors. Knapp, Rupert, and McClung."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Document close-up, red underline. Nothing shown.",
+   "vo": [
+    {
+     "text": "Their finding: her neck was dislocated, and her windpipe crushed."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Notebook EVERLASTING FAINT struck out.",
+   "vo": [
+    {
+     "text": "So much for the everlasting faint."
+    }
+   ]
+  },
+  {
+   "id": "c4_07",
+   "kind": "vo",
+   "note": "Deputy walks Shue, 4 WEEKS box.",
+   "vo": [
+    {
+     "text": "About four weeks later, Shue was arrested and charged with murder."
+    }
+   ]
+  },
+  {
+   "id": "c4_08",
+   "kind": "vo",
+   "note": "Old papers slide in.",
+   "vo": [
+    {
+     "text": "Then his past started coming out."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "c4_09",
+   "kind": "vo",
+   "note": "Three frames 1, 2, 3.",
+   "vo": [
+    {
+     "text": "Zona wasn't his first wife. She was his third."
+    }
+   ]
+  },
+  {
+   "id": "c4_10",
+   "kind": "vo",
+   "note": "Frame 1 DIVORCED stamp.",
+   "vo": [
+    {
+     "text": "His first marriage ended in divorce. She accused him of great cruelty."
+    }
+   ]
+  },
+  {
+   "id": "c4_11",
+   "kind": "vo",
+   "note": "Frame 2 question mark.",
+   "vo": [
+    {
+     "text": "His second wife died less than a year after the wedding. Nothing was ever proved."
+    }
+   ]
+  },
+  {
+   "id": "c4_12",
+   "kind": "vo",
+   "note": "Prison, SERVED A TERM sign.",
+   "vo": [
+    {
+     "text": "He admitted he had served a term in the pen."
+    }
+   ]
+  },
+  {
+   "id": "c4_13",
+   "kind": "vo",
+   "note": "Shue in cell, 7 WOMEN? box.",
+   "vo": [
+    {
+     "text": "And in jail, he reportedly talked about marrying seven women."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Zona was number three."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW FOR PART 5.",
+   "vo": [
+    {
+     "text": "Next, the ghost story goes to court. Follow for part 5."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

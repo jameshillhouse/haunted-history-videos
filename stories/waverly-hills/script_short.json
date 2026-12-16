@@ -1,0 +1,168 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "w01",
+   "kind": "vo",
+   "note": "Big brick sanatorium at night, 60,000 box.",
+   "vo": [
+    {
+     "text": "Legend says 60,000 people died in this hospital. Historians say that number is a ghost story too."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w02",
+   "kind": "vo",
+   "note": "Hilltop reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Louisville, Kentucky, 1910."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "w03",
+   "kind": "vo",
+   "note": "Small wooden pavilion, nurse, label.",
+   "vo": [
+    {
+     "text": "Waverly Hills opened to fight tuberculosis, a deadly lung disease."
+    }
+   ]
+  },
+  {
+   "id": "w04",
+   "kind": "vo",
+   "note": "Schoolhouse, teacher with book WAVERLEY.",
+   "vo": [
+    {
+     "text": "The name came from an old schoolhouse. Its teacher loved Walter Scott's Waverley novels."
+    }
+   ]
+  },
+  {
+   "id": "w05",
+   "kind": "vo",
+   "note": "Big building pull-out, 1926.",
+   "vo": [
+    {
+     "text": "In 1926, a giant new building opened, with long open porches."
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "kind": "vo",
+   "note": "Patients in beds on a porch, sun.",
+   "vo": [
+    {
+     "text": "The treatment was fresh air, sunlight, good food and rest."
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "kind": "vo",
+   "note": "Cutaway hill with tunnel.",
+   "vo": [
+    {
+     "text": "Not everyone made it. So a tunnel ran down the hill."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "w08",
+   "kind": "vo",
+   "note": "Tunnel interior, covered gurney silhouette, crates.",
+   "vo": [
+    {
+     "text": "It carried supplies up, and the dead down, out of sight, so patients wouldn't lose hope."
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "kind": "vo",
+   "note": "Tunnel mouth, sign BODY CHUTE.",
+   "vo": [
+    {
+     "text": "People still call it the body chute."
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "kind": "vo",
+   "note": "Pill bottle, CLOSED sign.",
+   "vo": [
+    {
+     "text": "New drugs made places like this obsolete, and by the early 1960s it closed."
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "kind": "vo",
+   "note": "Owners with labels, flashlights tour.",
+   "vo": [
+    {
+     "text": "In 2001, Tina and Charlie Mattingly bought it. Now people pay to spend the night."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w12",
+   "kind": "vo",
+   "note": "Dark hall, shadow shapes, CREEPER on wall.",
+   "vo": [
+    {
+     "text": "Ghost hunters talk about shadow figures, and something they call the Creeper, crawling up the walls."
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "kind": "vo",
+   "note": "60,000 struck, 8,000 box.",
+   "vo": [
+    {
+     "text": "But that 60,000? Historians put it closer to 8,000."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "w14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Still 8,000 people."
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Would you stay the night? Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

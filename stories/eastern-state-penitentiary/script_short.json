@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "e01",
+   "kind": "vo",
+   "note": "Night castle wall, SHHH, ghost glow in a window.",
+   "vo": [
+    {
+     "text": "This prison was built on total silence. Now people say it's never quiet."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "e02",
+   "kind": "vo",
+   "note": "Prison gate reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Philadelphia, 1829."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "e03",
+   "kind": "vo",
+   "note": "Top-down wagon wheel plan, 7 CELLBLOCKS.",
+   "vo": [
+    {
+     "text": "Seven cellblocks spread out from one hub, like a wagon wheel."
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "kind": "vo",
+   "note": "Cell with skylight beam, inmate with Bible, 1 1 1.",
+   "vo": [
+    {
+     "text": "Each man lived alone. One cell, one skylight, one Bible."
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "kind": "vo",
+   "note": "Hooded inmate walked by a guard.",
+   "vo": [
+    {
+     "text": "Outside his cell, he wore a hood, so he'd never see another prisoner."
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "kind": "vo",
+   "note": "Stat card $780,000.",
+   "vo": [
+    {
+     "text": "It cost nearly $780,000, one of the priciest buildings in America."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "e07",
+   "kind": "vo",
+   "note": "Dickens generic with label, notebook.",
+   "vo": [
+    {
+     "text": "In 1842, Charles Dickens visited. He called its solitude worse than any torture of the body."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "e08",
+   "kind": "vo",
+   "note": "Capone generic in fancy cell, 8 MONTHS.",
+   "vo": [
+    {
+     "text": "Al Capone did eight months here, in a cell with rugs, paintings and a radio."
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "kind": "vo",
+   "note": "Crumbling cellblock, ivy.",
+   "vo": [
+    {
+     "text": "Then the prison closed, and sat empty for years."
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "kind": "vo",
+   "note": "Locksmith frozen at cell door, faint faces.",
+   "vo": [
+    {
+     "text": "In the early 1990s, a locksmith in Cellblock 4 said a force gripped him, and faces appeared on the walls."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "e11",
+   "kind": "vo",
+   "note": "Hall with shadows, CELLBLOCK 6 / 12 signs.",
+   "vo": [
+    {
+     "text": "Visitors tell of shadows darting along Cellblock 6, and laughter in Cellblock 12."
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "kind": "vo",
+   "note": "Capone in cell, bubble basically:.",
+   "vo": [
+    {
+     "text": "Some even say Capone begged a ghost to leave him alone."
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "kind": "vo",
+   "note": "Guide shrugging, tour group.",
+   "vo": [
+    {
+     "text": "The twist? The museum doesn't claim it's haunted. Most of the staff are skeptics."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "e14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "It was built for silence."
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Listen closely on your next visit. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}
