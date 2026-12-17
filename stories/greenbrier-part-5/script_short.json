@@ -1,0 +1,189 @@
+{
+ "voices": {
+  "N": 16,
+  "mary": 9
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Courtroom, ghost glow behind the witness chair, defense lawyers smug.",
+   "vo": [
+    {
+     "text": "At this murder trial, the ghost story came from the killer's own lawyers."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c5_01",
+   "kind": "vo",
+   "note": "Town reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Lewisburg, West Virginia. June 1897."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Judge label, Shue at the table, label.",
+   "vo": [
+    {
+     "text": "Judge J. M. McWhorter presided. Trout Shue was on trial for murdering his wife, Zona."
+    }
+   ]
+  },
+  {
+   "id": "c5_02",
+   "kind": "vo",
+   "note": "Lawyers with labels.",
+   "vo": [
+    {
+     "text": "Preston led the prosecution. Shue's lawyers were Dr. Rucker and James P. D. Gardner."
+    }
+   ]
+  },
+  {
+   "id": "c5_03",
+   "kind": "vo",
+   "note": "Empty witness chair, CIRCUMSTANCES box.",
+   "vo": [
+    {
+     "text": "Nobody saw the crime. The state's case rested on circumstances."
+    }
+   ]
+  },
+  {
+   "id": "c5_05",
+   "kind": "vo",
+   "note": "Mary walks to the chair.",
+   "vo": [
+    {
+     "text": "Then Zona's mother, Mary Jane Heaster, took the stand."
+    }
+   ]
+  },
+  {
+   "id": "c5_06",
+   "kind": "vo",
+   "note": "Newspaper punch on 'brought out by counsel for the accused'.",
+   "vo": [
+    {
+     "text": "The local paper said her ghost story was brought out by Shue's own lawyers."
+    }
+   ]
+  },
+  {
+   "id": "c5_08",
+   "kind": "vo",
+   "note": "Two-shot, bubble basically: Just a dream, surely?",
+   "vo": [
+    {
+     "text": "They pushed her to call it a dream."
+    }
+   ]
+  },
+  {
+   "id": "c5_09",
+   "kind": "voiced",
+   "note": "Mary close-up, voiced.",
+   "vo": [
+    {
+     "text": "It was no dream, for I was as wide awake as I ever was.",
+     "who": "mary"
+    }
+   ]
+  },
+  {
+   "id": "c5_11",
+   "kind": "voiced",
+   "note": "Mary close-up angry, voiced.",
+   "vo": [
+    {
+     "text": "I am not going to say that, for I am not going to lie.",
+     "who": "mary"
+    }
+   ]
+  },
+  {
+   "id": "c5_13",
+   "kind": "voiced",
+   "note": "Mary arms crossed, voiced (answer about superstition).",
+   "vo": [
+    {
+     "text": "No, sir, I'm not. I was never that way before, and am not now.",
+     "who": "mary"
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "She did not budge."
+    }
+   ]
+  },
+  {
+   "id": "c5_15",
+   "kind": "vo",
+   "note": "Clock, 1 HR 10 MIN.",
+   "vo": [
+    {
+     "text": "The jury was out one hour and ten minutes."
+    }
+   ]
+  },
+  {
+   "id": "c5_16",
+   "kind": "vo",
+   "note": "GUILTY stamp.",
+   "vo": [
+    {
+     "text": "Guilty. Murder in the first degree."
+    }
+   ]
+  },
+  {
+   "id": "c5_17",
+   "kind": "vo",
+   "note": "LIFE stamp.",
+   "vo": [
+    {
+     "text": "With the jury's recommendation, that meant prison for life."
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "kind": "vo",
+   "note": "Newspaper, highlighted line.",
+   "vo": [
+    {
+     "text": "The paper admitted the evidence was entirely circumstantial."
+    }
+   ]
+  },
+  {
+   "id": "h18",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW FOR THE FINAL PART.",
+   "vo": [
+    {
+     "text": "So the ghost got her day in court, thanks to the defense. Follow for the final part."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

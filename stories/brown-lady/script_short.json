@@ -1,0 +1,182 @@
+{
+ "voices": {
+  "N": 16,
+  "shira": 12,
+  "provand": 13
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "b01",
+   "kind": "vo",
+   "note": "Staircase, camera on tripod, faint figure, FAMOUS GHOST PHOTO?",
+   "vo": [
+    {
+     "text": "The most famous ghost photo ever taken happened by accident. Two men were just there to shoot a staircase."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "b02",
+   "kind": "vo",
+   "note": "Country house reveal, caption.",
+   "vo": [
+    {
+     "text": "It started at Raynham Hall, in Norfolk, England. September 1936."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "b03",
+   "kind": "vo",
+   "note": "Two photographers with labels, COUNTRY LIFE sign.",
+   "vo": [
+    {
+     "text": "Hubert Provand and Indre Shira were shooting for Country Life magazine."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "kind": "vo",
+   "note": "Shira looks up, pale glow on stairs.",
+   "vo": [
+    {
+     "text": "Shira said he saw a veiled form coming slowly down the stairs."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "b06",
+   "kind": "voiced",
+   "note": "Shira close, voiced, pointing.",
+   "vo": [
+    {
+     "text": "Quick, quick, there's something.",
+     "who": "shira"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "kind": "vo",
+   "note": "White flash.",
+   "vo": [
+    {
+     "text": "Flash."
+    }
+   ],
+   "min": 1.2
+  },
+  {
+   "id": "b08",
+   "kind": "voiced",
+   "note": "Provand from under the camera cloth, voiced.",
+   "vo": [
+    {
+     "text": "What's all the excitement about?",
+     "who": "provand"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "kind": "vo",
+   "note": "Darkroom print, figure on stairs.",
+   "vo": [
+    {
+     "text": "But when the negative was developed, there was a pale figure on the stairs."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "kind": "vo",
+   "note": "Portrait of a lady in brown, label.",
+   "vo": [
+    {
+     "text": "The story goes it's the Brown Lady. Dorothy Walpole, sister of Robert Walpole."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "b11",
+   "kind": "vo",
+   "note": "Locked door, Townshend generic with label.",
+   "vo": [
+    {
+     "text": "Legend says her husband, Lord Townshend, locked her away in this house."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "kind": "vo",
+   "note": "1835 box, guest with pistol, ghost on landing.",
+   "vo": [
+    {
+     "text": "Guests claimed to see her as early as 1835. In 1836, one was said to fire a pistol at her."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "kind": "vo",
+   "note": "Photo with two overlapping staircases, DOUBLE EXPOSURE?",
+   "vo": [
+    {
+     "text": "Skeptics weren't sold. Some point to signs of a double exposure."
+    }
+   ]
+  },
+  {
+   "id": "b15",
+   "kind": "vo",
+   "note": "Man in sheet on stairs, 1986.",
+   "vo": [
+    {
+     "text": "In 1986, a magician restaged it with a man in a bedsheet."
+    }
+   ]
+  },
+  {
+   "id": "b16",
+   "kind": "vo",
+   "note": "Price with label holding negative, quote.",
+   "vo": [
+    {
+     "text": "But ghost hunter Harry Price called the negative entirely innocent of any faking."
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "90 years later, nobody agrees."
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Real or fake? Tell me in the comments, and follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "N": 16,
+  "gef": 9
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "g01",
+   "kind": "vo",
+   "note": "Lambert vs Levita, mongoose eyes, WON stamp.",
+   "vo": [
+    {
+     "text": "A man was called crazy for believing in a talking mongoose. So he sued, and he won."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "g02",
+   "kind": "vo",
+   "note": "Hill farm reveal, caption.",
+   "vo": [
+    {
+     "text": "It started on a lonely farm near Dalby, on the Isle of Man. 1931."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "g03",
+   "kind": "vo",
+   "note": "Family in kitchen, labels, eyes in wall gap.",
+   "vo": [
+    {
+     "text": "The Irving family, James, Margaret and their daughter Voirrey, said a creature started talking to them."
+    }
+   ]
+  },
+  {
+   "id": "g04",
+   "kind": "vo",
+   "note": "Eyes in gap, bubble, 1852 box.",
+   "vo": [
+    {
+     "text": "It called itself Gef. An extra extra clever mongoose, born, he said, in New Delhi in 1852."
+    }
+   ]
+  },
+  {
+   "id": "g05",
+   "kind": "voiced",
+   "note": "Gef's voice from the wall, voiced line, family stares.",
+   "vo": [
+    {
+     "text": "I am the eighth wonder of the world!",
+     "who": "gef"
+    }
+   ]
+  },
+  {
+   "id": "g06",
+   "kind": "vo",
+   "note": "Rabbits on the doorstep, gossip bubble.",
+   "vo": [
+    {
+     "text": "The family said he killed rabbits for them and brought home the village gossip."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "g07",
+   "kind": "vo",
+   "note": "Two men with labels at the farm, 1935.",
+   "vo": [
+    {
+     "text": "Investigators came. In 1935, Harry Price and Richard Lambert, a BBC editor, paid a visit."
+    }
+   ]
+  },
+  {
+   "id": "g08",
+   "kind": "vo",
+   "note": "Microscope, DOG HAIR stamp, sheepdog.",
+   "vo": [
+    {
+     "text": "Gef stayed quiet. And hair said to be his turned out to be dog hair."
+    }
+   ]
+  },
+  {
+   "id": "g09",
+   "kind": "vo",
+   "note": "Levita with label, bubble basically: Off his head!",
+   "vo": [
+    {
+     "text": "Then Sir Cecil Levita said Lambert was off his head for believing in it."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "g10",
+   "kind": "vo",
+   "note": "Courtroom, WON, \u00a37,600 box.",
+   "vo": [
+    {
+     "text": "Lambert sued for slander, and won 7,600 pounds in damages."
+    }
+   ]
+  },
+  {
+   "id": "g12",
+   "kind": "vo",
+   "note": "Silhouette girl, ventriloquism question, VENTRILOQUISM?",
+   "vo": [
+    {
+     "text": "Skeptics think Gef was Voirrey, throwing her voice."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "g13",
+   "kind": "vo",
+   "note": "Farm, 1946, question mark.",
+   "vo": [
+    {
+     "text": "In 1946, the farm's new owner said he shot Gef. Voirrey said it wasn't him."
+    }
+   ]
+  },
+  {
+   "id": "g14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "She never changed her story."
+    }
+   ]
+  },
+  {
+   "id": "g15",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "A mongoose, a ghost, or a girl with a gift? Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}
