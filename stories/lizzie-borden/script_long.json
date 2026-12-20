@@ -1,0 +1,1254 @@
+{
+ "voices": {
+  "N": 16,
+  "emma": 3,
+  "owner": 12
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "o01",
+   "kind": "vo",
+   "note": "Pull-out: green clapboard house on a city street.",
+   "vo": [
+    {
+     "text": "This is a green house on Second Street in Fall River, Massachusetts."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "o02",
+   "kind": "vo",
+   "note": "Front door, OPEN sign, a guest with a suitcase.",
+   "vo": [
+    {
+     "text": "Tonight, you can book a room here."
+    }
+   ]
+  },
+  {
+   "id": "o03",
+   "kind": "vo",
+   "note": "Upstairs guest room door, 1892 box, a booking card.",
+   "vo": [
+    {
+     "text": "And one guide says the most requested room is the one where a woman was killed in 1892."
+    }
+   ]
+  },
+  {
+   "id": "o04",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Breakfast is included."
+    }
+   ]
+  },
+  {
+   "id": "o05",
+   "kind": "vo",
+   "note": "Schoolyard chalkboard, crowd of grey kids' silhouettes from behind.",
+   "vo": [
+    {
+     "text": "Ask almost anyone who did it, and they'll answer with a rhyme."
+    }
+   ]
+  },
+  {
+   "id": "o06",
+   "kind": "vo",
+   "note": "Chalkboard close: LIZZIE BORDEN TOOK AN AXE.",
+   "vo": [
+    {
+     "text": "Lizzie Borden took an axe."
+    }
+   ]
+  },
+  {
+   "id": "o07",
+   "kind": "vo",
+   "note": "Jury box, NOT GUILTY slam.",
+   "vo": [
+    {
+     "text": "But in 1893, twelve men heard the case in court. And they said not guilty."
+    }
+   ]
+  },
+  {
+   "id": "o08",
+   "kind": "mascot",
+   "note": "Host mascot pops in.",
+   "vo": [
+    {
+     "text": "So here's the question."
+    }
+   ]
+  },
+  {
+   "id": "o09",
+   "kind": "vo",
+   "note": "Split: Lizzie in black / question mark shadow.",
+   "vo": [
+    {
+     "text": "If she didn't do it, who did? And if she did, how did she walk out free?"
+    }
+   ]
+  },
+  {
+   "id": "o10",
+   "kind": "vo",
+   "note": "Andrew counting coins by a lamp.",
+   "vo": [
+    {
+     "text": "Well. It starts with the richest cheapskate on Second Street."
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "kind": "title",
+   "note": "Chapter 1: The House on Second Street",
+   "min": 2.0
+  },
+  {
+   "id": "c1_01",
+   "kind": "vo",
+   "note": "Pull-out: mill chimneys and houses, caption.",
+   "vo": [
+    {
+     "text": "Fall River, Massachusetts. 1892."
+    }
+   ],
+   "min": 2.4,
+   "mood": "warm"
+  },
+  {
+   "id": "c1_02",
+   "kind": "vo",
+   "note": "Spotlight intro, label, 69 box.",
+   "vo": [
+    {
+     "text": "This is Andrew Borden. He was 69."
+    }
+   ]
+  },
+  {
+   "id": "c1_03",
+   "kind": "vo",
+   "note": "Three boxes pop: MILLS, BANKS, REAL ESTATE.",
+   "vo": [
+    {
+     "text": "He had money in mills, banks and real estate."
+    }
+   ]
+  },
+  {
+   "id": "c1_04",
+   "kind": "vo",
+   "note": "Stat card $10 MILLION / IN TODAY'S MONEY.",
+   "vo": [
+    {
+     "text": "One estimate puts his fortune at almost $10 million in today's money."
+    }
+   ]
+  },
+  {
+   "id": "c1_05",
+   "kind": "vo",
+   "note": "Andrew clutching a coin purse, moth flies out.",
+   "vo": [
+    {
+     "text": "He was famous for not spending it."
+    }
+   ]
+  },
+  {
+   "id": "c1_06",
+   "kind": "vo",
+   "note": "Bucket and washbasin, red cross on a faucet.",
+   "vo": [
+    {
+     "text": "The house had no indoor plumbing."
+    }
+   ]
+  },
+  {
+   "id": "c1_07",
+   "kind": "vo",
+   "note": "Hill with mansions above, the Borden house below, arrow.",
+   "vo": [
+    {
+     "text": "The wealthy families of Fall River lived up on the Hill. The Bordens lived down on Second Street."
+    }
+   ]
+  },
+  {
+   "id": "c1_08",
+   "kind": "vo",
+   "note": "Spotlight intro Abby, label, 64 box.",
+   "vo": [
+    {
+     "text": "This is Abby, his second wife. She was 64."
+    }
+   ]
+  },
+  {
+   "id": "c1_09",
+   "kind": "vo",
+   "note": "Portrait of Sarah, then wedding frame.",
+   "vo": [
+    {
+     "text": "Andrew's first wife, Sarah, had died in 1863. He remarried a few years later."
+    }
+   ]
+  },
+  {
+   "id": "c1_10",
+   "kind": "vo",
+   "note": "Emma close, label, 41.",
+   "vo": [
+    {
+     "text": "He had two daughters. Emma was 41."
+    }
+   ]
+  },
+  {
+   "id": "c1_11",
+   "kind": "vo",
+   "note": "Lizzie spotlight, label, 32.",
+   "vo": [
+    {
+     "text": "And Lizzie was 32."
+    }
+   ]
+  },
+  {
+   "id": "c1_12",
+   "kind": "vo",
+   "note": "Lizzie gazing up at the Hill, thought cloud with a mansion.",
+   "vo": [
+    {
+     "text": "Lizzie longed to live on the Hill. She believed her father could afford it."
+    }
+   ]
+  },
+  {
+   "id": "c1_13",
+   "kind": "bubble",
+   "note": "Andrew in his chair, bubble: basically: We're fine right here.",
+   "vo": [
+    {
+     "text": "Andrew did not move."
+    }
+   ]
+  },
+  {
+   "id": "c1_14",
+   "kind": "vo",
+   "note": "Dinner table, Lizzie and Abby not looking at each other.",
+   "vo": [
+    {
+     "text": "And Abby? For years, Lizzie didn't call her mother."
+    }
+   ]
+  },
+  {
+   "id": "c1_15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "She called her Mrs. Borden."
+    }
+   ]
+  },
+  {
+   "id": "c1_16",
+   "kind": "vo",
+   "note": "Seamstress with pins, then two neighbours shrugging.",
+   "vo": [
+    {
+     "text": "A seamstress later claimed Lizzie had called Abby a mean, good-for-nothing thing. Others said they got along fine."
+    }
+   ]
+  },
+  {
+   "id": "c1_17",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "In this story, people rarely agree. Get used to it."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch2",
+   "kind": "title",
+   "note": "Chapter 2: The Fourth of August",
+   "min": 2.0
+  },
+  {
+   "id": "c2_01",
+   "kind": "vo",
+   "note": "Calendar AUGUST 3, drugstore exterior.",
+   "vo": [
+    {
+     "text": "August 3, 1892. The day before."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c2_02",
+   "kind": "vo",
+   "note": "Drugstore counter, clerk, bottle with skull label.",
+   "vo": [
+    {
+     "text": "A drugstore clerk would later say Lizzie came in and tried to buy prussic acid. A poison."
+    }
+   ]
+  },
+  {
+   "id": "c2_03",
+   "kind": "vo",
+   "note": "Clerk shaking head, Lizzie leaving.",
+   "vo": [
+    {
+     "text": "She left without it."
+    }
+   ]
+  },
+  {
+   "id": "c2_04",
+   "kind": "vo",
+   "note": "House at morning, calendar AUGUST 4.",
+   "vo": [
+    {
+     "text": "The next morning. August 4."
+    }
+   ]
+  },
+  {
+   "id": "c2_05",
+   "kind": "vo",
+   "note": "Emma at a sea-side cottage, sign FAIRHAVEN.",
+   "vo": [
+    {
+     "text": "Emma was out of town, visiting friends in Fairhaven."
+    }
+   ]
+  },
+  {
+   "id": "c2_06",
+   "kind": "vo",
+   "note": "Breakfast table, three at table, label on Morse.",
+   "vo": [
+    {
+     "text": "At breakfast: Andrew, Abby, and a visiting uncle, John Morse."
+    }
+   ]
+  },
+  {
+   "id": "c2_07",
+   "kind": "vo",
+   "note": "Bridget with a bucket, label; Lizzie on the stairs.",
+   "vo": [
+    {
+     "text": "Also in the house: the maid, Bridget Sullivan. And Lizzie."
+    }
+   ]
+  },
+  {
+   "id": "c2_08",
+   "kind": "vo",
+   "note": "Andrew and Morse walking out the front door.",
+   "vo": [
+    {
+     "text": "After breakfast, the men went out on errands."
+    }
+   ]
+  },
+  {
+   "id": "c2_09",
+   "kind": "vo",
+   "note": "Abby with sheets on the stairs.",
+   "vo": [
+    {
+     "text": "Abby went upstairs to get the guest room ready."
+    }
+   ]
+  },
+  {
+   "id": "c2_10",
+   "kind": "vo",
+   "note": "Bridget on a ladder outside, bucket.",
+   "vo": [
+    {
+     "text": "Bridget was outside, washing windows."
+    }
+   ]
+  },
+  {
+   "id": "c2_11",
+   "kind": "vo",
+   "note": "Closed guest room door, clock 9:30. Nothing else shown.",
+   "vo": [
+    {
+     "text": "At around 9:30, Abby was killed in that guest room."
+    }
+   ],
+   "min": 2.6
+  },
+  {
+   "id": "c2_12",
+   "kind": "vo",
+   "note": "Clock face sweeps, 1.5 HOURS box.",
+   "vo": [
+    {
+     "text": "The two deaths came about an hour and a half apart."
+    }
+   ]
+  },
+  {
+   "id": "c2_13",
+   "kind": "vo",
+   "note": "Andrew on a sofa, eyes closed, newspaper.",
+   "vo": [
+    {
+     "text": "Andrew came home and lay down for a nap on the sitting room sofa."
+    }
+   ]
+  },
+  {
+   "id": "c2_14",
+   "kind": "vo",
+   "note": "Bridget climbing narrow attic stairs.",
+   "vo": [
+    {
+     "text": "Bridget went up to rest in her attic room."
+    }
+   ]
+  },
+  {
+   "id": "c2_15",
+   "kind": "vo",
+   "note": "Empty sitting room, clock 11:00, curtains still. Nothing shown.",
+   "vo": [
+    {
+     "text": "Sometime after 11, Andrew was killed too."
+    }
+   ],
+   "min": 2.6
+  },
+  {
+   "id": "c2_16",
+   "kind": "vo",
+   "note": "Barn behind the house, Lizzie in the doorway.",
+   "vo": [
+    {
+     "text": "Lizzie said she'd been out in the barn."
+    }
+   ]
+  },
+  {
+   "id": "c2_17",
+   "kind": "vo",
+   "note": "Lizzie at the sitting room door, shocked. We don't see in.",
+   "vo": [
+    {
+     "text": "She came back inside, and found her father."
+    }
+   ]
+  },
+  {
+   "id": "c2_18",
+   "kind": "vo",
+   "note": "Lizzie at the foot of the stairs, calling up, bubble DOCTOR!",
+   "vo": [
+    {
+     "text": "She shouted for Bridget, and said they needed a doctor."
+    }
+   ]
+  },
+  {
+   "id": "c2_19",
+   "kind": "vo",
+   "note": "Bridget running, doctor's door with a CLOSED sign.",
+   "vo": [
+    {
+     "text": "Bridget ran across the street for the family doctor. He wasn't home."
+    }
+   ]
+  },
+  {
+   "id": "c2_20",
+   "kind": "vo",
+   "note": "Bridget running the other way.",
+   "vo": [
+    {
+     "text": "So Lizzie sent her down the street for a friend."
+    }
+   ]
+  },
+  {
+   "id": "c2_21",
+   "kind": "vo",
+   "note": "Stairs going up into shadow, guest room door ajar slightly.",
+   "vo": [
+    {
+     "text": "Then Abby was found upstairs."
+    }
+   ]
+  },
+  {
+   "id": "c2_22",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Two people were dead. And only two people said they'd been home."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch3",
+   "kind": "title",
+   "note": "Chapter 3: The Suspect",
+   "min": 2.0
+  },
+  {
+   "id": "c3_01",
+   "kind": "vo",
+   "note": "Two officers in the parlour, notebook.",
+   "vo": [
+    {
+     "text": "The police arrived, and started asking Lizzie where she'd been."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "c3_02",
+   "kind": "vo",
+   "note": "Lizzie in the middle, three officers' notebooks with different words.",
+   "vo": [
+    {
+     "text": "Her answers shifted from officer to officer."
+    }
+   ]
+  },
+  {
+   "id": "c3_03",
+   "kind": "vo",
+   "note": "Close on Lizzie, calm; officer squinting.",
+   "vo": [
+    {
+     "text": "And they noticed something else. She couldn't seem to summon a tear."
+    }
+   ]
+  },
+  {
+   "id": "c3_04",
+   "kind": "vo",
+   "note": "Officer at the drugstore counter, bottle.",
+   "vo": [
+    {
+     "text": "Then an officer heard about the drugstore. The prussic acid."
+    }
+   ]
+  },
+  {
+   "id": "c3_05",
+   "kind": "vo",
+   "note": "Dark cellar, lantern, hatchet head on a shelf.",
+   "vo": [
+    {
+     "text": "In the basement, police found a hatchet head with the handle broken off."
+    }
+   ]
+  },
+  {
+   "id": "c3_06",
+   "kind": "vo",
+   "note": "Close on the clean blade, a question mark.",
+   "vo": [
+    {
+     "text": "Its blade was clean."
+    }
+   ]
+  },
+  {
+   "id": "c3_07",
+   "kind": "vo",
+   "note": "Small hearing room, 3 DAYS box.",
+   "vo": [
+    {
+     "text": "Five days after the murders, there was an inquest. Lizzie testified on all three days."
+    }
+   ]
+  },
+  {
+   "id": "c3_08",
+   "kind": "vo",
+   "note": "Transcript pages with red question marks.",
+   "vo": [
+    {
+     "text": "Her answers were muddled. They contradicted each other."
+    }
+   ]
+  },
+  {
+   "id": "c3_09",
+   "kind": "vo",
+   "note": "ONLY TIME UNDER OATH box.",
+   "vo": [
+    {
+     "text": "It was the only time she ever testified under oath in court."
+    }
+   ]
+  },
+  {
+   "id": "c3_10",
+   "kind": "vo",
+   "note": "Officer walking Lizzie out, calendar AUGUST 11.",
+   "vo": [
+    {
+     "text": "On August 11, a week after the murders, she was arrested."
+    }
+   ]
+  },
+  {
+   "id": "c3_11",
+   "kind": "vo",
+   "note": "Small cell, dimension arrows, 9 MONTHS box.",
+   "vo": [
+    {
+     "text": "She would spend nine months in a cell nine and a half feet by seven and a half."
+    }
+   ]
+  },
+  {
+   "id": "c3_12",
+   "kind": "vo",
+   "note": "Judge at a small bench, label, bubble PROBABLY GUILTY.",
+   "vo": [
+    {
+     "text": "At a preliminary hearing, Judge Josiah Blaisdell said she was probably guilty."
+    }
+   ]
+  },
+  {
+   "id": "c3_13",
+   "kind": "vo",
+   "note": "A blue dress on a hanger, spotlight.",
+   "vo": [
+    {
+     "text": "And then, there was the dress."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c3_14",
+   "kind": "vo",
+   "note": "Alice spotlight, label.",
+   "vo": [
+    {
+     "text": "Lizzie's close friend Alice Russell went to the grand jury."
+    }
+   ]
+  },
+  {
+   "id": "c3_15",
+   "kind": "vo",
+   "note": "Iron stove, dress going in, flames.",
+   "vo": [
+    {
+     "text": "She said that on the Sunday after the murders, Lizzie took a dress off a shelf and burned it in the stove."
+    }
+   ]
+  },
+  {
+   "id": "c3_16",
+   "kind": "vo",
+   "note": "Lizzie with the dress, bubble basically: Just old paint.",
+   "vo": [
+    {
+     "text": "Lizzie said the dress was ruined. Old paint."
+    }
+   ]
+  },
+  {
+   "id": "c3_17",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The next day, the grand jury indicted her."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch4",
+   "kind": "title",
+   "note": "Chapter 4: The Trial",
+   "min": 2.0
+  },
+  {
+   "id": "c4_01",
+   "kind": "vo",
+   "note": "Pull-out: courthouse, caption.",
+   "vo": [
+    {
+     "text": "June 1893. The courthouse in New Bedford."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c4_02",
+   "kind": "vo",
+   "note": "Newspaper montage, crowd outside.",
+   "vo": [
+    {
+     "text": "By now, the whole country was watching."
+    }
+   ]
+  },
+  {
+   "id": "c4_03",
+   "kind": "vo",
+   "note": "Two newspapers side by side.",
+   "vo": [
+    {
+     "text": "Some papers painted her as a vengeful harpy. Others, as a spotless Christian woman."
+    }
+   ]
+  },
+  {
+   "id": "c4_04",
+   "kind": "vo",
+   "note": "Knowlton at the table, label.",
+   "vo": [
+    {
+     "text": "Leading the prosecution: Hosea Knowlton, the district attorney."
+    }
+   ]
+  },
+  {
+   "id": "c4_05",
+   "kind": "vo",
+   "note": "Defense table, the governor, label FORMER GOVERNOR.",
+   "vo": [
+    {
+     "text": "On her defense team: a former governor of Massachusetts."
+    }
+   ]
+  },
+  {
+   "id": "c4_06",
+   "kind": "vo",
+   "note": "Three judges at the bench, arrow from governor to one.",
+   "vo": [
+    {
+     "text": "And one of the three judges had been appointed by that same governor."
+    }
+   ]
+  },
+  {
+   "id": "c4_07",
+   "kind": "vo",
+   "note": "Jury box, 12 MEN box, pitchfork gag, FALL RIVER struck out.",
+   "vo": [
+    {
+     "text": "The jury was twelve men. Half of them were farmers. Nobody from Fall River."
+    }
+   ]
+  },
+  {
+   "id": "c4_08",
+   "kind": "vo",
+   "note": "Women outside with signs.",
+   "vo": [
+    {
+     "text": "Women weren't allowed on juries. Her supporters said she wasn't being judged by her peers."
+    }
+   ]
+  },
+  {
+   "id": "c4_09",
+   "kind": "vo",
+   "note": "Evidence table, items sliding off.",
+   "vo": [
+    {
+     "text": "Then the evidence started falling away."
+    }
+   ]
+  },
+  {
+   "id": "c4_10",
+   "kind": "vo",
+   "note": "Transcript, RULED OUT stamp.",
+   "vo": [
+    {
+     "text": "Her muddled inquest testimony? The jury never heard it."
+    }
+   ]
+  },
+  {
+   "id": "c4_11",
+   "kind": "vo",
+   "note": "Poison bottle, RULED OUT stamp.",
+   "vo": [
+    {
+     "text": "The prussic acid story? Out too. The judges said the prosecution hadn't shown it had no innocent use."
+    }
+   ]
+  },
+  {
+   "id": "c4_12",
+   "kind": "vo",
+   "note": "Lab table, magnifier, NO BLOOD box.",
+   "vo": [
+    {
+     "text": "And a Harvard chemist found no blood on the axes and hatchets from the cellar."
+    }
+   ]
+  },
+  {
+   "id": "c4_13",
+   "kind": "vo",
+   "note": "Empty witness chair.",
+   "vo": [
+    {
+     "text": "Lizzie never took the stand."
+    }
+   ]
+  },
+  {
+   "id": "c4_14",
+   "kind": "vo",
+   "note": "Lizzie seated, black dress, flowers and fan.",
+   "vo": [
+    {
+     "text": "She sat in court in black, holding flowers and a fan."
+    }
+   ]
+  },
+  {
+   "id": "c4_15",
+   "kind": "vo",
+   "note": "Newspaper punch on the words.",
+   "vo": [
+    {
+     "text": "One paper called her quiet, modest and well-bred."
+    }
+   ]
+  },
+  {
+   "id": "c4_16",
+   "kind": "vo",
+   "note": "Knowlton mid-speech, clock 5 HOURS, jury yawning.",
+   "vo": [
+    {
+     "text": "Knowlton's closing argument ran five hours."
+    }
+   ]
+  },
+  {
+   "id": "c4_17",
+   "kind": "vo",
+   "note": "Judge talking, newspaper with the phrase.",
+   "vo": [
+    {
+     "text": "Then a judge gave the jury its instructions. One major newspaper called them a plea for the innocent."
+    }
+   ]
+  },
+  {
+   "id": "c4_18",
+   "kind": "vo",
+   "note": "Jury room door, clock 90 MIN.",
+   "vo": [
+    {
+     "text": "The jury went out. About 90 minutes later, they were back."
+    }
+   ]
+  },
+  {
+   "id": "c4_19",
+   "kind": "vo",
+   "note": "Jurors sitting around twiddling thumbs, clock.",
+   "vo": [
+    {
+     "text": "One account says they decided almost at once, and waited an hour so it wouldn't look hasty."
+    }
+   ]
+  },
+  {
+   "id": "c4_20",
+   "kind": "vo",
+   "note": "Foreman stands, NOT GUILTY slam, Lizzie's face.",
+   "vo": [
+    {
+     "text": "June 20, 1893. Not guilty."
+    }
+   ],
+   "mood": "triumph"
+  },
+  {
+   "id": "c4_21",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "She walked out of court a free woman."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch5",
+   "kind": "title",
+   "note": "Chapter 5: Lizbeth",
+   "min": 2.0
+  },
+  {
+   "id": "c5_01",
+   "kind": "vo",
+   "note": "Lizzie and Emma climbing the hill with trunks.",
+   "vo": [
+    {
+     "text": "Two months later, Lizzie and Emma moved. Up to the Hill, at last."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "c5_02",
+   "kind": "vo",
+   "note": "Grand Victorian, sign MAPLECROFT.",
+   "vo": [
+    {
+     "text": "A big house. She called it Maplecroft."
+    }
+   ]
+  },
+  {
+   "id": "c5_03",
+   "kind": "vo",
+   "note": "Name tag LIZZIE crossed out, LIZBETH.",
+   "vo": [
+    {
+     "text": "And she started going by a new name. Lizbeth."
+    }
+   ]
+  },
+  {
+   "id": "c5_04",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "It didn't help much."
+    }
+   ]
+  },
+  {
+   "id": "c5_05",
+   "kind": "vo",
+   "note": "Church pews, empty space around Lizzie.",
+   "vo": [
+    {
+     "text": "People refused to sit near her at church."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "c5_06",
+   "kind": "vo",
+   "note": "Night, Maplecroft, eggs flying.",
+   "vo": [
+    {
+     "text": "Kids rang her doorbell at night, and pelted the house with gravel and eggs."
+    }
+   ]
+  },
+  {
+   "id": "c5_07",
+   "kind": "vo",
+   "note": "Shop counter, warrant document, NOT TRIED.",
+   "vo": [
+    {
+     "text": "In 1897, she was accused of shoplifting in Providence. She was never tried."
+    }
+   ]
+  },
+  {
+   "id": "c5_08",
+   "kind": "vo",
+   "note": "Granite monument, $2,000 box.",
+   "vo": [
+    {
+     "text": "The sisters spent more than $2,000 on a tall granite monument for their father and Abby."
+    }
+   ]
+  },
+  {
+   "id": "c5_09",
+   "kind": "vo",
+   "note": "Emma leaving with a suitcase, 1905.",
+   "vo": [
+    {
+     "text": "Then, in 1905, Emma moved out."
+    }
+   ]
+  },
+  {
+   "id": "c5_10",
+   "kind": "vo",
+   "note": "Theatre stage, actress label, Emma frowning.",
+   "vo": [
+    {
+     "text": "Lizzie had grown close to an actress, Nance O'Neil. Emma didn't approve."
+    }
+   ]
+  },
+  {
+   "id": "c5_11",
+   "kind": "voiced",
+   "note": "Emma close-up, voiced.",
+   "vo": [
+    {
+     "text": "I did not go until conditions became absolutely unbearable.",
+     "who": "emma"
+    }
+   ]
+  },
+  {
+   "id": "c5_12",
+   "kind": "vo",
+   "note": "Two windows in two houses, one lit each.",
+   "vo": [
+    {
+     "text": "The sisters never saw each other again."
+    }
+   ]
+  },
+  {
+   "id": "c5_13",
+   "kind": "vo",
+   "note": "Maplecroft at dusk, calendar JUNE 1 1927.",
+   "vo": [
+    {
+     "text": "Lizzie died on June 1, 1927."
+    }
+   ]
+  },
+  {
+   "id": "c5_14",
+   "kind": "vo",
+   "note": "9 DAYS box, a second candle going out.",
+   "vo": [
+    {
+     "text": "Emma died nine days later."
+    }
+   ]
+  },
+  {
+   "id": "c5_15",
+   "kind": "vo",
+   "note": "Cemetery, small stone, empty grass.",
+   "vo": [
+    {
+     "text": "Lizzie was buried in the family plot. No one was invited to her burial."
+    }
+   ]
+  },
+  {
+   "id": "c5_16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "No one else was ever charged."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch6",
+   "kind": "title",
+   "note": "Epilogue: The Guest Room",
+   "min": 2.0
+  },
+  {
+   "id": "e01",
+   "kind": "vo",
+   "note": "Chalkboard, question mark.",
+   "vo": [
+    {
+     "text": "So who wrote that rhyme? Nobody knows."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "e02",
+   "kind": "vo",
+   "note": "Old newspaper corner, 1894 box.",
+   "vo": [
+    {
+     "text": "Its earliest known printings were newspaper filler in 1894, less than a year after the verdict."
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "kind": "vo",
+   "note": "Chalkboard: AXE struck to HATCHET, MOTHER to STEPMOTHER.",
+   "vo": [
+    {
+     "text": "And it gets a lot wrong. It was a hatchet, not an axe. Abby was her stepmother."
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "kind": "vo",
+   "note": "NOT GUILTY stamp on the chalkboard.",
+   "vo": [
+    {
+     "text": "And the rhyme skips the part where the jury said not guilty."
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "kind": "vo",
+   "note": "The green house, sign B&B and MUSEUM, 1996.",
+   "vo": [
+    {
+     "text": "The house on Second Street? Since 1996, it's been a museum and a bed and breakfast."
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "kind": "vo",
+   "note": "SOLD sign, 2021 box.",
+   "vo": [
+    {
+     "text": "In 2021, a ghost tour company bought it."
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "kind": "vo",
+   "note": "Night hallway, lamp flicker, door swings, ghost giggle marks.",
+   "vo": [
+    {
+     "text": "Guests have reported flickering lights, doors opening on their own, and children giggling in empty rooms."
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "kind": "vo",
+   "note": "Guide with a lantern, turning around.",
+   "vo": [
+    {
+     "text": "One guide says she has felt a tug on her shirt, and heard whispers."
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "kind": "vo",
+   "note": "Hallway, pale figure in a nightgown, label OWNER?",
+   "vo": [
+    {
+     "text": "The owner says an employee once thought they saw him walking through a room in a white nightgown."
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "kind": "voiced",
+   "note": "Owner close-up, deadpan, voiced.",
+   "vo": [
+    {
+     "text": "I don't own a white nightgown.",
+     "who": "owner"
+    }
+   ]
+  },
+  {
+   "id": "e11",
+   "kind": "vo",
+   "note": "Guest room door, booking card FULLY BOOKED.",
+   "vo": [
+    {
+     "text": "And the guest room where Abby was found? A guide told a reporter it's probably the most requested room at night."
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "kind": "silent",
+   "note": "Flashback montage: the rhyme, the barn, the stove, the courtroom, Maplecroft.",
+   "min": 4.0
+  },
+  {
+   "id": "e13",
+   "kind": "vo",
+   "note": "Lizzie in black, chalkboard and gavel either side.",
+   "vo": [
+    {
+     "text": "A jury said she didn't do it. A rhyme says she did. No one else was ever charged."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "e14",
+   "kind": "vo",
+   "note": "The house at night, one upstairs window lit.",
+   "vo": [
+    {
+     "text": "And people still pay to sleep in that guest room, just to hear what the house does at night."
+    }
+   ]
+  },
+  {
+   "id": "e15",
+   "kind": "mascot",
+   "note": "Host mascot CTA, thumbnail.",
+   "vo": [
+    {
+     "text": "If you like your mysteries with a court date, watch our Greenbrier Ghost video next. And subscribe."
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "end",
+   "kind": "silent",
+   "note": "End card: Subscribe.",
+   "min": 12.0
+  }
+ ],
+ "speed": 0.93
+}

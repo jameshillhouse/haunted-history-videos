@@ -1,0 +1,165 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "House at night, a chair hovering, tape recorder with a red light.",
+   "vo": [
+    {
+     "text": "Britain's most famous poltergeist has a twist. The lead investigator caught some of it being faked."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Street of terraced houses, caption.",
+   "vo": [
+    {
+     "text": "It started in Enfield, North London. 1977."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "House front, number plate 284, Peggy label.",
+   "vo": [
+    {
+     "text": "284 Green Street. The home of Peggy Hodgson and her daughters."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Bedroom, knock marks, drawers sliding.",
+   "vo": [
+    {
+     "text": "The girls said they heard knocking, and saw a chest of drawers slide across the floor."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Chair and lamp floating.",
+   "vo": [
+    {
+     "text": "Then came claims of furniture moving, and even levitations."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Newspaper stack, HAUNTED HOUSE headline.",
+   "vo": [
+    {
+     "text": "The story was all over the papers."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Two investigators with labels, tape recorder.",
+   "vo": [
+    {
+     "text": "The Society for Psychical Research sent Maurice Grosse, and the author Guy Lyon Playfair."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Notebook pages flying, HUNDREDS box.",
+   "vo": [
+    {
+     "text": "Investigators logged hundreds of incidents."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "Microphone, sound waves in a dark room.",
+   "vo": [
+    {
+     "text": "And one of the girls began speaking in a deep, gruff voice. The spirit's voice, people said."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Skeptic with arms crossed.",
+   "vo": [
+    {
+     "text": "Skeptics had another explanation."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "Tape recorder, red light, FAKED stamp.",
+   "vo": [
+    {
+     "text": "And Grosse himself caught the sisters faking some events, when they didn't know they were being recorded."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Some events. Not all, Grosse said."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Book cover THIS HOUSE IS HAUNTED, 1980 box.",
+   "vo": [
+    {
+     "text": "He still believed the rest was real. Playfair wrote a whole book about it in 1980."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "vo",
+   "note": "House by day, NO TOURS sign.",
+   "vo": [
+    {
+     "text": "Eventually, the activity faded. Today the house is a private home, and it's not open for tours."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Real poltergeist, or the world's best prank? Tell me below. And follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}

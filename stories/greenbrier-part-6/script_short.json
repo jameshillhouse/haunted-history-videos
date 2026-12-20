@@ -1,0 +1,165 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Roadside marker, ghost peeking from behind it.",
+   "vo": [
+    {
+     "text": "In West Virginia, a state road sign says a ghost helped convict a murderer."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Mountains reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Greenbrier County. 1897."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Empty farmhouse stairs, snow outside. Nothing shown.",
+   "vo": [
+    {
+     "text": "A young bride, Zona Heaster Shue, was found dead at the foot of her stairs."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Mary Jane's bedroom, ghost Zona, 4 NIGHTS box.",
+   "vo": [
+    {
+     "text": "Her mother, Mary Jane, said Zona's ghost came to her four nights in a row."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Ghost Zona pointing, Mary Jane shocked.",
+   "vo": [
+    {
+     "text": "And told her that her husband had broken her neck."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Schoolhouse at night, doctors' notebook.",
+   "vo": [
+    {
+     "text": "The body was exhumed. A second exam found the neck was broken."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Clock 1 HR 10 MIN.",
+   "vo": [
+    {
+     "text": "The jury was out an hour and ten minutes."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "GUILTY stamp.",
+   "vo": [
+    {
+     "text": "Guilty. Life in prison."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "Mary Jane on her porch, old.",
+   "vo": [
+    {
+     "text": "Mary Jane never took back her story. She died in 1916."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Road scene, marker pops up, 1991 box.",
+   "vo": [
+    {
+     "text": "Then, in 1991, the state put up a marker near the town of Smoot."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "card",
+   "note": "Black card typed with the voice.",
+   "vo": [
+    {
+     "text": "The only known case in which testimony from a ghost helped convict a murderer."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "vo",
+   "note": "Courtroom, three evidence boxes.",
+   "vo": [
+    {
+     "text": "But the ghost wasn't the only evidence."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Lawyer leaning on the witness rail, smug.",
+   "vo": [
+    {
+     "text": "And it was the defense lawyer who questioned her about the ghost, at length."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "vo",
+   "note": "Mary Jane close, determined.",
+   "vo": [
+    {
+     "text": "She never wavered."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "That's the last Greenbrier file. The full story is on the channel. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.05
+}
