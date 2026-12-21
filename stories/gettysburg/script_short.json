@@ -1,0 +1,177 @@
+{
+ "voices": {
+  "N": 16,
+  "ghost": 12
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Boulders at dusk, camera with a dead battery icon, faint ghost.",
+   "vo": [
+    {
+     "text": "At Gettysburg, people say cameras die at one pile of rocks. The story goes, a ghost hates photographers."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Fields and fences, caption.",
+   "vo": [
+    {
+     "text": "It started in Gettysburg, Pennsylvania. July 1863."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Stat card 51,000.",
+   "vo": [
+    {
+     "text": "Three days. About 51,000 men killed, wounded or missing."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Boulders, sign DEVIL'S DEN, DAY 2 box.",
+   "vo": [
+    {
+     "text": "On day two, the fighting reached a tangle of boulders called Devil's Den."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Two photographers with a big box camera on a tripod, label.",
+   "vo": [
+    {
+     "text": "Days later, Alexander Gardner's photographers arrived."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Old photo frame of the rocks and a rifle, caption plate. No body.",
+   "vo": [
+    {
+     "text": "One became famous: a rebel sharpshooter, fallen at his post."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Six frames pop in, STAGED stamp.",
+   "vo": [
+    {
+     "text": "Except it was staged. A historian showed the same body appears in six photos."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Top-down rocks, dashed arrow 40 YARDS, rifle PROP tag.",
+   "vo": [
+    {
+     "text": "It was moved about 40 yards. The rifle was likely a prop."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "Tourist with dead phone, battery icon empty then full.",
+   "vo": [
+    {
+     "text": "Now visitors say cameras and phones die at Devil's Den, then work again once they leave."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "bubble",
+   "note": "Nesbitt label, faint ghost glaring at a camera, bubble basically:",
+   "vo": [
+    {
+     "text": "One ghost tour founder says if any spirit there hates photographers, it's that soldier."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "Rocks, tourist, pale barefoot man in a floppy hat pointing.",
+   "vo": [
+    {
+     "text": "And a woman told rangers a barefoot man in a floppy hat pointed into the distance."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "voiced",
+   "note": "Ghost close, voiced line.",
+   "vo": [
+    {
+     "text": "What you're looking for is over there.",
+     "who": "ghost"
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Same rocks, empty, dust puff.",
+   "vo": [
+    {
+     "text": "Then he vanished."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "vo",
+   "note": "Ticket booth with GHOST TOURS sign, books, 1990s box.",
+   "vo": [
+    {
+     "text": "But the American Battlefield Trust says these stories only began in the 1990s, to sell tours."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "A staged photo, and a ghost with a grudge. Only one is documented."
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Phone ever die somewhere spooky? Tell me, and follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

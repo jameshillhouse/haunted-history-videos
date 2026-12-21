@@ -1,0 +1,175 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Kitchen stove glowing, dress going in, NOT GUILTY stamp.",
+   "vo": [
+    {
+     "text": "Days after the Borden murders, a neighbor watched Lizzie burn a dress. She still walked free."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "The green house on Second Street, caption.",
+   "vo": [
+    {
+     "text": "It started in Fall River, Massachusetts. August 1892."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Officers in the parlour with notebooks, Lizzie.",
+   "vo": [
+    {
+     "text": "Her father and stepmother had been killed at home. Police asked where she'd been."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "bubble",
+   "note": "Barn, Lizzie, bubble basically: Sinkers. No, pears.",
+   "vo": [
+    {
+     "text": "First: the barn, looking for fishing sinkers. Then: the barn, eating pears."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Cellar, lantern, hatchet head on a shelf, BROKEN HANDLE box.",
+   "vo": [
+    {
+     "text": "In the basement, police found a hatchet with a broken handle."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Hatchet head, question mark, NOT PROVEN.",
+   "vo": [
+    {
+     "text": "Prosecutors suggested it was broken to hide bloodstains. It was never proven."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Drugstore counter, clerk shaking head, poison bottle, bubble basically: For the moths.",
+   "vo": [
+    {
+     "text": "The day before, a druggist said, she'd tried to buy prussic acid. A poison. For moths, she said."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Officer walking Lizzie out, AUGUST 11 calendar.",
+   "vo": [
+    {
+     "text": "A week later, on August 11, she was arrested."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "Alice spotlight, label.",
+   "vo": [
+    {
+     "text": "Then her neighbor, Alice Russell, told the grand jury a new story."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Kitchen, stove fire, dress, SUNDAY box.",
+   "vo": [
+    {
+     "text": "The Sunday after the murders, Lizzie burned a dress in the kitchen stove."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "bubble",
+   "note": "Lizzie holding the dress, bubble basically: Paint. Old paint.",
+   "vo": [
+    {
+     "text": "A light blue dress. Ruined with paint, Lizzie said."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "vo",
+   "note": "INDICTED stamp on a document, DEC 1892.",
+   "vo": [
+    {
+     "text": "In December 1892, she was indicted."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Courtroom, Emma on the stand, label.",
+   "vo": [
+    {
+     "text": "At trial, her sister Emma backed her up. Just an old, paint-covered dress."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "vo",
+   "note": "NOT GUILTY slam, Lizzie in black.",
+   "vo": [
+    {
+     "text": "The weapon was never found. June 20, 1893. Not guilty."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The dress went up in smoke. So did the case."
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "The full story is on the channel. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
