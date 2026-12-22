@@ -1,0 +1,155 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "b01",
+   "kind": "vo",
+   "note": "Rectory at night, Price with magnifier, then a magnifier on him.",
+   "vo": [
+    {
+     "text": "It was called the most haunted house in England. Then someone investigated the ghost hunter."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "b02",
+   "kind": "vo",
+   "note": "Rectory reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Borley, Essex, with a red brick rectory built in the 1860s."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "b03",
+   "kind": "vo",
+   "note": "Monk and nun silhouettes running, legend.",
+   "vo": [
+    {
+     "text": "Locals told of a monk and a nun who ran off together. The story goes, it ended badly."
+    }
+   ]
+  },
+  {
+   "id": "b04",
+   "kind": "vo",
+   "note": "Garden at dusk, sisters, pale nun.",
+   "vo": [
+    {
+     "text": "In 1900, the rector's daughters said they saw a nun gliding across the garden."
+    }
+   ]
+  },
+  {
+   "id": "b05",
+   "kind": "vo",
+   "note": "Price spotlight, label.",
+   "vo": [
+    {
+     "text": "In 1929, a newspaper got involved. Then came ghost hunter Harry Price."
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "kind": "vo",
+   "note": "Wall with scrawls, Marianne label.",
+   "vo": [
+    {
+     "text": "In the 1930s, the new rector's wife, Marianne Foyster, moved in. Writing appeared on the walls."
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "kind": "vo",
+   "note": "Stat 2,000.",
+   "vo": [
+    {
+     "text": "Price claimed at least two thousand strange events."
+    }
+   ]
+  },
+  {
+   "id": "b08",
+   "kind": "vo",
+   "note": "Rectory on fire, FEB 1939.",
+   "vo": [
+    {
+     "text": "In February 1939, an oil lamp tipped over, and the rectory burned."
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "kind": "vo",
+   "note": "Book cover with the title, 1940.",
+   "vo": [
+    {
+     "text": "A year later, Price's book came out: The Most Haunted House in England."
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "kind": "vo",
+   "note": "Three researchers, report document.",
+   "vo": [
+    {
+     "text": "In 1956, three researchers from the Society for Psychical Research checked his work."
+    }
+   ]
+  },
+  {
+   "id": "b11",
+   "kind": "vo",
+   "note": "Report page, DELIBERATELY DISTORTED highlighted.",
+   "vo": [
+    {
+     "text": "They said Price gave a deliberately distorted account in his books."
+    }
+   ]
+  },
+  {
+   "id": "b12",
+   "kind": "bubble",
+   "note": "Marianne, bubble basically: Mostly the wind. And me.",
+   "vo": [
+    {
+     "text": "Marianne later blamed the wind, guests, and her own practical jokes."
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The ghost was hard to find. The ghost hunter wasn't."
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Bring your own oil lamp."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

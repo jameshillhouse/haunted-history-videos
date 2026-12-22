@@ -1,0 +1,155 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "w01",
+   "kind": "vo",
+   "note": "Whaley house at night, footsteps upstairs.",
+   "vo": [
+    {
+     "text": "A man built his dream house on the spot where another man was hanged. Then he heard footsteps."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w02",
+   "kind": "vo",
+   "note": "Old Town street, caption.",
+   "vo": [
+    {
+     "text": "It started in Old Town San Diego. 1852."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "w03",
+   "kind": "vo",
+   "note": "Jim with a rowboat, GRAND LARCENY, empty field with X.",
+   "vo": [
+    {
+     "text": "A drifter called Yankee Jim Robinson was convicted of stealing a boat. He was hanged right here."
+    }
+   ]
+  },
+  {
+   "id": "w04",
+   "kind": "vo",
+   "note": "Whaley spotlight, label, deed 1855.",
+   "vo": [
+    {
+     "text": "Three years later, Thomas Whaley bought the land. Some say he'd watched the hanging."
+    }
+   ]
+  },
+  {
+   "id": "w05",
+   "kind": "vo",
+   "note": "House building, bricks.",
+   "vo": [
+    {
+     "text": "He built a two story brick house on it."
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "kind": "bubble",
+   "note": "Family looking up, bubble basically: That's Jim.",
+   "vo": [
+    {
+     "text": "Soon the family heard heavy footsteps upstairs. Whaley blamed Yankee Jim."
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "kind": "vo",
+   "note": "Three panels: STORE, THEATER, COURTHOUSE 1869-1871.",
+   "vo": [
+    {
+     "text": "The house was also a store, a theater, and from 1869 to 1871, the county courthouse."
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "kind": "vo",
+   "note": "Bulldozer, gas pump sign.",
+   "vo": [
+    {
+     "text": "By 1956, it was set to be torn down for a gas station."
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "kind": "vo",
+   "note": "Crowd with signs, MUSEUM 1960.",
+   "vo": [
+    {
+     "text": "People fought back. The county bought it, and in 1960 it opened as a museum."
+    }
+   ]
+  },
+  {
+   "id": "w10",
+   "kind": "vo",
+   "note": "Host-type man, label, pale lady.",
+   "vo": [
+    {
+     "text": "In 1964, TV host Regis Philbin said he saw a ghostly woman there."
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "kind": "vo",
+   "note": "Certificate with a seal.",
+   "vo": [
+    {
+     "text": "Today, people call it America's most haunted house. Some say it's even officially certified."
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "kind": "vo",
+   "note": "URBAN LEGEND stamp on the certificate.",
+   "vo": [
+    {
+     "text": "One travel guide calls that part an urban legend."
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "No certificate. Still the footsteps."
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Mind the stairs."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

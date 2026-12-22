@@ -1,0 +1,167 @@
+{
+ "voices": {
+  "N": 16,
+  "lizzie": 3
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "t01",
+   "kind": "vo",
+   "note": "Jury box, evidence sliding away.",
+   "vo": [
+    {
+     "text": "Twelve men decided Lizzie Borden's fate. But some of the strongest evidence never reached them."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "t02",
+   "kind": "vo",
+   "note": "Courthouse, crowd, caption.",
+   "vo": [
+    {
+     "text": "It started in New Bedford, Massachusetts. June 5, 1893."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "t03",
+   "kind": "vo",
+   "note": "Lizzie in black in court.",
+   "vo": [
+    {
+     "text": "Lizzie was on trial for the murders of her father and stepmother."
+    }
+   ]
+  },
+  {
+   "id": "t04",
+   "kind": "vo",
+   "note": "Jury box, 12 MEN, NO ONE FROM FALL RIVER.",
+   "vo": [
+    {
+     "text": "The jury: twelve men. Nobody from Fall River."
+    }
+   ]
+  },
+  {
+   "id": "t05",
+   "kind": "vo",
+   "note": "Governor at the defense table, label.",
+   "vo": [
+    {
+     "text": "Her lawyer? A former governor of Massachusetts."
+    }
+   ]
+  },
+  {
+   "id": "t06",
+   "kind": "vo",
+   "note": "Transcript, RULED OUT stamp.",
+   "vo": [
+    {
+     "text": "First to go: her muddled inquest testimony. She'd had no lawyer there. Ruled out."
+    }
+   ]
+  },
+  {
+   "id": "t07",
+   "kind": "vo",
+   "note": "Poison bottle, RULED OUT stamp.",
+   "vo": [
+    {
+     "text": "Then the druggist who said she tried to buy poison. Ruled out too."
+    }
+   ]
+  },
+  {
+   "id": "t08",
+   "kind": "vo",
+   "note": "Table with tools, 4, NO BLOODSTAINS.",
+   "vo": [
+    {
+     "text": "Police had brought in four axes and hatchets from the house. None had bloodstains."
+    }
+   ]
+  },
+  {
+   "id": "t09",
+   "kind": "vo",
+   "note": "Empty witness chair.",
+   "vo": [
+    {
+     "text": "Lizzie never took the stand. She said just one thing to the jury."
+    }
+   ]
+  },
+  {
+   "id": "t10",
+   "kind": "voiced",
+   "note": "Lizzie close, voiced (her real words).",
+   "vo": [
+    {
+     "text": "I am innocent. I leave it to my counsel to speak for me.",
+     "who": "lizzie"
+    }
+   ]
+  },
+  {
+   "id": "t11",
+   "kind": "vo",
+   "note": "Judge, bubble basically: Presumed innocent!",
+   "vo": [
+    {
+     "text": "The judge's instructions leaned so hard on innocence, critics said he sounded like another defense lawyer."
+    }
+   ]
+  },
+  {
+   "id": "t12",
+   "kind": "vo",
+   "note": "Jury room door, clock, UNDER 2 HOURS.",
+   "vo": [
+    {
+     "text": "The jury was out for less than two hours."
+    }
+   ]
+  },
+  {
+   "id": "t13",
+   "kind": "vo",
+   "note": "NOT GUILTY slam.",
+   "vo": [
+    {
+     "text": "June 20, 1893. Not guilty."
+    }
+   ]
+  },
+  {
+   "id": "t14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The evidence left the room before the jury did."
+    }
+   ]
+  },
+  {
+   "id": "t15",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "The full story is on the channel. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
