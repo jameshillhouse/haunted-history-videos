@@ -1,0 +1,168 @@
+{
+ "voices": {
+  "N": 16,
+  "guest": 9
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "q01",
+   "kind": "vo",
+   "note": "Liner at night, ghostly figures on deck.",
+   "vo": [
+    {
+     "text": "This ship set a passenger record. Yet its most famous guests may never have been aboard."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "q02",
+   "kind": "vo",
+   "note": "Dock, liner, caption.",
+   "vo": [
+    {
+     "text": "It started in Southampton, England. May 27, 1936. Her first voyage."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "q03",
+   "kind": "vo",
+   "note": "Gray liner, GREY GHOST sign.",
+   "vo": [
+    {
+     "text": "In World War Two she was painted gray to carry troops. The Grey Ghost."
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "kind": "vo",
+   "note": "Number card over packed deck.",
+   "vo": [
+    {
+     "text": "In 1943, she carried 16,683 people on one voyage."
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "kind": "vo",
+   "note": "Liner at palm dock, price box.",
+   "vo": [
+    {
+     "text": "After 1,001 crossings, she sailed to Long Beach in 1967. Price: $3.45 million."
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "kind": "vo",
+   "note": "Hotel sign, guests whispering.",
+   "vo": [
+    {
+     "text": "In the 1970s, she became a hotel. Then guests started talking."
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "kind": "vo",
+   "note": "Empty pool, pale swimmers.",
+   "vo": [
+    {
+     "text": "They say women in 1930s swimsuits drift by the old, drained pool."
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "kind": "voiced",
+   "note": "Guest close, footprints. Invented comic line.",
+   "vo": [
+    {
+     "text": "Why are there wet footprints? There's no water!",
+     "who": "guest"
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "kind": "vo",
+   "note": "Small pale shape, RECORDS: NO DROWNING.",
+   "vo": [
+    {
+     "text": "The story goes a girl the tours call Jackie plays there. Cunard's records show no drowning."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "kind": "vo",
+   "note": "Door 13, 1966, dim engine room.",
+   "vo": [
+    {
+     "text": "In 1966, a young crewman died in an accident at watertight Door 13."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "kind": "vo",
+   "note": "Faint man in overalls.",
+   "vo": [
+    {
+     "text": "Guests say a man in blue overalls appears there."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "kind": "vo",
+   "note": "SOLD stamp, then ghost tour signs.",
+   "vo": [
+    {
+     "text": "The twist? The ghost stories mostly took off after Cunard sold the ship."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "q13",
+   "kind": "vo",
+   "note": "Tour signs, MORE THAN HALF box.",
+   "vo": [
+    {
+     "text": "Now more than half the tours on board are haunted."
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The Grey Ghost earned its name twice."
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Bring a towel."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

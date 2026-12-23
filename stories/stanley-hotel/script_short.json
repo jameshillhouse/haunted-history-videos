@@ -1,0 +1,178 @@
+{
+ "voices": {
+  "N": 16,
+  "king": 13
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Grand white hotel at night, one lit window.",
+   "vo": [
+    {
+     "text": "America's most famous haunted hotel got that way on a night it was almost empty."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Mountains, caption.",
+   "vo": [
+    {
+     "text": "It started in Estes Park, Colorado. 1903."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Stanley in a steam car, label, mountains.",
+   "vo": [
+    {
+     "text": "Steam car maker F.O. Stanley came here for his health.",
+     "say": "Steam car maker F. O. Stanley came here for his health."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Hotel rises, 1909 box.",
+   "vo": [
+    {
+     "text": "In 1909, he opened a grand hotel."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Door 217, lantern, puff of smoke, maid label, SURVIVED box.",
+   "vo": [
+    {
+     "text": "The story goes, in 1911, a maid was hurt in a gas explosion in room 217. She survived."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "bubble",
+   "note": "Suitcase packing itself, bubble basically: Check out.",
+   "vo": [
+    {
+     "text": "Guests say she packs the bags of guests she dislikes."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Piano alone, notes floating.",
+   "vo": [
+    {
+     "text": "Flora Stanley's piano, some say, still plays itself."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Couple at the front desk, label Stephen King, calendar SEPT 1974.",
+   "vo": [
+    {
+     "text": "In late September 1974, a young writer checked in with his wife."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "voiced",
+   "note": "King close-up, empty lobby, voiced (his real words).",
+   "vo": [
+    {
+     "text": "We were the only guests.",
+     "who": "king"
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Key 217, CLOSING FOR WINTER sign.",
+   "vo": [
+    {
+     "text": "The hotel closed for winter the next day. They had room 217."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "Thought cloud: hose snaking down a corridor.",
+   "vo": [
+    {
+     "text": "That night, he dreamed of his little son, chased down the halls by a fire hose."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "vo",
+   "note": "Typewriter, book with 1977.",
+   "vo": [
+    {
+     "text": "By morning, he had the bones of a book. It came out in 1977."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Film reel struck through, NOT FILMED HERE, King grumpy.",
+   "vo": [
+    {
+     "text": "The famous 1980 movie? Not filmed here. King loathed it."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "vo",
+   "note": "Door 217 with plaque, line of guests, $$$.",
+   "vo": [
+    {
+     "text": "Today, 217 is the Stephen King Suite, and guests pay extra for it."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "That night, they were the only guests."
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Skip 217."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

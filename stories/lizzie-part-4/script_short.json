@@ -1,0 +1,180 @@
+{
+ "voices": {
+  "N": 16,
+  "emma": 9
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "l01",
+   "kind": "vo",
+   "note": "Lizzie leaving court, NOT GUILTY, then her name tag flickers.",
+   "vo": [
+    {
+     "text": "Lizzie Borden was found not guilty. Then she tried to become someone else."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "l02",
+   "kind": "vo",
+   "note": "Hill street, Maplecroft, caption.",
+   "vo": [
+    {
+     "text": "It started in Fall River, in 1893."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "l03",
+   "kind": "vo",
+   "note": "Maplecroft, 14 ROOMS box, steps with MAPLECROFT.",
+   "vo": [
+    {
+     "text": "She and Emma bought a 14-room house, with a name etched into the front steps. Maplecroft."
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "kind": "vo",
+   "note": "LIZZIE struck out, LIZBETH.",
+   "vo": [
+    {
+     "text": "She even started calling herself Lizbeth."
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "kind": "vo",
+   "note": "Church, Lizzie alone, empty pews.",
+   "vo": [
+    {
+     "text": "It didn't help. At church, she sat alone, surrounded by empty pews."
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "kind": "vo",
+   "note": "Night, Maplecroft, eggs flying.",
+   "vo": [
+    {
+     "text": "Kids rang her doorbell at night, and pelted it with gravel and eggs."
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "kind": "vo",
+   "note": "Monument, MORE THAN $2,000.",
+   "vo": [
+    {
+     "text": "The sisters spent more than $2,000 on a monument for their father and stepmother."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "l09",
+   "kind": "vo",
+   "note": "Stage, actress label, party, Emma frowning.",
+   "vo": [
+    {
+     "text": "Then Lizzie grew close to an actress, Nance O'Neil."
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "kind": "vo",
+   "note": "Emma walking off with a suitcase, 1905.",
+   "vo": [
+    {
+     "text": "In 1905, Emma moved out."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "l11",
+   "kind": "voiced",
+   "note": "Emma close-up, voiced (her real words).",
+   "vo": [
+    {
+     "text": "I did not go until conditions became absolutely unbearable.",
+     "who": "emma"
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "kind": "vo",
+   "note": "Two houses at night, a line between.",
+   "vo": [
+    {
+     "text": "The sisters never saw each other again."
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "kind": "vo",
+   "note": "Calendar JUNE 1927, 9 DAYS LATER, candles.",
+   "vo": [
+    {
+     "text": "Lizzie died on June 1, 1927. Emma died nine days later."
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "kind": "vo",
+   "note": "Will document, $30,000, dog and cat.",
+   "vo": [
+    {
+     "text": "Her will left Emma nothing. About $30,000 went to the Animal Rescue League."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "l15",
+   "kind": "vo",
+   "note": "Lizzie with a dog and cat, the will line.",
+   "vo": [
+    {
+     "text": "She'd been fond of animals, she wrote, and their need is great."
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Nobody would sit with Lizbeth. So she remembered the animals."
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "The full story is on the channel. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
