@@ -1,0 +1,191 @@
+{
+ "voices": {
+  "N": 16,
+  "asker": 13
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "q01",
+   "kind": "vo",
+   "note": "Dark room, knocking, KENT? then a courtroom gavel.",
+   "vo": [
+    {
+     "text": "In 1762, a London ghost accused a man of murder. Then its makers went on trial."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "q02",
+   "kind": "vo",
+   "note": "Old London lane reveal, caption.",
+   "vo": [
+    {
+     "text": "It started on a narrow street called Cock Lane."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "q03",
+   "kind": "vo",
+   "note": "Parsons and Kent, coins, 12 GUINEAS, label.",
+   "vo": [
+    {
+     "text": "Richard Parsons, a parish clerk, borrowed 12 guineas from his lodger, William Kent. He fell behind, and Kent sued."
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "kind": "vo",
+   "note": "Portrait of Fanny, candle.",
+   "vo": [
+    {
+     "text": "Kent's partner, Fanny, had died of smallpox."
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "kind": "vo",
+   "note": "Bedroom at night, small figure in bed, KNOCK, ABOUT 11.",
+   "vo": [
+    {
+     "text": "Then knocks and scratches started around his daughter Elizabeth, about 11 years old."
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "kind": "vo",
+   "note": "1 = YES, 2 = NO.",
+   "vo": [
+    {
+     "text": "One knock meant yes. Two meant no."
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "kind": "voiced",
+   "note": "Questioner by the bed, voiced; two knocks.",
+   "vo": [
+    {
+     "text": "Did you die naturally?",
+     "who": "asker"
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "kind": "voiced",
+   "note": "Questioner, one knock.",
+   "vo": [
+    {
+     "text": "By poison?",
+     "who": "asker"
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "kind": "vo",
+   "note": "Ghost Fanny, ARSENIC?, Kent shocked.",
+   "vo": [
+    {
+     "text": "The ghost, people said, was Fanny, and Kent had poisoned her with arsenic."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "q10",
+   "kind": "vo",
+   "note": "Crowd, ticket box, Walpole label.",
+   "vo": [
+    {
+     "text": "Crowds jammed the lane, and Parsons charged admission. Horace Walpole came, with the Duke of York."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "kind": "vo",
+   "note": "Vault, lantern, Johnson label.",
+   "vo": [
+    {
+     "text": "A committee with Samuel Johnson went down to Fanny's coffin, where the ghost had promised to knock."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Johnson wrote: nothing more than silence ensued."
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "kind": "vo",
+   "note": "Board under the blanket, 6 x 4 INCHES.",
+   "vo": [
+    {
+     "text": "Then Elizabeth's maids saw her hide a small piece of wood, about six inches by four."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "q14",
+   "kind": "vo",
+   "note": "Courtroom, GUILTY, 15 MINUTES.",
+   "vo": [
+    {
+     "text": "That July, Parsons, his wife and three others were convicted of conspiracy. The jury took 15 minutes."
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "kind": "vo",
+   "note": "Pillory, 2 YEARS.",
+   "vo": [
+    {
+     "text": "Parsons got two years in prison, and three turns in the pillory."
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "kind": "vo",
+   "note": "Friendly crowd with a hat of coins.",
+   "vo": [
+    {
+     "text": "But the crowd didn't pelt him. They collected money for him."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "q17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Knock once for more. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

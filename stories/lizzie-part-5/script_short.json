@@ -1,0 +1,163 @@
+{
+ "voices": {
+  "N": 16,
+  "zaal": 12,
+  "guest": 3
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "z01",
+   "kind": "vo",
+   "note": "Guest room, BOOKED card, $300.",
+   "vo": [
+    {
+     "text": "Abby Borden was killed in this guest room in 1892. Today, you can book it for $300 a night."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "z02",
+   "kind": "vo",
+   "note": "Second Street reveal, caption.",
+   "vo": [
+    {
+     "text": "It started as the Borden family home, on Second Street in Fall River."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "z03",
+   "kind": "vo",
+   "note": "House with B&B \u00b7 MUSEUM sign, guests arrive.",
+   "vo": [
+    {
+     "text": "Now it's a museum, and a bed and breakfast."
+    }
+   ]
+  },
+  {
+   "id": "z04",
+   "kind": "vo",
+   "note": "SOLD sign, 2021, $2 MILLION.",
+   "vo": [
+    {
+     "text": "In 2021, it sold for about $2 million, to the owner of a ghost tour company."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "z05",
+   "kind": "vo",
+   "note": "Owner alone at night, footsteps, label.",
+   "vo": [
+    {
+     "text": "His name is Lance Zaal. He spent a night alone in the house, and says he heard footsteps and a man's voice."
+    }
+   ]
+  },
+  {
+   "id": "z06",
+   "kind": "voiced",
+   "note": "Owner close-up, voiced (his real words).",
+   "vo": [
+    {
+     "text": "I did sense a presence in the house, but not in the barn.",
+     "who": "zaal"
+    }
+   ]
+  },
+  {
+   "id": "z07",
+   "kind": "vo",
+   "note": "Upstairs, lights flicker, door swings, hee hee.",
+   "vo": [
+    {
+     "text": "Guests have reported flickering lights, doors that open on their own, and children giggling in empty rooms."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "z08",
+   "kind": "vo",
+   "note": "Door plaques, bed, toes under a blanket.",
+   "vo": [
+    {
+     "text": "Two rooms upstairs are named for Lizzie's lawyer and her prosecutor. A guide says ghosts tug guests' toes in the prosecutor's room."
+    }
+   ]
+  },
+  {
+   "id": "z09",
+   "kind": "voiced",
+   "note": "Guest in bed, arms crossed (her real words).",
+   "vo": [
+    {
+     "text": "They'd better!",
+     "who": "guest"
+    }
+   ]
+  },
+  {
+   "id": "z10",
+   "kind": "vo",
+   "note": "Rules sign.",
+   "vo": [
+    {
+     "text": "The house rules? No outside alcohol. And no Ouija boards."
+    }
+   ]
+  },
+  {
+   "id": "z11",
+   "kind": "vo",
+   "note": "Ghost hunt, glowing balls, cat.",
+   "vo": [
+    {
+     "text": "The nightly ghost hunt is $40. A reporter on one thought the light-up ghost gadgets looked a lot like cat toys."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "z12",
+   "kind": "vo",
+   "note": "Skeptic with a magnifier, quote.",
+   "vo": [
+    {
+     "text": "Skeptic Joe Nickell says the claims rest on unverifiable personal feelings."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "z13",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The jury said not guilty. The house still sells the mystery."
+    }
+   ]
+  },
+  {
+   "id": "z14",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "The full story is on the channel. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

@@ -1,0 +1,182 @@
+{
+ "voices": {
+  "N": 16,
+  "guest": 10
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "k01",
+   "kind": "vo",
+   "note": "Hotel del at dusk, woman with a suitcase, 1892.",
+   "vo": [
+    {
+     "text": "In 1892, a woman checked into this hotel alone. Some say she never left."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "k02",
+   "kind": "vo",
+   "note": "Beach resort reveal, caption.",
+   "vo": [
+    {
+     "text": "It started at the Hotel del Coronado, near San Diego, on Thanksgiving."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "k03",
+   "kind": "vo",
+   "note": "Front desk, register, ROOM 302.",
+   "vo": [
+    {
+     "text": "She signed in as Lottie A. Bernard, of Detroit, and took Room 302.",
+     "say": "She signed in as Lottie A. Bernard, of Detroit, and took Room three oh two."
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "kind": "vo",
+   "note": "Lobby, she waits by the window, clock.",
+   "vo": [
+    {
+     "text": "The story goes, she was waiting for a man who never came."
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "kind": "vo",
+   "note": "Empty staircase at dawn, 5 DAYS. Nothing shown.",
+   "vo": [
+    {
+     "text": "Five days later, she was found dead on an outside staircase down to the beach."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "k06",
+   "kind": "vo",
+   "note": "Newspaper: THE BEAUTIFUL STRANGER.",
+   "vo": [
+    {
+     "text": "Nobody knew who she was. So she became the Beautiful Stranger."
+    }
+   ]
+  },
+  {
+   "id": "k07",
+   "kind": "vo",
+   "note": "Spotlight, Kate Morgan label, IOWA.",
+   "vo": [
+    {
+     "text": "She was finally identified as Kate Morgan, a married woman born in Iowa."
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "kind": "vo",
+   "note": "Document VERDICT vs lawyer, 1980s.",
+   "vo": [
+    {
+     "text": "The official verdict: she took her own life. But in the 1980s, a lawyer named Alan May argued it may have been murder."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "k09",
+   "kind": "vo",
+   "note": "302 struck out, 3327 on a door.",
+   "vo": [
+    {
+     "text": "Her old room is now Room 3327.",
+     "say": "Her old room is now Room thirty-three twenty-seven."
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "kind": "vo",
+   "note": "Dark hotel room, lights flicker, TV on, breeze.",
+   "vo": [
+    {
+     "text": "Guests say the lights flicker, the TV turns itself on, and cold breezes come from nowhere."
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "kind": "vo",
+   "note": "Ceiling, faint KM.",
+   "vo": [
+    {
+     "text": "Some say her initials keep showing up on the ceiling."
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "kind": "vo",
+   "note": "Night beach, faint woman in black.",
+   "vo": [
+    {
+     "text": "And on the beach, people report a woman in black."
+    }
+   ]
+  },
+  {
+   "id": "k13",
+   "kind": "vo",
+   "note": "Writer in bed, bored, 2021.",
+   "vo": [
+    {
+     "text": "In 2021, a writer spent a night in 3327. Nothing happened.",
+     "say": "In twenty twenty-one, a writer spent a night in thirty-three twenty-seven. Nothing happened."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "k14",
+   "kind": "vo",
+   "note": "Fan spinning, writer at the door, shocked.",
+   "vo": [
+    {
+     "text": "Then, as he was leaving, the ceiling fan started spinning on its own."
+    }
+   ]
+  },
+  {
+   "id": "k15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "She checked in for a few days. She's been booked ever since."
+    }
+   ]
+  },
+  {
+   "id": "k16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
