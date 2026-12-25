@@ -1,0 +1,195 @@
+{
+ "voices": {
+  "N": 16,
+  "monk": 12
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "k01",
+   "kind": "vo",
+   "note": "Doll in a glass case, hair grows down, ? card.",
+   "vo": [
+    {
+     "text": "This doll came with a short bob haircut. Today, people say, her hair hangs past her waist."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "k02",
+   "kind": "vo",
+   "note": "Old Sapporo shopping street, caption.",
+   "vo": [
+    {
+     "text": "It started in Sapporo, Japan, around 1918.",
+     "say": "It started in Sapporo, Japan, around nineteen eighteen."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "k03",
+   "kind": "vo",
+   "note": "Brother with the doll, labels.",
+   "vo": [
+    {
+     "text": "A teenager named Eikichi Suzuki bought the doll on a shopping street, for his little sister, Kikuko.",
+     "say": "A teenager named Eikichi Suzuki bought the doll on a shopping street, for his little sister, Kikuko."
+    }
+   ]
+  },
+  {
+   "id": "k04",
+   "kind": "vo",
+   "note": "Doll alone on a shelf, flower, candle.",
+   "vo": [
+    {
+     "text": "Not long after, Kikuko fell ill and died.",
+     "say": "Not long after, Kikuko fell ill and died."
+    }
+   ]
+  },
+  {
+   "id": "k05",
+   "kind": "vo",
+   "note": "Doll on the family shelf, name tag OKIKU.",
+   "vo": [
+    {
+     "text": "The family kept the doll. It came to be called Okiku.",
+     "say": "The family kept the doll. It came to be called Okiku."
+    }
+   ]
+  },
+  {
+   "id": "k06",
+   "kind": "vo",
+   "note": "Close on the doll, hair creeping down.",
+   "vo": [
+    {
+     "text": "And then, the story goes, its hair began to grow."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "k07",
+   "kind": "vo",
+   "note": "Snowy temple in Hokkaido, 1938.",
+   "vo": [
+    {
+     "text": "In 1938, the family moved away, and left the doll with Kikuko's ashes at Mannenji temple.",
+     "say": "In nineteen thirty eight, the family moved away, and left the doll with Kikuko's ashes at Mannenji temple."
+    }
+   ]
+  },
+  {
+   "id": "k08",
+   "kind": "vo",
+   "note": "Before: bob cut, ruler line.",
+   "vo": [
+    {
+     "text": "Her hair had been cut straight, just below the ears."
+    }
+   ]
+  },
+  {
+   "id": "k09",
+   "kind": "vo",
+   "note": "After: long hair, WAIST arrow.",
+   "vo": [
+    {
+     "text": "Now, visitors say, it reaches past her waist."
+    }
+   ]
+  },
+  {
+   "id": "k10",
+   "kind": "vo",
+   "note": "Monk with scissors, snip.",
+   "vo": [
+    {
+     "text": "The monks trim it, the story goes. It grows back."
+    }
+   ]
+  },
+  {
+   "id": "k11",
+   "kind": "voiced",
+   "note": "Monk close-up, voiced, comic.",
+   "vo": [
+    {
+     "text": "Again? I just did this.",
+     "who": "monk"
+    }
+   ]
+  },
+  {
+   "id": "k12",
+   "kind": "vo",
+   "note": "Diagram: folded hair, glue dot.",
+   "vo": [
+    {
+     "text": "Skeptics say old dolls often had long hair folded in half and glued at the fold."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "k13",
+   "kind": "vo",
+   "note": "Strand slipping down, arrow.",
+   "vo": [
+    {
+     "text": "As the glue fails, strands slip loose, and the hair looks longer."
+    }
+   ]
+  },
+  {
+   "id": "k14",
+   "kind": "vo",
+   "note": "3-4x LONGER card.",
+   "vo": [
+    {
+     "text": "Believers say that can't explain hair three or four times longer."
+    }
+   ]
+  },
+  {
+   "id": "k15",
+   "kind": "vo",
+   "note": "Visitor with phone, NO PHOTOS sign.",
+   "vo": [
+    {
+     "text": "You can still visit Okiku at Mannenji. Just don't take her picture. Photos aren't allowed.",
+     "say": "You can still visit Okiku at Mannenji. Just don't take her picture. Photos aren't allowed."
+    }
+   ]
+  },
+  {
+   "id": "k16",
+   "kind": "vo",
+   "note": "Doll with tiny bangs, scissors.",
+   "vo": [
+    {
+     "text": "A souvenir from a shopping street, still getting haircuts a century later."
+    }
+   ]
+  },
+  {
+   "id": "k17",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. And maybe book a trim."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

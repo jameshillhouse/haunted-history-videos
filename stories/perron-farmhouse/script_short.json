@@ -1,0 +1,187 @@
+{
+ "voices": {
+  "N": 16,
+  "roger": 11,
+  "carolyn": 3
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "p01",
+   "kind": "vo",
+   "note": "Farmhouse at night, film reel, ? over a gravestone.",
+   "vo": [
+    {
+     "text": "This farmhouse inspired a hit horror movie. The woman blamed for it may have done nothing wrong."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p02",
+   "kind": "vo",
+   "note": "Farmhouse reveal, caption, 1736.",
+   "vo": [
+    {
+     "text": "It started in Harrisville, Rhode Island, in a farmhouse built around 1736.",
+     "say": "It started in Harrisville, Rhode Island, in a farmhouse built around seventeen thirty six."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Family in front of the house, labels, 5 DAUGHTERS.",
+   "vo": [
+    {
+     "text": "In the 1970s, Roger and Carolyn Perron lived here with five daughters, for about ten years.",
+     "say": "In the nineteen seventies, Roger and Carolyn Perron lived here with five daughters, for about ten years."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "kind": "vo",
+   "note": "Kitchen, broom sliding, dirt piles.",
+   "vo": [
+    {
+     "text": "The family said a broom moved on its own, and dirt piled up on clean floors."
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "kind": "vo",
+   "note": "Bedroom at night, bed tilting, stink lines.",
+   "vo": [
+    {
+     "text": "They said beds lifted at night, with a smell like rotting flesh."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p06",
+   "kind": "vo",
+   "note": "Table, candles, Warrens labels.",
+   "vo": [
+    {
+     "text": "Ghost hunters Ed and Lorraine Warren came, and held a seance."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "kind": "vo",
+   "note": "Clock spinning, Roger arms crossed.",
+   "vo": [
+    {
+     "text": "Roger later said it lasted several hours."
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "kind": "voiced",
+   "note": "Roger close-up, voiced.",
+   "vo": [
+    {
+     "text": "And then I threw them out.",
+     "who": "roger"
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "kind": "vo",
+   "note": "Shadowy witch silhouette, BATHSHEBA? tag.",
+   "vo": [
+    {
+     "text": "The Warrens said the spirit was Bathsheba Sherman, a supposed witch."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "kind": "vo",
+   "note": "Plain woman in bonnet, 1885 box.",
+   "vo": [
+    {
+     "text": "But records show she was an ordinary local woman, who died in 1885.",
+     "say": "But records show she was an ordinary local woman, who died in eighteen eighty five."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "p11",
+   "kind": "vo",
+   "note": "Cemetery, cracked headstone.",
+   "vo": [
+    {
+     "text": "Local historians found no evidence she was a witch. Since the movie, vandals have damaged her headstone."
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "kind": "vo",
+   "note": "SOLD sign, $440,000 box.",
+   "vo": [
+    {
+     "text": "In 2019, paranormal investigators bought it for just under $440,000.",
+     "say": "In twenty nineteen, paranormal investigators bought it for just under four hundred forty thousand dollars."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p13",
+   "kind": "vo",
+   "note": "Tour group with flashlights, shadow in a doorway.",
+   "vo": [
+    {
+     "text": "They ran tours and overnight stays, and said they saw shadow figures."
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "kind": "vo",
+   "note": "Price box $1.5 MILLION.",
+   "vo": [
+    {
+     "text": "In 2022, it sold again, for over $1.5 million.",
+     "say": "In twenty twenty two, it sold again, for over one point five million dollars."
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "kind": "voiced",
+   "note": "Carolyn close-up, house behind, voiced.",
+   "vo": [
+    {
+     "text": "We left the farm, but the farm never left us.",
+     "who": "carolyn"
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Mind the broom."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

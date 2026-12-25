@@ -1,0 +1,199 @@
+{
+ "voices": {
+  "N": 16,
+  "maggie": 9,
+  "maggie_old": 3
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "f01",
+   "kind": "vo",
+   "note": "Spirit table, raps, 40 YEARS, toe.",
+   "vo": [
+    {
+     "text": "Two sisters started a way to talk to the dead. Forty years later, one of them showed how she faked it."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "f02",
+   "kind": "vo",
+   "note": "Small farmhouse at night, caption.",
+   "vo": [
+    {
+     "text": "It started in Hydesville, New York, in March 1848.",
+     "say": "It started in Hydesville, New York, in March eighteen forty eight."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "f03",
+   "kind": "vo",
+   "note": "Two girls, labels, 14 and 11.",
+   "vo": [
+    {
+     "text": "Maggie Fox was 14. Her sister Kate was about 11.",
+     "say": "Maggie Fox was fourteen. Her sister Kate was about eleven."
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "kind": "vo",
+   "note": "Bedroom, RAP RAP, snap.",
+   "vo": [
+    {
+     "text": "At night the house filled with raps. Kate snapped her fingers, and the raps snapped back."
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "kind": "voiced",
+   "note": "Maggie in bed, voiced.",
+   "vo": [
+    {
+     "text": "Do as I do.",
+     "who": "maggie"
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "kind": "vo",
+   "note": "1 RAP = YES, alphabet.",
+   "vo": [
+    {
+     "text": "Soon there was a code. Raps for yes and no, and for letters."
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "kind": "vo",
+   "note": "Ghost peddler with pack, cellar, NO RECORD stamp.",
+   "vo": [
+    {
+     "text": "The spirit said it was a peddler, murdered and buried in the cellar. No such missing man was ever identified."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "f08",
+   "kind": "vo",
+   "note": "Leah with ticket roll, bubble basically: tickets.",
+   "vo": [
+    {
+     "text": "Their older sister Leah saw a business."
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "kind": "vo",
+   "note": "Hall, crowd, 400 box.",
+   "vo": [
+    {
+     "text": "In November 1849, nearly 400 people paid to hear them in Rochester.",
+     "say": "In November eighteen forty nine, nearly four hundred people paid to hear them in Rochester."
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "kind": "vo",
+   "note": "Committee men, magnifying glass, NO TRICK FOUND.",
+   "vo": [
+    {
+     "text": "Committees searched the girls, and found no trick."
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "kind": "vo",
+   "note": "Seance circles everywhere, 8 MILLION.",
+   "vo": [
+    {
+     "text": "Spiritualism took off. By the 1880s, one estimate counted 8 million believers.",
+     "say": "Spiritualism took off. By the eighteen eighties, one estimate counted eight million believers."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "f12",
+   "kind": "vo",
+   "note": "Theatre stage, adult Maggie, 2,000.",
+   "vo": [
+    {
+     "text": "Then, in October 1888, Maggie walked onstage in New York, in front of 2,000 people.",
+     "say": "Then, in October eighteen eighty eight, Maggie walked onstage in New York, in front of two thousand people."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "f13",
+   "kind": "vo",
+   "note": "Newspaper, $1,500.",
+   "vo": [
+    {
+     "text": "A newspaper had offered her $1,500 for the story.",
+     "say": "A newspaper had offered her fifteen hundred dollars for the story."
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "kind": "vo",
+   "note": "Foot on stool close-up, RAP.",
+   "vo": [
+    {
+     "text": "She put her foot on a stool, and cracked her toe joints. Rap. Rap."
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "kind": "voiced",
+   "note": "Adult Maggie close, voiced.",
+   "vo": [
+    {
+     "text": "We were very mischievous children.",
+     "who": "maggie_old"
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "kind": "vo",
+   "note": "Newspaper RETRACTED, two gravestones.",
+   "vo": [
+    {
+     "text": "A year later, she took it all back. Both sisters died poor."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "f17",
+   "kind": "mascot",
+   "note": "Host CTA, RAP RAP.",
+   "vo": [
+    {
+     "text": "Rap twice for more. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
