@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "N": 16,
+  "radio": 12
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "o01",
+   "kind": "vo",
+   "note": "Ship in fog, question mark, NO RECORD.",
+   "vo": [
+    {
+     "text": "The most famous ghost ship of the 1940s has one problem. Nobody can prove it ever existed."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "o02",
+   "kind": "vo",
+   "note": "Sea and coast reveal, caption.",
+   "vo": [
+    {
+     "text": "The story goes, it started in the Straits of Malacca, in the late 1940s."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "o03",
+   "kind": "vo",
+   "note": "Two ships with radio waves, name plate.",
+   "vo": [
+    {
+     "text": "Two ships picked up a distress call from a freighter called the Ourang Medan."
+    }
+   ]
+  },
+  {
+   "id": "o04",
+   "kind": "voiced",
+   "note": "Radio operator at the key (wording from the 1952 Coast Guard version).",
+   "vo": [
+    {
+     "text": "All officers, including the captain, dead in chartroom and on the bridge.",
+     "who": "radio"
+    }
+   ]
+  },
+  {
+   "id": "o05",
+   "kind": "vo",
+   "note": "Telegraph tape: I DIE. Silence.",
+   "vo": [
+    {
+     "text": "Then two last words. I die."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "o06",
+   "kind": "vo",
+   "note": "Sailors on an empty deck, shocked faces; nobody lying shown.",
+   "vo": [
+    {
+     "text": "A boarding party from a ship called the Silver Star found the whole crew dead. No wounds. Even the ship's dog."
+    }
+   ]
+  },
+  {
+   "id": "o07",
+   "kind": "vo",
+   "note": "Rowing boat away, ship bursts, BOOM.",
+   "vo": [
+    {
+     "text": "Then smoke came from the cargo hold. The rescuers got off, and the ship exploded and sank."
+    }
+   ]
+  },
+  {
+   "id": "o08",
+   "kind": "vo",
+   "note": "Three crates pop in with labels.",
+   "vo": [
+    {
+     "text": "The theories piled up. Smuggled nerve gas. Leaking chemicals. A boiler fire."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "o09",
+   "kind": "vo",
+   "note": "Researcher with big register book, NOT FOUND stamp.",
+   "vo": [
+    {
+     "text": "But researchers checked Lloyd's Register and the Dutch shipping lists. No ship by that name."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "o10",
+   "kind": "vo",
+   "note": "Logbook open, blank page, NO RESCUE.",
+   "vo": [
+    {
+     "text": "The Silver Star was a real ship. Its logs show no rescue at all."
+    }
+   ]
+  },
+  {
+   "id": "o11",
+   "kind": "vo",
+   "note": "Writer at typewriter, label, 1940 paper.",
+   "vo": [
+    {
+     "text": "The oldest version anyone has found is a 1940 Italian newspaper story, by a writer named Silvio Scherli."
+    }
+   ]
+  },
+  {
+   "id": "o12",
+   "kind": "vo",
+   "note": "Map: pin jumps from Malacca to the Pacific.",
+   "vo": [
+    {
+     "text": "And in that version, it happened somewhere else entirely, near the Solomon Islands."
+    }
+   ]
+  },
+  {
+   "id": "o13",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "A ghost ship with no papers. Maybe it was a ghost from the start."
+    }
+   ]
+  },
+  {
+   "id": "o14",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Check the registers first."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

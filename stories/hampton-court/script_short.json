@@ -1,0 +1,170 @@
+{
+ "voices": {
+  "N": 16,
+  "wood": 9
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Dark gallery, running ghost, 1541 box, blank page.",
+   "vo": [
+    {
+     "text": "A queen ran screaming down this corridor in 1541. The trouble is, nobody wrote it down."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Palace reveal, caption.",
+   "vo": [
+    {
+     "text": "It started at Hampton Court Palace, in November 1541."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Henry and Catherine two-shot, labels, 5TH WIFE.",
+   "vo": [
+    {
+     "text": "Catherine Howard was King Henry the Eighth's fifth wife."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Catherine in a room, guards at the door, CONFINED.",
+   "vo": [
+    {
+     "text": "She was accused of affairs, and confined to her rooms."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Catherine running down a long gallery, chapel door at the end.",
+   "vo": [
+    {
+     "text": "The story goes, she broke free, and ran down the gallery to the chapel, where Henry was at prayer."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Guards grab her arms by the chapel door; basically: bubble.",
+   "vo": [
+    {
+     "text": "The guards caught her just before the door."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Tower at dusk, FEB 13, 1542 box. Nothing shown.",
+   "vo": [
+    {
+     "text": "In February 1542, she was executed at the Tower of London."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Tourists in the gallery, AAAH text cut off.",
+   "vo": [
+    {
+     "text": "Since then, visitors say they hear a scream in that corridor. It cuts off after a few seconds."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "Sign HAUNTED GALLERY, pale figure behind.",
+   "vo": [
+    {
+     "text": "They call it the Haunted Gallery."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Two tourists keel over, X on the floor, 1999, 2 FAINTED.",
+   "vo": [
+    {
+     "text": "In 1999, two women on separate tours fainted in exactly the same spot."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "CCTV monitor, robed figure closes a door, 2003.",
+   "vo": [
+    {
+     "text": "In 2003, a security camera filmed a figure in a long robe, closing a fire door."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "voiced",
+   "note": "Palace spokeswoman close-up (her real words, AP 2003).",
+   "vo": [
+    {
+     "text": "We're baffled too.",
+     "who": "wood"
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Researcher with letters and magnifier, NO RUN stamp.",
+   "vo": [
+    {
+     "text": "But one researcher read the Tudor letters about her arrest. Not one describes a run down a gallery."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The run may be a legend. The scream keeps getting reported."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. And please, walk in the gallery."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

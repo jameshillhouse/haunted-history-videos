@@ -1,0 +1,171 @@
+{
+ "voices": {
+  "N": 16,
+  "crier": 13
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "v01",
+   "kind": "vo",
+   "note": "Street above, cutaway of dark rooms below, 120 ROOMS.",
+   "vo": [
+    {
+     "text": "Under a busy Edinburgh street are about 120 hidden rooms. For over a century, almost nobody knew."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "v02",
+   "kind": "vo",
+   "note": "Bridge reveal, caption.",
+   "vo": [
+    {
+     "text": "It started in Edinburgh, 1788, when the South Bridge opened."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "v03",
+   "kind": "vo",
+   "note": "Arches cutaway, 19 ARCHES.",
+   "vo": [
+    {
+     "text": "Nineteen stone arches held up the road. Inside them, builders made rooms."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "v04",
+   "kind": "vo",
+   "note": "Cobbler and tavern keeper in a vault.",
+   "vo": [
+    {
+     "text": "Taverns, cobblers and storerooms moved in."
+    }
+   ]
+  },
+  {
+   "id": "v05",
+   "kind": "vo",
+   "note": "Drip from the ceiling onto the cobbler, NOT WATERPROOFED.",
+   "vo": [
+    {
+     "text": "One problem. The bridge was never waterproofed."
+    }
+   ]
+  },
+  {
+   "id": "v06",
+   "kind": "vo",
+   "note": "Puddles, traders carrying boxes out, 1795.",
+   "vo": [
+    {
+     "text": "The vaults leaked. By 1795, businesses were leaving."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "v07",
+   "kind": "vo",
+   "note": "Crowded family by a fish-oil lamp.",
+   "vo": [
+    {
+     "text": "The city's poorest moved in instead. Whole families in one room."
+    }
+   ]
+  },
+  {
+   "id": "v08",
+   "kind": "vo",
+   "note": "Dice table, copper still, 1815 newspaper.",
+   "vo": [
+    {
+     "text": "Then came gambling dens, and an illegal whisky still, reported in 1815."
+    }
+   ]
+  },
+  {
+   "id": "v09",
+   "kind": "voiced",
+   "note": "Newspaper crier (real 1815 Courant wording).",
+   "vo": [
+    {
+     "text": "A private distillery, of considerable extent, under the arch of the South Bridge!",
+     "who": "crier"
+    }
+   ]
+  },
+  {
+   "id": "v11",
+   "kind": "vo",
+   "note": "Rubble pours in, bricks seal the door.",
+   "vo": [
+    {
+     "text": "Sometime in the 1800s, the rooms were filled with rubble and sealed."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "v12",
+   "kind": "vo",
+   "note": "Rowan with a torch and shovel, label.",
+   "vo": [
+    {
+     "text": "In the 1980s, former rugby player Norrie Rowan found a way in, and dug the rubble out by hand."
+    }
+   ]
+  },
+  {
+   "id": "v13",
+   "kind": "vo",
+   "note": "Tour group with candles, small ghost boy, boots.",
+   "vo": [
+    {
+     "text": "Today it's a ghost tour stop, with tales of a boy who grabs hands, and a spirit called Mr Boots."
+    }
+   ]
+  },
+  {
+   "id": "v14",
+   "kind": "vo",
+   "note": "Scientist with clipboard, volunteers, more ticks in HAUNTED room.",
+   "vo": [
+    {
+     "text": "In a 2003 study, visitors felt more strange things in the rooms with a haunted name, without being told which."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "v15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Built to hold up a road. Now, people pay to be scared there."
+    }
+   ]
+  },
+  {
+   "id": "v16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. Bring a torch."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
