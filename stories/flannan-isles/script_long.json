@@ -1,0 +1,1065 @@
+{
+ "voices": {
+  "N": 16,
+  "moore": 13,
+  "harvie": 11,
+  "muirhead": 17
+ },
+ "gap": [
+  0.35,
+  0.75
+ ],
+ "shots": [
+  {
+   "id": "o01",
+   "kind": "vo",
+   "note": "Pull-out: tiny island, cliffs, lighthouse, sea.",
+   "vo": [
+    {
+     "text": "This is Eilean Mor. A rock in the Atlantic, about 20 miles west of the Isle of Lewis."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "o02",
+   "kind": "vo",
+   "note": "Lighthouse tower at dusk, beam sweeping, three tiny figures.",
+   "vo": [
+    {
+     "text": "On top of it stands a lighthouse. In December 1900, three men kept its lamp burning."
+    }
+   ]
+  },
+  {
+   "id": "o03",
+   "kind": "vo",
+   "note": "Hesperus steaming towards the rock.",
+   "vo": [
+    {
+     "text": "On Boxing Day, a boat came out with their relief."
+    }
+   ]
+  },
+  {
+   "id": "o04",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The lighthouse was empty."
+    }
+   ]
+  },
+  {
+   "id": "o05",
+   "kind": "vo",
+   "note": "Empty landing, waves, question mark.",
+   "vo": [
+    {
+     "text": "No keepers. And no bodies, ever."
+    }
+   ]
+  },
+  {
+   "id": "o06",
+   "kind": "vo",
+   "note": "Table with plates, tipped chair, logbook, each pops.",
+   "vo": [
+    {
+     "text": "Over the years, the story grew. A meal left on the table. A chair knocked over. A logbook full of terror."
+    }
+   ]
+  },
+  {
+   "id": "o07",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Almost none of that happened."
+    }
+   ]
+  },
+  {
+   "id": "o08",
+   "kind": "mascot",
+   "note": "Host mascot pops in.",
+   "vo": [
+    {
+     "text": "So what did they really find?"
+    }
+   ]
+  },
+  {
+   "id": "o09",
+   "kind": "vo",
+   "note": "Map of Scotland, the dot far out west.",
+   "vo": [
+    {
+     "text": "Well. It starts with a brand new lighthouse, on the edge of the map."
+    }
+   ]
+  },
+  {
+   "id": "ch1",
+   "kind": "title",
+   "note": "Chapter 1: The Seven Hunters",
+   "min": 2.0
+  },
+  {
+   "id": "c1_01",
+   "kind": "vo",
+   "note": "Pull-out: seven rocks in the sea, caption.",
+   "vo": [
+    {
+     "text": "The Flannan Isles. A cluster of tiny islands also known as the Seven Hunters."
+    }
+   ],
+   "min": 2.4,
+   "mood": "warm"
+  },
+  {
+   "id": "c1_02",
+   "kind": "vo",
+   "note": "Tiny drystone chapel on the grass, label.",
+   "vo": [
+    {
+     "text": "The biggest is Eilean Mor. Its oldest building is a chapel to Saint Flannan. Little more than one small stone room."
+    }
+   ]
+  },
+  {
+   "id": "c1_03",
+   "kind": "vo",
+   "note": "Document with APPROVED stamp, 1896.",
+   "vo": [
+    {
+     "text": "The plan for a lighthouse here was approved in 1896."
+    }
+   ]
+  },
+  {
+   "id": "c1_04",
+   "kind": "vo",
+   "note": "Engineer with plans, builder with a hammer, labels.",
+   "vo": [
+    {
+     "text": "It was designed by David Alan Stevenson, and built by George Lawson of Rutherglen."
+    }
+   ]
+  },
+  {
+   "id": "c1_05",
+   "kind": "vo",
+   "note": "Lighthouse on the cliff, 75 FT and 200 FT measure lines.",
+   "vo": [
+    {
+     "text": "A tower 75 feet tall, on top of a 200 foot cliff."
+    }
+   ]
+  },
+  {
+   "id": "c1_06",
+   "kind": "vo",
+   "note": "Crane at a rock landing, a crate going up.",
+   "vo": [
+    {
+     "text": "Everything came up from the sea, by landings cut into the rock."
+    }
+   ]
+  },
+  {
+   "id": "c1_07",
+   "kind": "vo",
+   "note": "Lamp room, beam flashes on, date card.",
+   "vo": [
+    {
+     "text": "The light was first lit on December 7, 1899."
+    }
+   ]
+  },
+  {
+   "id": "c1_08",
+   "kind": "vo",
+   "note": "Three keepers by the tower; inset: a fourth by a cottage on shore.",
+   "vo": [
+    {
+     "text": "Three keepers lived on the rock at a time. A fourth waited ashore at Breasclete, on Lewis."
+    }
+   ]
+  },
+  {
+   "id": "c1_09",
+   "kind": "vo",
+   "note": "Hesperus with a name board, waves.",
+   "vo": [
+    {
+     "text": "About every two weeks, a lighthouse boat called the Hesperus came out to swap them."
+    }
+   ]
+  },
+  {
+   "id": "c1_10",
+   "kind": "vo",
+   "note": "Spotlight Ducat, label, 43 box.",
+   "vo": [
+    {
+     "text": "In December 1900, the crew was James Ducat, the principal keeper. He was 43."
+    }
+   ]
+  },
+  {
+   "id": "c1_11",
+   "kind": "vo",
+   "note": "Spotlight Marshall, label, 28 box.",
+   "vo": [
+    {
+     "text": "Thomas Marshall, his assistant. 28."
+    }
+   ]
+  },
+  {
+   "id": "c1_12",
+   "kind": "vo",
+   "note": "Spotlight McArthur, label, 40 box.",
+   "vo": [
+    {
+     "text": "And Donald McArthur, the occasional keeper, filling in for a man on sick leave. He was 40.",
+     "say": "And Donald MacArthur, the occasional keeper, filling in for a man on sick leave. He was forty."
+    }
+   ]
+  },
+  {
+   "id": "c1_13",
+   "kind": "vo",
+   "note": "Moore at the shore station window, label.",
+   "vo": [
+    {
+     "text": "Ashore, an assistant keeper named Joseph Moore waited for his turn."
+    }
+   ]
+  },
+  {
+   "id": "c1_14",
+   "kind": "bubble",
+   "note": "Ducat at a desk with the log, bubble basically: Lamp lit. Log written. Repeat.",
+   "vo": [
+    {
+     "text": "The job was simple. And relentless."
+    }
+   ]
+  },
+  {
+   "id": "c1_15",
+   "kind": "vo",
+   "note": "Marshall with a fine notice, 5 SHILLINGS stamp.",
+   "vo": [
+    {
+     "text": "One more detail. Marshall had once been fined five shillings, after equipment was washed away in a gale."
+    }
+   ]
+  },
+  {
+   "id": "c1_16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Remember that fine."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch2",
+   "kind": "title",
+   "note": "Chapter 2: The Dark Light",
+   "min": 2.0
+  },
+  {
+   "id": "c2_01",
+   "kind": "vo",
+   "note": "Night sea, calendar DEC 15, moon.",
+   "vo": [
+    {
+     "text": "December 15, 1900. Around midnight."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c2_02",
+   "kind": "vo",
+   "note": "Steamer at night, captain with a telescope, label.",
+   "vo": [
+    {
+     "text": "A steamer called the Archtor passes the Flannans. Its captain looks for the light."
+    }
+   ]
+  },
+  {
+   "id": "c2_03",
+   "kind": "vo",
+   "note": "Dark tower silhouette, no beam.",
+   "vo": [
+    {
+     "text": "There isn't one."
+    }
+   ]
+  },
+  {
+   "id": "c2_04",
+   "kind": "vo",
+   "note": "Letter sliding into a pile on a desk, nobody there.",
+   "vo": [
+    {
+     "text": "The ship reported it when it reached port. But the message never reached the lighthouse board."
+    }
+   ]
+  },
+  {
+   "id": "c2_05",
+   "kind": "vo",
+   "note": "Watcher on a Lewis hill, dark sea, 16 MILES and 10 DAYS boxes.",
+   "vo": [
+    {
+     "text": "From the nearest point on Lewis, 16 miles away, the light would not be seen for 10 days."
+    }
+   ]
+  },
+  {
+   "id": "c2_06",
+   "kind": "vo",
+   "note": "Calendar DEC 20, storm, Hesperus tied at the pier.",
+   "vo": [
+    {
+     "text": "The relief was planned for December 20. The weather said no."
+    }
+   ]
+  },
+  {
+   "id": "c2_07",
+   "kind": "vo",
+   "note": "Hesperus at the rock, grey day, calendar DEC 26.",
+   "vo": [
+    {
+     "text": "The Hesperus finally reached the island around noon on December 26. Boxing Day."
+    }
+   ]
+  },
+  {
+   "id": "c2_08",
+   "kind": "vo",
+   "note": "Empty landing, steps up, nobody.",
+   "vo": [
+    {
+     "text": "There was no sign of life on the island."
+    }
+   ]
+  },
+  {
+   "id": "c2_09",
+   "kind": "vo",
+   "note": "Captain on deck, rocket arcs up, label.",
+   "vo": [
+    {
+     "text": "The captain, Jim Harvie, sounded the ship's horn and fired a rocket."
+    }
+   ]
+  },
+  {
+   "id": "c2_10",
+   "kind": "vo",
+   "note": "Rocket fading, silent tower.",
+   "vo": [
+    {
+     "text": "Nothing."
+    }
+   ]
+  },
+  {
+   "id": "c2_11",
+   "kind": "vo",
+   "note": "Small boat at the landing, Moore stepping onto the rock.",
+   "vo": [
+    {
+     "text": "So Joseph Moore was put ashore, to go and look."
+    }
+   ]
+  },
+  {
+   "id": "c2_12",
+   "kind": "vo",
+   "note": "Moore on the long steps, tower above.",
+   "vo": [
+    {
+     "text": "He climbed up towards the lighthouse."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch3",
+   "kind": "title",
+   "note": "Chapter 3: The Empty House",
+   "min": 2.0
+  },
+  {
+   "id": "c3_01",
+   "kind": "vo",
+   "note": "Gate and door close-up, Moore's hand.",
+   "vo": [
+    {
+     "text": "The gate to the compound was closed. So was the main door."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "c3_02",
+   "kind": "vo",
+   "note": "Lamp room, polished lens, sparkle.",
+   "vo": [
+    {
+     "text": "Inside, the lamps were trimmed and ready. The lens and the machinery were clean."
+    }
+   ]
+  },
+  {
+   "id": "c3_03",
+   "kind": "vo",
+   "note": "Kitchen, cold black stove, clean pans.",
+   "vo": [
+    {
+     "text": "The kitchen was tidy. The fire had not been lit for some days."
+    }
+   ]
+  },
+  {
+   "id": "c3_04",
+   "kind": "vo",
+   "note": "Wall clock, pendulum still.",
+   "vo": [
+    {
+     "text": "The clock had stopped."
+    }
+   ]
+  },
+  {
+   "id": "c3_05",
+   "kind": "vo",
+   "note": "Three bunks, blankets, empty.",
+   "vo": [
+    {
+     "text": "And the beds were empty."
+    }
+   ]
+  },
+  {
+   "id": "c3_06",
+   "kind": "voiced",
+   "note": "Moore close-up in the kitchen, voiced.",
+   "vo": [
+    {
+     "text": "The kitchen utensils were all very clean, which is a sign that it must be after dinner some time they left.",
+     "who": "moore"
+    }
+   ]
+  },
+  {
+   "id": "c3_07",
+   "kind": "vo",
+   "note": "Row of pegs: two empty, one coat.",
+   "vo": [
+    {
+     "text": "Two sets of outdoor gear were gone."
+    }
+   ]
+  },
+  {
+   "id": "c3_08",
+   "kind": "vo",
+   "note": "Coat close-up, McArthur name tag.",
+   "vo": [
+    {
+     "text": "One coat was still on its peg. It belonged to Donald McArthur.",
+     "say": "One coat was still on its peg. It belonged to Donald MacArthur."
+    }
+   ]
+  },
+  {
+   "id": "c3_09",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Somebody had gone out into a Hebridean December in his shirt sleeves."
+    }
+   ]
+  },
+  {
+   "id": "c3_10",
+   "kind": "vo",
+   "note": "Sailors searching the cliffs, grass, sea.",
+   "vo": [
+    {
+     "text": "The crew searched the island. No trace of the men."
+    }
+   ]
+  },
+  {
+   "id": "c3_11",
+   "kind": "vo",
+   "note": "Telegraph form, pencil.",
+   "vo": [
+    {
+     "text": "Captain Harvie sent a telegram."
+    }
+   ]
+  },
+  {
+   "id": "c3_12",
+   "kind": "voiced",
+   "note": "Harvie close, voiced.",
+   "vo": [
+    {
+     "text": "A dreadful accident has happened at Flannans.",
+     "who": "harvie"
+    }
+   ]
+  },
+  {
+   "id": "c3_13",
+   "kind": "voiced",
+   "note": "Telegram text, Harvie voiced.",
+   "vo": [
+    {
+     "text": "The three Keepers, Ducat, Marshall and the occasional have disappeared from the island.",
+     "who": "harvie"
+    }
+   ]
+  },
+  {
+   "id": "c3_14",
+   "kind": "vo",
+   "note": "Cliff edge in wind, crane silhouette.",
+   "vo": [
+    {
+     "text": "He guessed they'd been blown over the cliffs, or drowned trying to secure a crane."
+    }
+   ]
+  },
+  {
+   "id": "c3_15",
+   "kind": "vo",
+   "note": "Four men at the tower door at dusk, beam on.",
+   "vo": [
+    {
+     "text": "Moore stayed on the rock with a buoymaster and two seamen, to keep the light going."
+    }
+   ]
+  },
+  {
+   "id": "c3_16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Somebody had to."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch4",
+   "kind": "title",
+   "note": "Chapter 4: The West Landing",
+   "min": 2.0
+  },
+  {
+   "id": "c4_01",
+   "kind": "vo",
+   "note": "Muirhead stepping off the boat, label, calendar DEC 29.",
+   "vo": [
+    {
+     "text": "December 29. Superintendent Robert Muirhead arrives."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "c4_02",
+   "kind": "vo",
+   "note": "Muirhead looking at three portraits.",
+   "vo": [
+    {
+     "text": "He had recruited all three men himself."
+    }
+   ]
+  },
+  {
+   "id": "c4_03",
+   "kind": "vo",
+   "note": "Logbook open, DEC 13 at the bottom.",
+   "vo": [
+    {
+     "text": "He read the log. The last entries were for December 13."
+    }
+   ]
+  },
+  {
+   "id": "c4_04",
+   "kind": "vo",
+   "note": "Slate with numbers, 9 AM DEC 15.",
+   "vo": [
+    {
+     "text": "The rest was chalked on a slate. Weather readings, up to 9 a.m. on the 15th."
+    }
+   ]
+  },
+  {
+   "id": "c4_05",
+   "kind": "vo",
+   "note": "Slate close, the three chalk lines.",
+   "vo": [
+    {
+     "text": "And the lamp work. The lamp was cleaned. The fountain full. Blinds on the windows."
+    }
+   ]
+  },
+  {
+   "id": "c4_06",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Routine. Right to the end."
+    }
+   ]
+  },
+  {
+   "id": "c4_07",
+   "kind": "vo",
+   "note": "Path down the cliff to the west landing, Muirhead walking.",
+   "vo": [
+    {
+     "text": "Then Muirhead went down to the west landing."
+    }
+   ]
+  },
+  {
+   "id": "c4_08",
+   "kind": "vo",
+   "note": "Crane platform, 70 FT line to the water.",
+   "vo": [
+    {
+     "text": "The crane platform there sits 70 feet above the sea."
+    }
+   ]
+  },
+  {
+   "id": "c4_09",
+   "kind": "vo",
+   "note": "Twisted railings close-up.",
+   "vo": [
+    {
+     "text": "Its iron railings were displaced and twisted."
+    }
+   ]
+  },
+  {
+   "id": "c4_10",
+   "kind": "vo",
+   "note": "Big stone on the path, OVER A TON box.",
+   "vo": [
+    {
+     "text": "A block of stone weighing over a ton had been knocked loose."
+    }
+   ]
+  },
+  {
+   "id": "c4_11",
+   "kind": "vo",
+   "note": "Empty crevice, 110 FT line, dotted box outline.",
+   "vo": [
+    {
+     "text": "Higher still, a box of ropes kept in a crevice 110 feet above the sea was gone."
+    }
+   ]
+  },
+  {
+   "id": "c4_12",
+   "kind": "vo",
+   "note": "Ropes tangled in the rocks.",
+   "vo": [
+    {
+     "text": "Its ropes were strewn across the rocks."
+    }
+   ]
+  },
+  {
+   "id": "c4_13",
+   "kind": "vo",
+   "note": "Torn ropes, empty buoy hook.",
+   "vo": [
+    {
+     "text": "A life buoy at that height had been torn from its ropes."
+    }
+   ]
+  },
+  {
+   "id": "c4_14",
+   "kind": "vo",
+   "note": "Ducat and Marshall walking down in boots and oilskins, grey sky.",
+   "vo": [
+    {
+     "text": "Muirhead's verdict. On the afternoon of Saturday, December 15, Ducat and Marshall went down to the landing in sea boots and waterproofs."
+    }
+   ]
+  },
+  {
+   "id": "c4_15",
+   "kind": "vo",
+   "note": "The two men at the crane, looking at the box.",
+   "vo": [
+    {
+     "text": "Perhaps to secure gear, or to see what damage had been done."
+    }
+   ]
+  },
+  {
+   "id": "c4_16",
+   "kind": "voiced",
+   "note": "Muirhead close, voiced; huge wave behind on a picture.",
+   "vo": [
+    {
+     "text": "An extra large sea had rushed up the face of the rock, had gone above them,",
+     "who": "muirhead"
+    }
+   ]
+  },
+  {
+   "id": "c4_17",
+   "kind": "voiced",
+   "note": "Wave crashing over the empty landing. Nobody shown.",
+   "vo": [
+    {
+     "text": "and coming down with immense force, had swept them completely away.",
+     "who": "muirhead"
+    }
+   ]
+  },
+  {
+   "id": "c4_18",
+   "kind": "vo",
+   "note": "McArthur in shirt sleeves at the door in rain.",
+   "vo": [
+    {
+     "text": "And McArthur? Muirhead thought he left the lighthouse in heavy rain, in his shirt sleeves.",
+     "say": "And MacArthur? Muirhead thought he left the lighthouse in heavy rain, in his shirt sleeves."
+    }
+   ]
+  },
+  {
+   "id": "c4_19",
+   "kind": "vo",
+   "note": "Tower door open, rain, path empty.",
+   "vo": [
+    {
+     "text": "One later theory: he ran down to warn or help them, and the sea took him too."
+    }
+   ]
+  },
+  {
+   "id": "c4_20",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "And that five shilling fine? Some think it's why they went down there at all."
+    }
+   ]
+  },
+  {
+   "id": "c4_21",
+   "kind": "vo",
+   "note": "Calm sea, empty landing.",
+   "vo": [
+    {
+     "text": "No body was ever found."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch5",
+   "kind": "title",
+   "note": "Chapter 5: The Legend Grows",
+   "min": 2.0
+  },
+  {
+   "id": "c5_01",
+   "kind": "vo",
+   "note": "Newspaper pile, crowd silhouettes.",
+   "vo": [
+    {
+     "text": "A mystery with no bodies doesn't stay small for long."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "c5_02",
+   "kind": "vo",
+   "note": "Four panels pop: serpent, bird, spy, pirate.",
+   "vo": [
+    {
+     "text": "The theories piled up. A sea serpent. A giant seabird. Foreign spies. Pirates."
+    }
+   ]
+  },
+  {
+   "id": "c5_03",
+   "kind": "vo",
+   "note": "Ghost over the dark rocks.",
+   "vo": [
+    {
+     "text": "And a ghost. Locals told of the Phantom of the Seven Hunters."
+    }
+   ]
+  },
+  {
+   "id": "c5_04",
+   "kind": "vo",
+   "note": "Poet with a book, label, 1912.",
+   "vo": [
+    {
+     "text": "In 1912, the poet Wilfrid Wilson Gibson published a ballad called Flannan Isle."
+    }
+   ]
+  },
+  {
+   "id": "c5_05",
+   "kind": "vo",
+   "note": "Book page with the three phrases, picture pops.",
+   "vo": [
+    {
+     "text": "It gave the story a door ajar, an untouched meal, and an overtoppled chair."
+    }
+   ]
+  },
+  {
+   "id": "c5_06",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "None of that was in Moore's report."
+    }
+   ]
+  },
+  {
+   "id": "c5_07",
+   "kind": "vo",
+   "note": "Paperback book, author label, 1965.",
+   "vo": [
+    {
+     "text": "Then, in 1965, a paranormal author named Vincent Gaddis printed the final log entries of the keepers."
+    }
+   ]
+  },
+  {
+   "id": "c5_08",
+   "kind": "vo",
+   "note": "Fake log page, three bubbles pop.",
+   "vo": [
+    {
+     "text": "Storms. Prayers. A man crying."
+    }
+   ]
+  },
+  {
+   "id": "c5_09",
+   "kind": "vo",
+   "note": "Log line close-up, typed.",
+   "vo": [
+    {
+     "text": "And the last line. Storm ended, sea calm. God is over all."
+    }
+   ]
+  },
+  {
+   "id": "c5_10",
+   "kind": "vo",
+   "note": "Old magazine, name with question mark.",
+   "vo": [
+    {
+     "text": "Gaddis said it came from a 1929 story by an Ernest Fallon. That was almost certainly a fake name."
+    }
+   ]
+  },
+  {
+   "id": "c5_11",
+   "kind": "vo",
+   "note": "Researcher with a magnifier, FICTION stamp.",
+   "vo": [
+    {
+     "text": "Researcher Mike Dash showed the entries were fiction, added to the story later."
+    }
+   ]
+  },
+  {
+   "id": "c5_12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The real slate said the fountain was full. The fake one said God is over all."
+    }
+   ],
+   "xout": 0.4
+  },
+  {
+   "id": "ch6",
+   "kind": "title",
+   "note": "Epilogue: The Light on the Rock",
+   "min": 2.0
+  },
+  {
+   "id": "e01",
+   "kind": "vo",
+   "note": "Ledger books on a shelf, lamp.",
+   "vo": [
+    {
+     "text": "The real records are quieter. And sadder."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "e02",
+   "kind": "vo",
+   "note": "Register page, the line highlighted.",
+   "vo": [
+    {
+     "text": "The register lists Ducat and Marshall as disappeared, on or about 15 December 1900."
+    }
+   ]
+  },
+  {
+   "id": "e03",
+   "kind": "vo",
+   "note": "Two families on a shore in black, an empty space.",
+   "vo": [
+    {
+     "text": "Ducat left a wife and four children. McArthur, a wife and two children. Marshall was unmarried.",
+     "say": "Ducat left a wife and four children. MacArthur, a wife and two children. Marshall was unmarried."
+    }
+   ]
+  },
+  {
+   "id": "e04",
+   "kind": "vo",
+   "note": "Document PENSION, 1901 stamp.",
+   "vo": [
+    {
+     "text": "In 1901, the board arranged pensions and gratuities for the families."
+    }
+   ]
+  },
+  {
+   "id": "e05",
+   "kind": "vo",
+   "note": "Letter on a desk, typed.",
+   "vo": [
+    {
+     "text": "And the real logbook? In 2014, the Northern Lighthouse Board said this."
+    }
+   ]
+  },
+  {
+   "id": "e06",
+   "kind": "vo",
+   "note": "Letter close, the line highlighted.",
+   "vo": [
+    {
+     "text": "We do not hold the log book and no-one is aware of its whereabouts."
+    }
+   ]
+  },
+  {
+   "id": "e07",
+   "kind": "vo",
+   "note": "Lamp room with a machine, no keeper, date card.",
+   "vo": [
+    {
+     "text": "On September 28, 1971, the Flannan light went automatic."
+    }
+   ]
+  },
+  {
+   "id": "e08",
+   "kind": "vo",
+   "note": "Wide island at dusk, beam, chapel.",
+   "vo": [
+    {
+     "text": "No keepers live on Eilean Mor now. Just the light, and the old chapel."
+    }
+   ]
+  },
+  {
+   "id": "e09",
+   "kind": "vo",
+   "note": "Ghost faint over the rocks, beam passes.",
+   "vo": [
+    {
+     "text": "Some still say the Seven Hunters are haunted."
+    }
+   ]
+  },
+  {
+   "id": "e10",
+   "kind": "silent",
+   "note": "Flashback montage: closed gate, stopped clock, coat on a peg, the slate, the landing.",
+   "min": 4.0
+  },
+  {
+   "id": "e11",
+   "kind": "vo",
+   "note": "Three keepers at the tower door, then gone.",
+   "vo": [
+    {
+     "text": "But the strangest thing about the Flannan Isles might be how ordinary it was."
+    }
+   ]
+  },
+  {
+   "id": "e12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Three men most likely went out to do their job in a storm. Only the coat on the peg stayed behind."
+    }
+   ]
+  },
+  {
+   "id": "e13",
+   "kind": "mascot",
+   "note": "Host mascot CTA, thumbnail.",
+   "vo": [
+    {
+     "text": "If you like your mysteries with the paperwork, subscribe. And watch our Lizzie Borden video next."
+    }
+   ],
+   "tail": 0.8
+  },
+  {
+   "id": "end",
+   "kind": "silent",
+   "note": "End card: Subscribe.",
+   "min": 12.0
+  }
+ ]
+}

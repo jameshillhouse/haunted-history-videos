@@ -1,0 +1,39 @@
+# Sources (fetched 2026-12-27)
+- National Records of Scotland, The Flannan Islands lighthouse: a disappearance: https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/
+- National Records of Scotland blog, Though three men dwell on Flannan Isle (2023): https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/
+- National Records of Scotland research guide, The mystery of the Flannan Islands lighthouse: https://nrscotland.gov.uk/learning-and-events/research-guides/lighthouses/the-mystery-of-the-flannan-islands-lighthouse
+- Wikipedia, Flannan Isles Lighthouse: https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse
+- Wikipedia, Flannan Isle (poem): https://en.wikipedia.org/wiki/Flannan_Isle
+- Skeptoid #610, The Vanishing Lighthouse Keepers (Brian Dunning, 2018): https://skeptoid.com/episodes/610
+- Mental Floss, The 115-year-old mystery of the Flannan lighthouse's missing keepers: https://www.mentalfloss.com/history/mystery/115-year-old-mystery-flannan-lighthouses-missing-keepers
+- Historic UK, The Eilean Mor Lighthouse Mystery: https://www.historic-uk.com/HistoryUK/HistoryofScotland/The-Eilean-Mor-Lighthouse-Mystery/
+- History Hit, The Flannan Isle mystery: https://www.historyhit.com/the-flannan-isle-mystery-when-three-lighthouse-keepers-vanished-overnight/
+- STV News, records released for the first time (2023): https://news.stv.tv/highlands-islands/mystery-of-eilean-mor-lighthouse-keepers-disappearance-as-records-released-for-first-time
+- Scotia (Brooklyn College), The Flannan Isle Lighthouse, with Moore's and Muirhead's reports: https://userhome.brooklyn.cuny.edu/anthro/jbeatty/Scotia/issue38/issue38a.html
+
+Fact notes (tags: P1/P2/P3 = NRS pages, W1 = Wikipedia lighthouse, W2 = Wikipedia poem, S = Skeptoid, MF, HUK, HH, STV, BK = Scotia):
+- Eilean Mor about 20 mi (32 km) west of Lewis (W1; P2 21 mi). Seven Hunters (S, W1). Chapel of St Flannan, "little more than a single small drystone room" (S).
+- Board of Trade approval 1896 (P2). Designed by David Alan Stevenson (W1, P1), built by George Lawson of Rutherglen (W1, P2). Tower 75 ft on a 200 ft cliff (P2; W1 23 m). First lit 7 December 1899 (W1, BK).
+- Three keepers on the rock, a fourth ashore (W1); Moore on shore duty at Breasclete (P1, P2). Fortnightly reliefs (P2) by the tender Hesperus (P1, P2).
+- James Ducat, Principal; Thomas Marshall, Assistant; Donald McArthur, Occasional, covering William Ross on sick leave (P1, P2, BK). Ages 43, 28, 40 (STV).
+- Marshall fined five shillings when equipment was washed away in a gale (W1 via James Love; HH). Skeptoid: keepers fined five shillings six months earlier for tackle left out.
+- Archtor, Captain Holman, passed around midnight 15 Dec and saw no light (P1, P2, P3, W1); reported on arrival in port, not passed to the Commissioners (P1, P2).
+- Light not seen from the nearest point on Lewis, 16 miles away, for 10 days (P1, P2). Relief planned 20 Dec, delayed by weather (W1, HH); arrived about noon 26 Dec (W1, HH).
+- Captain Jim Harvie (W1, P2); horn/whistle and a rocket/flare, no response, no sign of life (P2, W1). Moore landed to investigate (P1).
+- Gate and main door closed (W1, MF, BK). Lamps trimmed and ready, lens and machinery cleaned, kitchen tidied, two sets of outdoor clothing missing (P1, P2). Fire not lit for some days (BK). Clock unwound/stopped (W1, Harvie telegram via W1). Beds empty (BK).
+- Moore's voiced line "The kitchen utensils were all very clean, which is a sign that it must be after dinner some time they left." (W1).
+- McArthur's coat left, out in shirt sleeves (BK quoting Moore; Muirhead via W1). No trace of the men (P2).
+- Harvie's telegram, voiced: "A dreadful accident has happened at Flannans." / "The three Keepers, Ducat, Marshall and the occasional have disappeared from the island." Blown over the cliffs or drowned securing a crane, paraphrased (MF, HUK).
+- Moore stayed with buoymaster MacDonald and seamen Lamont and Campbell to keep the light going (P2, BK).
+- Muirhead arrived 29 Dec (W1, BK, HH), had recruited all three (W1), report 8 Jan 1901 (P2, P3, BK). Log's last entries 13 Dec; slate up to 9 a.m. on 15 Dec (P1, P2). Slate quote "the lamp was cleaned. The fountain full. Blinds on the windows etc." (P1, P2). Slate and log lines on screen are drawn as scribbles; no readings are invented.
+- West landing: crane platform 70 ft above sea (BK); railings displaced and twisted (P2); stone upwards of 20 cwt dislodged (P1, P2; S just over a metric ton) -> "over a ton"; rope box in a crevice 110 ft above sea gone, ropes strewn (BK); life buoy at 110 ft torn from its ropes (P2, S).
+- Ducat sea boots and a waterproof, Marshall sea boots and oilskins (P1, P2). Afternoon of Saturday 15 Dec, to the landings perhaps to secure gear or see the damage (P1).
+- Muirhead's voiced lines: "an extra large sea had rushed up the face of the rock, had gone above them, and coming down with immense force, had swept them completely away." (W1).
+- McArthur in heavy rain in shirt sleeves (W1). Ran to warn or help (W1 James Love; S). No body found (STV, HUK, HH).
+- Theories: sea serpent, giant seabird, foreign spies, pirates (W1, HH, STV); Phantom of the Seven Hunters (W1, HH).
+- Gibson's "Flannan Isle", 1912 (W2, S, P3); "a door ajar", "an untouched meal", "an overtoppled chair" (P2 quoting the poem; 1912, public domain in the US). Not in Moore's report (S; W1 "erroneously").
+- Gaddis, Invisible Horizons, 1965; said to be from a 1929 True Strange Stories piece by "Ernest Fallon", almost certainly a fake name (S). "Storm ended, sea calm. God is over all." (S, W1). Mike Dash showed the entries were fictional later additions (W1, S).
+- Register: Ducat and Marshall "Disappeared, on or about 15 December 1900" (P2). Ducat wife + 4 children, McArthur wife + 2 children (W1, P2), Marshall unmarried (P2, BK). 1901 pensions and gratuities to Mrs Ducat and family, gratuities to Mrs McArthur and family (P3).
+- NLB 2014 FOI reply "We do not hold the log book and no-one is aware of its whereabouts" (S).
+- Automated 28 September 1971 (W1; S 1971).
+- Left out: telegram's full text, canary (HH only), poem's three birds, the 2018 film, opera, murder theory beyond "theories", Ducat children's names, McArthur's history.

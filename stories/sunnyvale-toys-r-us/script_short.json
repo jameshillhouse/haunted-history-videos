@@ -1,0 +1,190 @@
+{
+ "voices": {
+  "N": 16,
+  "lewis": 9
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Toy store aisle, ghost behind a shelf, a census book.",
+   "vo": [
+    {
+     "text": "Workers at a California toy store swore a ghost was on staff. Then someone checked the records."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Store exterior with TOYS sign, caption.",
+   "vo": [
+    {
+     "text": "It started in Sunnyvale, California. 1970."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Ranch fades to store, 130 box.",
+   "vo": [
+    {
+     "text": "A toy store opened at 130 El Camino Real, on old Murphy ranch land.",
+     "say": "A toy store opened at one thirty El Camino Real, on old Murphy ranch land."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Aisle, dolls flying, balls bouncing.",
+   "vo": [
+    {
+     "text": "Staff said dolls flew off shelves and balls bounced down empty aisles."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Stockroom, worker turning, whisper lines.",
+   "vo": [
+    {
+     "text": "Some heard their names whispered in empty rooms."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "voiced",
+   "note": "Store director close-up, label.",
+   "vo": [
+    {
+     "text": "I have employees who will not go into the women's bathroom alone.",
+     "who": "lewis"
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Seance circle in the aisle at night, label, 1978.",
+   "vo": [
+    {
+     "text": "In 1978, psychic Sylvia Browne held a seance there."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Ghost of a farmhand in a preacher's hat, label, 1880s.",
+   "vo": [
+    {
+     "text": "She said the ghost was Johnny Johnson, an 1880s ranch hand and preacher."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "bubble",
+   "note": "Ghost and a sweetheart, bubble basically: She picked the lawyer.",
+   "vo": [
+    {
+     "text": "The story goes, he loved Elizabeth. She chose someone else."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Empty orchard at dusk, nothing shown.",
+   "vo": [
+    {
+     "text": "He died after an accident, chopping trees alone."
+    }
+   ],
+   "min": 2.6
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "Quote card with the three words, ghost arms crossed.",
+   "vo": [
+    {
+     "text": "Browne called him stubborn, ornery and argumentative."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "vo",
+   "note": "Two photos side by side: figure / empty.",
+   "vo": [
+    {
+     "text": "An infrared photo showed a shadowy figure. Film from the same moment showed nothing."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Census ledger, NO RECORD stamp.",
+   "vo": [
+    {
+     "text": "And the census? No record of a Johnny Johnson."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "voiced",
+   "note": "Store director, grin.",
+   "vo": [
+    {
+     "text": "It's very good publicity for us.",
+     "who": "lewis"
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "vo",
+   "note": "Store with a new OUTDOOR sign, 2018 box.",
+   "vo": [
+    {
+     "text": "The store closed in 2018. It sells outdoor gear now, and the reports have almost stopped."
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Maybe Johnny finally clocked out."
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
