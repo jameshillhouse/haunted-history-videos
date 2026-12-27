@@ -627,7 +627,8 @@ def _c5_02(sh):
         else: x0, y0, pw, ph = (i % 2) * W() / 2, (i // 2) * H() / 2, W() / 2, H() / 2
         t = wt(sh, w_)
         inner = pf(x0 + pw / 2, y0 + ph * .45) + caps(x0 + pw / 2, y0 + ph * .82, lab, 26, '#FFFFFF')
-        o += G(panel(x0, y0, pw, ph, inner, ['#3F6E8C', '#7E8A96', '#4A4458', '#5A3C2A'][i]), slide(t, 0, 40)); fx('whoosh', sh, t, .3)
+        t = 0 if i == 0 else t
+        o += G(panel(x0, y0, pw, ph, inner, ['#3F6E8C', '#7E8A96', '#4A4458', '#5A3C2A'][i]), slide(t, 0, 40) if i else fade(0, .2)); fx('whoosh', sh, t, .3)
     return S(sh, o)
 @b
 def _c5_03(sh):
