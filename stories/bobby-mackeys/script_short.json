@@ -1,0 +1,195 @@
+{
+ "voices": {
+  "N": 16,
+  "mackey": 12,
+  "jensen": 3
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Bar at night, HAUNTED sign pops, wrecking ball swings in.",
+   "vo": [
+    {
+     "text": "A Kentucky bar warned customers about its ghosts. Then it was torn down."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Riverside brick building, caption.",
+   "vo": [
+    {
+     "text": "It started in Wilder, Kentucky, in the 1850s. As a slaughterhouse."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Speakeasy door, men in fedoras, 1920s box.",
+   "vo": [
+    {
+     "text": "In the 1920s, it became a speakeasy. Later, a club for gangsters."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Mackey on stage with guitar, label, 1978 box.",
+   "vo": [
+    {
+     "text": "In 1978, Bobby Mackey bought it and filled it with country music."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Bar at night, ghost glow in a window.",
+   "vo": [
+    {
+     "text": "Then came the ghost stories."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Ghost dancer on stage, roses, label.",
+   "vo": [
+    {
+     "text": "The story goes, a dancer called Johanna lingers, smelling of roses."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Basement well glowing red, PORTAL? sign.",
+   "vo": [
+    {
+     "text": "And a well in the basement? Some call it a portal to hell."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Old newspaper 1896, no images.",
+   "vo": [
+    {
+     "text": "Some tie it to the 1896 murder of Pearl Bryan."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "Courthouse, GUILTY stamp, 1897.",
+   "vo": [
+    {
+     "text": "Two men were convicted, and executed in 1897."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "voiced",
+   "note": "Historian with books, label, voiced.",
+   "vo": [
+    {
+     "text": "No link to the building was ever established. A historian called the haunting"
+    },
+    {
+     "text": "Highly unlikely.",
+     "who": "jensen"
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "The sign close-up, words exact.",
+   "vo": [
+    {
+     "text": "The club put up a sign anyway: this establishment is purported to be haunted."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "vo",
+   "note": "Sign second line, ghost shrugging.",
+   "vo": [
+    {
+     "text": "Management cannot be held liable for any actions of any ghosts."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "TV camera crew with flashlights, ON AIR.",
+   "vo": [
+    {
+     "text": "Ghost hunting shows came again and again."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "voiced",
+   "note": "Mackey close, voiced, label 2008.",
+   "vo": [
+    {
+     "text": "Mackey himself wasn't sold."
+    },
+    {
+     "text": "When I say I don't believe in it, I think they're a little disappointed.",
+     "who": "mackey"
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "vo",
+   "note": "Wrecking ball, dust, MARCH 2024 and DEC 2024.",
+   "vo": [
+    {
+     "text": "In March 2024, it closed. That December, it was demolished."
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Whatever haunted it is homeless now."
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Last call. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

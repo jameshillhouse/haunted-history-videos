@@ -1,0 +1,171 @@
+{
+ "voices": {
+  "N": 16,
+  "lucia": 10
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "House at night, glowing window, question mark.",
+   "vo": [
+    {
+     "text": "A Kansas house is famous for the ghost of a little girl. Nobody can prove she ever lived."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Small house, caption, years box.",
+   "vo": [
+    {
+     "text": "It started in Atchison, Kansas. A house on North 2nd Street, built between 1867 and 1871.",
+     "say": "It started in Atchison, Kansas. A house on North Second Street, built between eighteen sixty seven and eighteen seventy one."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Doctor at a desk, label.",
+   "vo": [
+    {
+     "text": "Locals say a doctor, Charles Finney, saw patients downstairs."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Window light fades, only a toy on the step. Legend sign.",
+   "vo": [
+    {
+     "text": "The story goes, a little girl named Sallie was brought to him very sick, and never left."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Couple with boxes, labels, 1993.",
+   "vo": [
+    {
+     "text": "In 1993, a young couple rented the house. Tony and Debra Pickman."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Tony worried on the stairs, bubble basically: Who pushed me?",
+   "vo": [
+    {
+     "text": "Tony said something scratched him, and shoved him on the stairs."
+    }
+   ]
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "TV camera in the living room, ON AIR.",
+   "vo": [
+    {
+     "text": "Then the TV show Sightings came to film. Again and again."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "TV set flipping, 2006 and 2015 boxes.",
+   "vo": [
+    {
+     "text": "More shows followed. A Haunting in 2006. Ghost Adventures in 2015."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "FOR SALE sign, $1 MILLION.",
+   "vo": [
+    {
+     "text": "In 2016, the house went up for sale for $1 million."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Price struck through, $499,000.",
+   "vo": [
+    {
+     "text": "By August, $499,000."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "Records desk, files, NO RECORD stamp.",
+   "vo": [
+    {
+     "text": "But there's no physical evidence a Sallie ever lived or died there."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "voiced",
+   "note": "Writer at a laptop, label, voiced.",
+   "vo": [
+    {
+     "text": "One researcher wrote it plainly."
+    },
+    {
+     "text": "There's no historical evidence that any of them actually occurred.",
+     "who": "lucia"
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "On paper, she never existed."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "vo",
+   "note": "Visitors on the porch at night, flashlights.",
+   "vo": [
+    {
+     "text": "And yet people still knock, hoping she answers."
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

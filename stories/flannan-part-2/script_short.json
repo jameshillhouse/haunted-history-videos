@@ -1,0 +1,190 @@
+{
+ "voices": {
+  "N": 16,
+  "harvie": 11
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "h01",
+   "kind": "vo",
+   "note": "Tower at dusk, 3 KEEPERS box, lamp sparkle.",
+   "vo": [
+    {
+     "text": "Three lighthouse keepers vanished from a rock in the Atlantic. And left their lamps ready for the night."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "h02",
+   "kind": "vo",
+   "note": "Island, caption, DEC 26.",
+   "vo": [
+    {
+     "text": "It started on Boxing Day, 1900. Eilean Mor, off the west coast of Scotland."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "h03",
+   "kind": "vo",
+   "note": "Hesperus steaming to the rock, label.",
+   "vo": [
+    {
+     "text": "The relief ship Hesperus arrived, bringing keeper Joseph Moore."
+    }
+   ]
+  },
+  {
+   "id": "h04",
+   "kind": "vo",
+   "note": "Empty landing, NO SIGN OF LIFE.",
+   "vo": [
+    {
+     "text": "There was no sign of life on the island."
+    }
+   ]
+  },
+  {
+   "id": "h05",
+   "kind": "vo",
+   "note": "Captain on deck, rocket, label.",
+   "vo": [
+    {
+     "text": "Captain Harvie sounded the horn and fired a rocket."
+    }
+   ]
+  },
+  {
+   "id": "h06",
+   "kind": "vo",
+   "note": "Rocket fades, silent tower.",
+   "vo": [
+    {
+     "text": "Nothing."
+    }
+   ],
+   "min": 1.4
+  },
+  {
+   "id": "h07",
+   "kind": "vo",
+   "note": "Gate and door, CLOSED ticks.",
+   "vo": [
+    {
+     "text": "Moore went up alone. The gate and the main door were closed."
+    }
+   ]
+  },
+  {
+   "id": "h08",
+   "kind": "vo",
+   "note": "Lamp room, sparkles.",
+   "vo": [
+    {
+     "text": "Inside, the lamps were trimmed and ready. The lens and machinery, cleaned."
+    }
+   ]
+  },
+  {
+   "id": "h09",
+   "kind": "vo",
+   "note": "Wall clock, STOPPED.",
+   "vo": [
+    {
+     "text": "The clock had stopped."
+    }
+   ]
+  },
+  {
+   "id": "h10",
+   "kind": "vo",
+   "note": "Bunk room, nobody.",
+   "vo": [
+    {
+     "text": "The beds were unmade."
+    }
+   ]
+  },
+  {
+   "id": "h11",
+   "kind": "vo",
+   "note": "Pegs: two empty, one coat, 2 GONE box.",
+   "vo": [
+    {
+     "text": "Two sets of outdoor clothing were gone. One set of oilskins was still there."
+    }
+   ]
+  },
+  {
+   "id": "h12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Someone had gone out without his coat."
+    }
+   ]
+  },
+  {
+   "id": "h13",
+   "kind": "vo",
+   "note": "Sailors searching, NO TRACE.",
+   "vo": [
+    {
+     "text": "The crew searched the island. No trace of the men."
+    }
+   ]
+  },
+  {
+   "id": "h14",
+   "kind": "voiced",
+   "note": "Harvie close, voiced.",
+   "vo": [
+    {
+     "text": "A dreadful accident has happened at Flannans.",
+     "who": "harvie"
+    }
+   ]
+  },
+  {
+   "id": "h15",
+   "kind": "voiced",
+   "note": "Telegram types on.",
+   "vo": [
+    {
+     "text": "The three Keepers, Ducat, Marshall and the occasional have disappeared from the island.",
+     "who": "harvie",
+     "say": "The three Keepers, Ducat, Marshall and the occasional, have disappeared from the island."
+    }
+   ]
+  },
+  {
+   "id": "h16",
+   "kind": "vo",
+   "note": "Four men at the lit tower at night, 4 MEN box.",
+   "vo": [
+    {
+     "text": "Moore stayed on the rock with a buoymaster and two seamen, to keep the light burning."
+    }
+   ]
+  },
+  {
+   "id": "h17",
+   "kind": "mascot",
+   "note": "Host CTA, PART 3 sign.",
+   "vo": [
+    {
+     "text": "Next time: what they found at the west landing. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
