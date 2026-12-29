@@ -1,0 +1,175 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "r01",
+   "kind": "vo",
+   "note": "Car at night, girl in back seat, gate.",
+   "vo": [
+    {
+     "text": "A girl in a white dress gets a ride home from a dance. Then she vanishes at a cemetery gate."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "r02",
+   "kind": "vo",
+   "note": "Road at night, caption.",
+   "vo": [
+    {
+     "text": "It started in the 1930s, on Archer Avenue, just southwest of Chicago."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "r03",
+   "kind": "vo",
+   "note": "Spotlight on Mary (ghostly), label.",
+   "vo": [
+    {
+     "text": "The story goes like this. A blonde in a white party dress and dancing shoes."
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "kind": "vo",
+   "note": "Ballroom, dancers, sign.",
+   "vo": [
+    {
+     "text": "She dances all night at a ballroom on Archer."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "kind": "vo",
+   "note": "Car door, bubble.",
+   "vo": [
+    {
+     "text": "Then she asks a young man for a ride."
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "kind": "vo",
+   "note": "Palus driving, label, ICE COLD.",
+   "vo": [
+    {
+     "text": "In 1939, a man named Jerry Palus said he drove her. He said her hands were as cold as ice."
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "kind": "vo",
+   "note": "Car stops at the gates.",
+   "vo": [
+    {
+     "text": "Near Resurrection Cemetery, she asks to get out."
+    }
+   ]
+  },
+  {
+   "id": "r08",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "And she's gone."
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "kind": "vo",
+   "note": "Panels of drivers, shocked.",
+   "vo": [
+    {
+     "text": "Drivers have told versions of this for decades."
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "vo",
+   "note": "Gate close, bent bars, AUG 1976.",
+   "vo": [
+    {
+     "text": "In August 1976, two bars of the cemetery gate were found bent apart."
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "vo",
+   "note": "Bubble MARY? vs truck.",
+   "vo": [
+    {
+     "text": "Locals said Mary did it. The cemetery said a truck hit the fence."
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "vo",
+   "note": "Two question cards.",
+   "vo": [
+    {
+     "text": "So who was she? A girl killed in 1927? A young woman in 1934?"
+    }
+   ]
+  },
+  {
+   "id": "r13",
+   "kind": "vo",
+   "note": "Stamp UNPROVEN.",
+   "vo": [
+    {
+     "text": "No one has ever proved it."
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "vo",
+   "note": "Book of folklore, label.",
+   "vo": [
+    {
+     "text": "Folklorists call it the vanishing hitchhiker, a story centuries old."
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "vo",
+   "note": "Bar counter, glass waiting.",
+   "vo": [
+    {
+     "text": "Still, a bar across the road sets out a Bloody Mary for her."
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "If you see a girl in white on Archer Avenue, maybe keep driving. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

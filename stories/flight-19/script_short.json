@@ -1,0 +1,202 @@
+{
+ "voices": {
+  "N": 16,
+  "taylor": 12,
+  "student": 13
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "f01",
+   "kind": "vo",
+   "note": "Five planes into cloud, 5 + 1.",
+   "vo": [
+    {
+     "text": "Five Navy bombers vanished off Florida. Then the plane sent to find them vanished too."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "f02",
+   "kind": "vo",
+   "note": "Airfield, caption.",
+   "vo": [
+    {
+     "text": "It started on December 5, 1945, at Naval Air Station Fort Lauderdale."
+    }
+   ],
+   "min": 2.4
+  },
+  {
+   "id": "f03",
+   "kind": "vo",
+   "note": "Five planes on the line, 5 PLANES / 14 MEN.",
+   "vo": [
+    {
+     "text": "Five Avenger torpedo bombers. 14 men. A routine training flight."
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "kind": "vo",
+   "note": "Spotlight Taylor, label.",
+   "vo": [
+    {
+     "text": "The leader was Lieutenant Charles Taylor."
+    }
+   ]
+  },
+  {
+   "id": "f05",
+   "kind": "vo",
+   "note": "Planes over the sea, radio waves.",
+   "vo": [
+    {
+     "text": "After bombing practice, the radio crackled."
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "kind": "voiced",
+   "note": "Cockpit close, compass spinning.",
+   "vo": [
+    {
+     "text": "Both my compasses are out.",
+     "who": "taylor"
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "kind": "voiced",
+   "note": "Taylor close, map thought bubble with Keys.",
+   "vo": [
+    {
+     "text": "I am sure I'm in the Keys.",
+     "who": "taylor"
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "kind": "vo",
+   "note": "Map, zigzag course line.",
+   "vo": [
+    {
+     "text": "He thought they were south of Florida. He turned them again and again."
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "kind": "voiced",
+   "note": "Student pilot close, voiced.",
+   "vo": [
+    {
+     "text": "If we could just fly west, we could get home.",
+     "who": "student"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "kind": "vo",
+   "note": "Sunset to dusk, fuel gauge falling.",
+   "vo": [
+    {
+     "text": "The sun went down. The fuel ran low."
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "kind": "voiced",
+   "note": "Taylor close at night, 10 GALLONS.",
+   "vo": [
+    {
+     "text": "When the first plane drops below ten gallons, we all go down together.",
+     "who": "taylor"
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "Then, nothing."
+    }
+   ]
+  },
+  {
+   "id": "f13",
+   "kind": "vo",
+   "note": "Flying boat takes off, 13 MEN.",
+   "vo": [
+    {
+     "text": "That evening a Mariner flying boat went out to search, with 13 men aboard."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "f14",
+   "kind": "vo",
+   "note": "Radar blip gone; ship crew sees a glow far off.",
+   "vo": [
+    {
+     "text": "It vanished from radar. A passing ship saw flames on the sea."
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "kind": "vo",
+   "note": "Empty sea, 27 MEN / NO WRECKAGE.",
+   "vo": [
+    {
+     "text": "27 men were lost. No wreckage or bodies were ever found."
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "kind": "vo",
+   "note": "Report stamp swap: CAUSES UNKNOWN.",
+   "vo": [
+    {
+     "text": "The Navy blamed Taylor. His mother fought it, and the cause became unknown."
+    }
+   ]
+  },
+  {
+   "id": "f17",
+   "kind": "vo",
+   "note": "Magazine with a triangle on the map, 1964.",
+   "vo": [
+    {
+     "text": "In 1964, a magazine writer gave the sea a name. The Bermuda Triangle."
+    }
+   ]
+  },
+  {
+   "id": "f18",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history. And check your compass."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

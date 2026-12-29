@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "N": 16,
+  "muirhead": 17
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "p01",
+   "kind": "vo",
+   "note": "Island, 3 KEEPERS, 110 FT.",
+   "vo": [
+    {
+     "text": "Three lighthouse keepers vanished. The best clue was 110 feet above the sea."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p02",
+   "kind": "vo",
+   "note": "Muirhead at the landing, DEC 29, label.",
+   "vo": [
+    {
+     "text": "It started on December 29, 1900, when Superintendent Robert Muirhead reached Eilean Mor."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Logbook, LAST ENTRY DEC 13.",
+   "vo": [
+    {
+     "text": "The keepers' log stopped at December 13."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "kind": "vo",
+   "note": "Slate, 9 A.M., DEC 15.",
+   "vo": [
+    {
+     "text": "A slate ran on to 9 a.m. on the 15th."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "kind": "vo",
+   "note": "70 FT measure.",
+   "vo": [
+    {
+     "text": "At the west landing, the crane platform sits 70 feet above the sea."
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "kind": "vo",
+   "note": "Twisted railings punch.",
+   "vo": [
+    {
+     "text": "Its iron railings were twisted."
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "kind": "vo",
+   "note": "Stone on the path, OVER A TON.",
+   "vo": [
+    {
+     "text": "A stone of over a ton had been knocked loose."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "kind": "vo",
+   "note": "110 FT, GONE.",
+   "vo": [
+    {
+     "text": "A rope box in a crevice 110 feet up was gone."
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "kind": "vo",
+   "note": "Buoy hook, torn ropes.",
+   "vo": [
+    {
+     "text": "At that height, the sea had torn off a life buoy."
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "kind": "vo",
+   "note": "Two keepers walk down, SAT DEC 15.",
+   "vo": [
+    {
+     "text": "Ducat and Marshall had gone out in sea boots and waterproofs."
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "kind": "vo",
+   "note": "McArthur in shirt sleeves at the door.",
+   "vo": [
+    {
+     "text": "McArthur went out in his shirt sleeves.",
+     "say": "MacArthur went out in his shirt sleeves."
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "kind": "voiced",
+   "note": "Muirhead close, voiced.",
+   "vo": [
+    {
+     "text": "An unexpectedly large roller had come up on the island,",
+     "who": "muirhead"
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "kind": "voiced",
+   "note": "Wave over the empty landing; nobody shown.",
+   "vo": [
+    {
+     "text": "and a large body of water going up higher than where they were and coming down upon them had swept them away with resistless force.",
+     "who": "muirhead"
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "kind": "vo",
+   "note": "Calm sea, island.",
+   "vo": [
+    {
+     "text": "No trace of them was ever found."
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "kind": "mascot",
+   "note": "Host CTA, PART 4 sign.",
+   "vo": [
+    {
+     "text": "Next: how a poem and a fake logbook made the legend. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
