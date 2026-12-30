@@ -1,0 +1,179 @@
+{
+ "voices": {
+  "N": 16,
+  "caroline": 3
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "r01",
+   "kind": "vo",
+   "note": "Inn at night, ~20 GHOSTS, knock.",
+   "vo": [
+    {
+     "text": "Its owner said this house had about twenty ghosts. Even he knocked before entering one room."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "r02",
+   "kind": "vo",
+   "note": "Town street, caption.",
+   "vo": [
+    {
+     "text": "It started in Wotton-under-Edge, in Gloucestershire, England."
+    }
+   ]
+  },
+  {
+   "id": "r03",
+   "kind": "vo",
+   "note": "Inn exterior, sign, 1145?",
+   "vo": [
+    {
+     "text": "The Ancient Ram Inn. The story goes it was built in 1145."
+    }
+   ]
+  },
+  {
+   "id": "r04",
+   "kind": "vo",
+   "note": "Pub, c.1820, CLOSED 1960s.",
+   "vo": [
+    {
+     "text": "By about 1820 it was a pub. It closed in the 1960s."
+    }
+   ]
+  },
+  {
+   "id": "r05",
+   "kind": "vo",
+   "note": "Humphries with keys, label, 1968.",
+   "vo": [
+    {
+     "text": "In 1968, John Humphries bought it from a brewery.",
+     "say": "In 1968, John Humphreys bought it from a brewery."
+    }
+   ]
+  },
+  {
+   "id": "r06",
+   "kind": "vo",
+   "note": "Sign MOST HAUNTED, ghosts pop.",
+   "vo": [
+    {
+     "text": "The family called it the most haunted building in England."
+    }
+   ]
+  },
+  {
+   "id": "r07",
+   "kind": "vo",
+   "note": "Inn over dark ground, legend.",
+   "vo": [
+    {
+     "text": "The story goes it was built over a pagan burial ground."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "r08",
+   "kind": "vo",
+   "note": "Bishop's Room door, Humphries knocking.",
+   "vo": [
+    {
+     "text": "The worst, they said, was the Bishop's Room. He would not spend a night in there."
+    }
+   ]
+  },
+  {
+   "id": "r09",
+   "kind": "vo",
+   "note": "Humphries in chair, cast, 2016, 87.",
+   "vo": [
+    {
+     "text": "In 2016, at 87, he broke his leg and needed carers."
+    }
+   ]
+  },
+  {
+   "id": "r10",
+   "kind": "vo",
+   "note": "Two carers at the door, holding hands.",
+   "vo": [
+    {
+     "text": "They agreed to come, but only in pairs."
+    }
+   ]
+  },
+  {
+   "id": "r11",
+   "kind": "voiced",
+   "note": "Caroline close, voiced, label.",
+   "vo": [
+    {
+     "text": "People get a strong presence on their chest and can't get out of bed.",
+     "who": "caroline"
+    }
+   ]
+  },
+  {
+   "id": "r12",
+   "kind": "vo",
+   "note": "Archaeologist with timber rings.",
+   "vo": [
+    {
+     "text": "Then a buildings archaeologist looked at the tree-ring dating."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "r13",
+   "kind": "vo",
+   "note": "1145 -> 1495 compare.",
+   "vo": [
+    {
+     "text": "Its timbers were cut in the winter of 1495."
+    }
+   ]
+  },
+  {
+   "id": "r14",
+   "kind": "vo",
+   "note": "Record book, NO CEMETERY.",
+   "vo": [
+    {
+     "text": "And no pagan cemetery shows up in the archaeological records."
+    }
+   ]
+  },
+  {
+   "id": "r15",
+   "kind": "vo",
+   "note": "Inn, ghosts, 350 YEARS YOUNGER.",
+   "vo": [
+    {
+     "text": "So maybe twenty ghosts. Just in a house 350 years younger than its legend."
+    }
+   ]
+  },
+  {
+   "id": "r16",
+   "kind": "mascot",
+   "note": "Host CTA.",
+   "vo": [
+    {
+     "text": "Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

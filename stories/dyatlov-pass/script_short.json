@@ -1,0 +1,180 @@
+{
+ "voices": {
+  "N": 16,
+  "puzrin": 12,
+  "gaume": 13
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "d01",
+   "kind": "vo",
+   "note": "Tent at night, slit, -30 C.",
+   "vo": [
+    {
+     "text": "Nine hikers cut their way out of their own tent at night, in minus 30. For decades, nobody knew why."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "d02",
+   "kind": "vo",
+   "note": "Snowy mountains, caption.",
+   "vo": [
+    {
+     "text": "It started in the northern Ural Mountains, in 1959."
+    }
+   ]
+  },
+  {
+   "id": "d03",
+   "kind": "vo",
+   "note": "Spot Dyatlov, label, 23.",
+   "vo": [
+    {
+     "text": "A ski group from the Ural Polytechnic Institute, led by Igor Dyatlov, 23."
+    }
+   ]
+  },
+  {
+   "id": "d04",
+   "kind": "vo",
+   "note": "Yudin skiing away, label.",
+   "vo": [
+    {
+     "text": "One member, Yuri Yudin, turned back. He never saw his classmates again."
+    }
+   ]
+  },
+  {
+   "id": "d05",
+   "kind": "vo",
+   "note": "Tent on the slope, FEB 1, sign.",
+   "vo": [
+    {
+     "text": "On February 1, the other nine camped on a mountain locally known as Dead Mountain."
+    }
+   ]
+  },
+  {
+   "id": "d06",
+   "kind": "vo",
+   "note": "Tent close, slit from inside.",
+   "vo": [
+    {
+     "text": "That night, the tent was cut open from the inside."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "d07",
+   "kind": "vo",
+   "note": "Footprints downhill, socks, 1 MILE.",
+   "vo": [
+    {
+     "text": "They fled toward the trees, a mile or so downhill. Some in just their socks."
+    }
+   ]
+  },
+  {
+   "id": "d08",
+   "kind": "vo",
+   "note": "Search party at tent, FEB 26.",
+   "vo": [
+    {
+     "text": "Searchers found the tent on February 26. None of the nine survived."
+    }
+   ]
+  },
+  {
+   "id": "d09",
+   "kind": "vo",
+   "note": "Document stamp.",
+   "vo": [
+    {
+     "text": "The Soviet verdict? A compelling natural force."
+    }
+   ]
+  },
+  {
+   "id": "d10",
+   "kind": "vo",
+   "note": "Three panels.",
+   "vo": [
+    {
+     "text": "Theories followed. A yeti. Military tests. Aliens."
+    }
+   ]
+  },
+  {
+   "id": "d11",
+   "kind": "vo",
+   "note": "Prosecutor, AVALANCHE, 2020.",
+   "vo": [
+    {
+     "text": "In 2020, Russian prosecutors said it was an avalanche."
+    }
+   ]
+  },
+  {
+   "id": "d12",
+   "kind": "vo",
+   "note": "Two scientists, labels, 2021.",
+   "vo": [
+    {
+     "text": "In 2021, scientists Johan Gaume and Alexander Puzrin showed how."
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "kind": "vo",
+   "note": "Cross-section: cut, slab slides.",
+   "vo": [
+    {
+     "text": "The group had cut into the slope to pitch the tent. Hours later, a slab of snow broke loose."
+    }
+   ]
+  },
+  {
+   "id": "d14",
+   "kind": "voiced",
+   "note": "Puzrin close, voiced.",
+   "vo": [
+    {
+     "text": "If they hadn't made a cut in the slope, nothing would have happened.",
+     "who": "puzrin"
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "d15",
+   "kind": "voiced",
+   "note": "Gaume close, voiced.",
+   "vo": [
+    {
+     "text": "We do not claim to have solved the Dyatlov Pass mystery,",
+     "who": "gaume"
+    }
+   ]
+  },
+  {
+   "id": "d16",
+   "kind": "mascot",
+   "note": "Host CTA, DYATLOV PASS sign.",
+   "vo": [
+    {
+     "text": "The pass is now named after Dyatlov. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

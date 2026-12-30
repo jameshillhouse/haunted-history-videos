@@ -1,0 +1,160 @@
+{
+ "voices": {
+  "N": 16,
+  "gibson": 11
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "q01",
+   "kind": "vo",
+   "note": "Island, 3 KEEPERS, POEM + FAKE LOG.",
+   "vo": [
+    {
+     "text": "Three lighthouse keepers vanished in 1900. A poem and a fake logbook made them famous."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "q02",
+   "kind": "vo",
+   "note": "Island at dusk, caption, NO TRACE.",
+   "vo": [
+    {
+     "text": "It started on Eilean Mor, in December 1900. Three men gone, and no trace of them."
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "kind": "vo",
+   "note": "Three panels pop.",
+   "vo": [
+    {
+     "text": "The theories piled up. A sea serpent. Foreign spies. Pirates."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "q04",
+   "kind": "vo",
+   "note": "Ghost over the rocks.",
+   "vo": [
+    {
+     "text": "Locals spoke of a ghost, the Phantom of the Seven Hunters."
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "kind": "vo",
+   "note": "Gibson, label, 1912 box.",
+   "vo": [
+    {
+     "text": "In 1912, the poet Wilfrid Wilson Gibson published a ballad called Flannan Isle."
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "kind": "voiced",
+   "note": "Gibson close, voiced poem line.",
+   "vo": [
+    {
+     "text": "But a door ajar, and an untouched meal,",
+     "who": "gibson"
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "kind": "vo",
+   "note": "Poem page, NOT IN THE REPORT stamp.",
+   "vo": [
+    {
+     "text": "And an overtoppled chair. None of it was in the keeper's report.",
+     "say": "And an over toppled chair. None of it was in the keeper's report."
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "kind": "vo",
+   "note": "Gaddis, book 1965.",
+   "vo": [
+    {
+     "text": "In 1965, paranormal author Vincent Gaddis printed the keepers' final log."
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "kind": "vo",
+   "note": "Fake log, three bubbles.",
+   "vo": [
+    {
+     "text": "Gales. McArthur crying. All three men praying.",
+     "say": "Gales. MacArthur crying. All three men praying."
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "kind": "vo",
+   "note": "Log line typed.",
+   "vo": [
+    {
+     "text": "And the last line. Storm ended, sea calm. God is over all."
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "kind": "vo",
+   "note": "Magazine 1929, FAKE NAME? stamp.",
+   "vo": [
+    {
+     "text": "He said it came from a 1929 story by an Ernest Fallon. Almost certainly a fake name."
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "kind": "vo",
+   "note": "Dash, FICTION stamp.",
+   "vo": [
+    {
+     "text": "Researcher Mike Dash showed the log entries were fiction."
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "kind": "vo",
+   "note": "Slate, chalk lines.",
+   "vo": [
+    {
+     "text": "The real slate said: The lamp was cleaned. The fountain full. Blinds on the windows."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "q14",
+   "kind": "mascot",
+   "note": "Host CTA, PART 5 sign.",
+   "vo": [
+    {
+     "text": "Next: what the real records say. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
