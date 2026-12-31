@@ -1,0 +1,164 @@
+{
+ "voices": {
+  "N": 16
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "p01",
+   "kind": "vo",
+   "note": "Island at dusk, 3 KEEPERS, legends vs ledger.",
+   "vo": [
+    {
+     "text": "Three lighthouse keepers vanished in 1900. The legends shout. The paperwork whispers."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p02",
+   "kind": "vo",
+   "note": "Island, steamer, caption, DEC 26 1900.",
+   "vo": [
+    {
+     "text": "It started on Eilean Mor. On December 26, 1900, the relief boat found nobody."
+    }
+   ]
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Three keepers fade out, name labels.",
+   "vo": [
+    {
+     "text": "James Ducat, Thomas Marshall and Donald McArthur were gone.",
+     "say": "James Ducat, Thomas Marshall and Donald MacArthur were gone."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "kind": "vo",
+   "note": "Empty landing, waves.",
+   "vo": [
+    {
+     "text": "No bodies were ever found."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p05",
+   "kind": "vo",
+   "note": "Register page, red line.",
+   "vo": [
+    {
+     "text": "So the register says, in red ink: Disappeared, on or about 15 December 1900."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "kind": "vo",
+   "note": "Death register, PROBABLY DROWNING stamp.",
+   "vo": [
+    {
+     "text": "The death records for Ducat and Marshall give one cause. Probably drowning."
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "kind": "vo",
+   "note": "Families on the shore.",
+   "vo": [
+    {
+     "text": "Ducat left a wife and four children. McArthur, a wife and two. Marshall was unmarried.",
+     "say": "Ducat left a wife and four children. MacArthur, a wife and two. Marshall was unmarried."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "p08",
+   "kind": "vo",
+   "note": "Letter, MARCH 1901 stamp.",
+   "vo": [
+    {
+     "text": "In March 1901, the Board of Trade approved pensions for the Ducats, and gratuities for both families."
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "kind": "vo",
+   "note": "Archive desk, NRS sign.",
+   "vo": [
+    {
+     "text": "And that spooky logbook? The National Records of Scotland say this."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "kind": "vo",
+   "note": "Typed quote on a document.",
+   "vo": [
+    {
+     "text": "We do not hold the log book for the Flannan Islands Lighthouse."
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "kind": "vo",
+   "note": "Lamp room machine, date card.",
+   "vo": [
+    {
+     "text": "On September 28, 1971, the light went automatic. No keepers live on the rock now."
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "kind": "vo",
+   "note": "Ghost faint over the rocks.",
+   "vo": [
+    {
+     "text": "Locals once blamed the Phantom of the Seven Hunters."
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "kind": "silent",
+   "note": "Flashback montage: gate, clock, slate, landing.",
+   "min": 3.0
+  },
+  {
+   "id": "p14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The mystery ends in a ledger, not a legend."
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "kind": "mascot",
+   "note": "Host CTA, THE END sign.",
+   "vo": [
+    {
+     "text": "That's the whole Flannan Isles story. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

@@ -1,0 +1,170 @@
+{
+ "voices": {
+  "N": 16,
+  "sailor": 13
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "w01",
+   "kind": "vo",
+   "note": "Ship at sea, two faint faces in the wake, camera.",
+   "vo": [
+    {
+     "text": "Two sailors were buried at sea. The story goes, their faces followed the ship. And a camera caught them."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "w02",
+   "kind": "vo",
+   "note": "Tanker at sea, caption, company sign.",
+   "vo": [
+    {
+     "text": "It started on the oil tanker SS Watertown, run by the Cities Service Company, in late 1924."
+    }
+   ]
+  },
+  {
+   "id": "w03",
+   "kind": "vo",
+   "note": "Two sailors, labels, tank hatch with fumes.",
+   "vo": [
+    {
+     "text": "Two crewmen, James Courtney and Michael Meehan, were overcome by gas fumes in one of the ship's tanks.",
+     "say": "Two crewmen, James Courtney and Michael Meehan, were overcome by gas fumes in one of the ship's tanks."
+    }
+   ]
+  },
+  {
+   "id": "w04",
+   "kind": "vo",
+   "note": "Ship at dusk, flag at half-mast.",
+   "vo": [
+    {
+     "text": "Neither man survived. They were buried at sea."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "w05",
+   "kind": "vo",
+   "note": "Wake with two foam faces.",
+   "vo": [
+    {
+     "text": "Then, the story goes, the crew saw two faces in the waves. Following the ship. Day after day."
+    }
+   ]
+  },
+  {
+   "id": "w06",
+   "kind": "voiced",
+   "note": "Sailor at the rail, turns away (comic).",
+   "vo": [
+    {
+     "text": "Nope. I am not looking at that.",
+     "who": "sailor"
+    }
+   ]
+  },
+  {
+   "id": "w07",
+   "kind": "vo",
+   "note": "Captain with box camera, label, 6 PHOTOS.",
+   "vo": [
+    {
+     "text": "The legend says Captain Keith Tracy took six photographs."
+    }
+   ]
+  },
+  {
+   "id": "w08",
+   "kind": "vo",
+   "note": "Six prints pop, last has faces.",
+   "vo": [
+    {
+     "text": "Five showed only water. The sixth showed two faces."
+    }
+   ]
+  },
+  {
+   "id": "w09",
+   "kind": "vo",
+   "note": "Company magazine, 10 YEARS LATER.",
+   "vo": [
+    {
+     "text": "But the photo first appeared about ten years later, in the oil company's own magazine."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "w10",
+   "kind": "vo",
+   "note": "Two researchers, labels, magnifier.",
+   "vo": [
+    {
+     "text": "Researcher Blake Smith dug in, with help from Joe Nickell."
+    }
+   ]
+  },
+  {
+   "id": "w11",
+   "kind": "vo",
+   "note": "Ship side with a 7 FT face ruler.",
+   "vo": [
+    {
+     "text": "By his measurements, those faces would be about seven feet tall."
+    }
+   ]
+  },
+  {
+   "id": "w12",
+   "kind": "vo",
+   "note": "Empty archive box, DESTROYED.",
+   "vo": [
+    {
+     "text": "The ship's deck logs? Destroyed."
+    }
+   ]
+  },
+  {
+   "id": "w13",
+   "kind": "vo",
+   "note": "Photo with brush, RETOUCHED stamp.",
+   "vo": [
+    {
+     "text": "His verdict: the photo was almost certainly retouched.",
+     "say": "His verdict: the photo was almost certainly re touched."
+    }
+   ]
+  },
+  {
+   "id": "w14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The sailors were real. The faces, probably paint."
+    }
+   ]
+  },
+  {
+   "id": "w15",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Two men really died out there. Remember them, not the photo. Follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
