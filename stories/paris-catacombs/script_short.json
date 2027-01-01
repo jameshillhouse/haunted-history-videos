@@ -1,0 +1,169 @@
+{
+ "voices": {
+  "N": 16,
+  "neigh": 9
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "p01",
+   "kind": "vo",
+   "note": "Street above, tunnel of skulls below, 6 MILLION.",
+   "vo": [
+    {
+     "text": "Paris fixed a cemetery problem by putting more than 6 million people under its own streets."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "p02",
+   "kind": "vo",
+   "note": "Street collapsing, sign RUE DE L'ENFER, 300 M.",
+   "vo": [
+    {
+     "text": "It started in 1774, when the Rue de l'Enfer caved in. Road to Hell. 300 meters, swallowed.",
+     "say": "It started in 1774, when the roo duh lawn fair caved in. Road to Hell. 300 meters, swallowed."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p03",
+   "kind": "vo",
+   "note": "Cross-section quarries; inspector with lamp, 1777.",
+   "vo": [
+    {
+     "text": "Under it were old limestone quarries. In 1777, King Louis the Sixteenth ordered them shored up."
+    }
+   ]
+  },
+  {
+   "id": "p04",
+   "kind": "vo",
+   "note": "Packed churchyard, 10 CENTURIES.",
+   "vo": [
+    {
+     "text": "Meanwhile, the Holy Innocents cemetery had been used for nearly ten centuries."
+    }
+   ]
+  },
+  {
+   "id": "p05",
+   "kind": "vo",
+   "note": "Cellar wall crack, green gas, neighbours.",
+   "vo": [
+    {
+     "text": "In spring 1780, neighbours got sick. Gas from the graves had burst through their cellar walls."
+    }
+   ]
+  },
+  {
+   "id": "p06",
+   "kind": "voiced",
+   "note": "Neighbour holding nose, voiced (comic).",
+   "vo": [
+    {
+     "text": "Does anyone else smell that?",
+     "who": "neigh"
+    }
+   ]
+  },
+  {
+   "id": "p07",
+   "kind": "vo",
+   "note": "Night, torches, carts, 1785.",
+   "vo": [
+    {
+     "text": "It was shut. From December 1785, the dead were dug up at night, by torchlight."
+    }
+   ]
+  },
+  {
+   "id": "p08",
+   "kind": "vo",
+   "note": "Tunnel entrance, priest blessing, date card.",
+   "vo": [
+    {
+     "text": "On April 7, 1786, the old quarries were blessed as the city's ossuary."
+    }
+   ]
+  },
+  {
+   "id": "p09",
+   "kind": "vo",
+   "note": "Stat card 6 MILLION over stacked bones.",
+   "vo": [
+    {
+     "text": "More than 6 million people ended up here."
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "kind": "vo",
+   "note": "Inspector arranging cartoon skull wall, label.",
+   "vo": [
+    {
+     "text": "From 1810, an inspector stacked them into neat walls of skulls and bones."
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "kind": "vo",
+   "note": "Map of tunnels: 1.5 KM vs 300 KM.",
+   "vo": [
+    {
+     "text": "But only 1.5 kilometers of the 300 kilometers of tunnels hold bones."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "p12",
+   "kind": "vo",
+   "note": "Tunnel ceiling, black line, lost tourist.",
+   "vo": [
+    {
+     "text": "A black line on the ceiling guides anyone who gets separated."
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "kind": "vo",
+   "note": "Police torch finds a screen and chairs, 1955, 2004.",
+   "vo": [
+    {
+     "text": "Going off route has been illegal since 1955. In 2004, police found a secret cinema down there."
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "The dead have had visitors since 1809."
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Stay on the black line, and follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

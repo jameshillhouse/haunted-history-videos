@@ -1,0 +1,158 @@
+{
+ "voices": {
+  "N": 16,
+  "driver": 12
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "i01",
+   "kind": "vo",
+   "note": "Sealed tunnel mouth at night, glowing sign beyond.",
+   "vo": [
+    {
+     "text": "In Japan, a tunnel is sealed with concrete. The story goes, past it is a village where the constitution doesn't apply."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "i02",
+   "kind": "vo",
+   "note": "Mountain road, tunnel, caption Fukuoka, 1949.",
+   "vo": [
+    {
+     "text": "It started in Fukuoka, in 1949, when the old Inunaki Tunnel opened."
+    }
+   ]
+  },
+  {
+   "id": "i03",
+   "kind": "vo",
+   "note": "Valley at dusk, dog silhouette howling, label.",
+   "vo": [
+    {
+     "text": "The valley was called Inunaki Dani. Howling Dog Valley."
+    }
+   ]
+  },
+  {
+   "id": "i04",
+   "kind": "vo",
+   "note": "Two tunnels, blocks stack up, 1975.",
+   "vo": [
+    {
+     "text": "In 1975, a new tunnel opened nearby, and the old one was walled off."
+    }
+   ]
+  },
+  {
+   "id": "i05",
+   "kind": "vo",
+   "note": "Map with a blank spot and a question mark.",
+   "vo": [
+    {
+     "text": "Then the legend moved in: a side road past the old tunnel, to a village that isn't on any map."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "i06",
+   "kind": "vo",
+   "note": "Handwritten wooden sign close-up.",
+   "vo": [
+    {
+     "text": "At its edge, a handwritten sign. The Japanese constitution is not in effect past here."
+    }
+   ]
+  },
+  {
+   "id": "i07",
+   "kind": "voiced",
+   "note": "Driver in car reading the sign, voiced (comic).",
+   "vo": [
+    {
+     "text": "Cool. Cool cool cool. I'll turn around.",
+     "who": "driver"
+    }
+   ]
+  },
+  {
+   "id": "i08",
+   "kind": "vo",
+   "note": "Car stalled, phone NO SIGNAL, eyes in the trees.",
+   "vo": [
+    {
+     "text": "The story goes, your car stalls, your phone dies, and the villagers don't like visitors."
+    }
+   ]
+  },
+  {
+   "id": "i09",
+   "kind": "vo",
+   "note": "Old computer monitor, letter, 1999.",
+   "vo": [
+    {
+     "text": "The tale spread online in 1999, in a letter titled The Village in Japan That Isn't Part of Japan."
+    }
+   ]
+  },
+  {
+   "id": "i10",
+   "kind": "vo",
+   "note": "Old village of thatched houses, 1691.",
+   "vo": [
+    {
+     "text": "But there really was a village here. Inunakidani, founded in 1691."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "i11",
+   "kind": "vo",
+   "note": "Merge arrow 1889, then water rises over the valley.",
+   "vo": [
+    {
+     "text": "In 1889 it merged into a neighbouring village. Later, a dam reservoir covered the site."
+    }
+   ]
+  },
+  {
+   "id": "i12",
+   "kind": "vo",
+   "note": "Reservoir surface, roof tips under water.",
+   "vo": [
+    {
+     "text": "So the village is real. You just can't drive to it."
+    }
+   ]
+  },
+  {
+   "id": "i13",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "It's underwater."
+    }
+   ]
+  },
+  {
+   "id": "i14",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Leave the concrete alone. And follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}

@@ -1,0 +1,180 @@
+{
+ "voices": {
+  "N": 16,
+  "repo": 11,
+  "rep": 13
+ },
+ "gap": [
+  0.3,
+  0.6
+ ],
+ "shots": [
+  {
+   "id": "f01",
+   "kind": "vo",
+   "note": "Plane cabin, two pale figures in uniform.",
+   "vo": [
+    {
+     "text": "After a 1972 crash, airline crews said two of the dead kept showing up for work."
+    }
+   ],
+   "mood": "mystery"
+  },
+  {
+   "id": "f02",
+   "kind": "vo",
+   "note": "Night sky, plane, route line, caption.",
+   "vo": [
+    {
+     "text": "It started on December 29, 1972, on Flight 401 from New York to Miami."
+    }
+   ]
+  },
+  {
+   "id": "f03",
+   "kind": "vo",
+   "note": "Cockpit, three crew staring at a small light.",
+   "vo": [
+    {
+     "text": "Near Miami, a landing gear light went wrong, and the crew focused on it."
+    }
+   ]
+  },
+  {
+   "id": "f04",
+   "kind": "vo",
+   "note": "Altimeter needle dropping, AUTOPILOT OFF.",
+   "vo": [
+    {
+     "text": "The autopilot was knocked off, and nobody noticed the plane going down."
+    }
+   ],
+   "mood": "tense"
+  },
+  {
+   "id": "f05",
+   "kind": "vo",
+   "note": "Dark swamp under the moon, numbers card.",
+   "vo": [
+    {
+     "text": "It came down in the Everglades before midnight. 101 of the 176 aboard died."
+    }
+   ]
+  },
+  {
+   "id": "f06",
+   "kind": "vo",
+   "note": "Two crew on spotlight, name labels.",
+   "vo": [
+    {
+     "text": "Among them, Captain Bob Loft and flight engineer Don Repo."
+    }
+   ]
+  },
+  {
+   "id": "f07",
+   "kind": "vo",
+   "note": "Crate of parts, oven installed in a galley.",
+   "vo": [
+    {
+     "text": "Then the stories began: parts saved from the wreck supposedly went into other planes. Like a galley oven."
+    }
+   ]
+  },
+  {
+   "id": "f08",
+   "kind": "vo",
+   "note": "Galley, attendant shocked, pale face in oven glass.",
+   "vo": [
+    {
+     "text": "A flight attendant said she saw Repo's face in the oven window, saying:"
+    }
+   ]
+  },
+  {
+   "id": "f09",
+   "kind": "voiced",
+   "note": "Ghost face close, voiced (claimed line from Fuller's book).",
+   "vo": [
+    {
+     "text": "Watch out for fire on this airplane.",
+     "who": "repo"
+    }
+   ]
+  },
+  {
+   "id": "f10",
+   "kind": "vo",
+   "note": "Captain and two attendants, pale figure fades, CANCELLED.",
+   "vo": [
+    {
+     "text": "Another tale: a captain saw Loft, watched him vanish, and cancelled the flight."
+    }
+   ]
+  },
+  {
+   "id": "f11",
+   "kind": "vo",
+   "note": "Book cover, generic, 1976.",
+   "vo": [
+    {
+     "text": "A 1976 book, The Ghost of Flight 401, made the sightings famous."
+    }
+   ]
+  },
+  {
+   "id": "f12",
+   "kind": "vo",
+   "note": "CEO at desk, bubble GARBAGE.",
+   "vo": [
+    {
+     "text": "The airline's boss called the stories garbage."
+    }
+   ],
+   "mood": "warm"
+  },
+  {
+   "id": "f13",
+   "kind": "voiced",
+   "note": "Airline official, voiced (real quote via Serling).",
+   "vo": [
+    {
+     "text": "We spent weeks trying to locate anyone who claimed to have seen a ghost and couldn't find one person.",
+     "who": "rep"
+    }
+   ]
+  },
+  {
+   "id": "f14",
+   "kind": "vo",
+   "note": "Crew checklist, teamwork, check marks.",
+   "vo": [
+    {
+     "text": "The real legacy? The crash changed how cockpit crews work together."
+    }
+   ]
+  },
+  {
+   "id": "f15",
+   "kind": "card",
+   "note": "Black card.",
+   "vo": [
+    {
+     "text": "It all started with one small light."
+    }
+   ]
+  },
+  {
+   "id": "f16",
+   "kind": "mascot",
+   "note": "Host CTA, FOLLOW sign.",
+   "vo": [
+    {
+     "text": "Keep your eyes on the instruments. And follow for more haunted history."
+    }
+   ],
+   "tail": 0.8
+  }
+ ],
+ "speed": 1.1
+}
